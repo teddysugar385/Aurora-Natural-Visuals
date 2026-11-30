@@ -1,0 +1,35 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:water_settings": {
+    "description": {
+      "identifier": "aurora:cold_water"
+    },
+    "particle_concentrations": {
+      "cdom": 0.045,
+      "chlorophyll": 0.02,
+      "suspended_sediment": 0.025
+    },
+    "waves": {
+      "enabled": true,
+      "depth": 0.21,
+      "direction_increment": 38.0,
+      "frequency": 0.94,
+      "frequency_scaling": 1.24,
+      "mix": 0.3,
+      "octaves": 3,
+      "pull": 0.52,
+      "sampleWidth": 0.72,
+      "shape": 1.56,
+      "speed": 2.35,
+      "speed_scaling": 1.05
+    },
+    "caustics": {
+      "enabled": false,
+      "frame_length": 0.075,
+      "power": 1,
+      "scale": 0.52,
+      "texture": "textures/misc/aurora_caustics"
+    },
+    "biome_water_color_contribution": 0.5
+  }
+}

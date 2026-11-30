@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:cubemap_settings": {
+    "description": {
+      "identifier": "aurora:night_sky_cubemap"
+    },
+    "lighting": {
+      "ambient_light_illuminance": {
+        "0.000000": 0.0,
+        "0.220000": 0.0,
+        "0.270000": 0.45,
+        "0.330000": 2.4,
+        "0.500000": 4.2,
+        "0.670000": 2.4,
+        "0.730000": 0.45,
+        "0.780000": 0.0,
+        "1.000000": 0.0
+      },
+      "sky_light_contribution": 0.18,
+      "directional_light_contribution": 0.0,
+      "affected_by_atmospheric_scattering": false,
+      "affected_by_volumetric_scattering": true
+    }
+  }
+}

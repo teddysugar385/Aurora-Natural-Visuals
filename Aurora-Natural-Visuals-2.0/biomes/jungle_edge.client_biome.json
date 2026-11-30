@@ -1,0 +1,41 @@
+{
+  "format_version": "1.21.130",
+  "minecraft:client_biome": {
+    "description": {
+      "identifier": "minecraft:jungle_edge"
+    },
+    "components": {
+      "minecraft:fog_appearance": {
+        "fog_identifier": "aurora:fog_jungle_edge"
+      },
+      "minecraft:water_appearance": {
+        "surface_color": "#0D8AE3"
+      },
+      "minecraft:atmosphere_identifier": {
+        "atmosphere_identifier": "aurora:warmish_atmospherics"
+      },
+      "minecraft:color_grading_identifier": {
+        "color_grading_identifier": "aurora:warmish_color_grading"
+      },
+      "minecraft:lighting_identifier": {
+        "lighting_identifier": "aurora:warmish_lighting"
+      },
+      "minecraft:water_identifier": {
+        "water_identifier": "aurora:default_water"
+      },
+      "minecraft:ambient_sounds": {
+        "underwater_addition": {
+          "asset": "ambient.underwater.additions",
+          "chance": 0.01
+        },
+        "underwater_loop": "ambient.underwater.loop"
+      },
+      "minecraft:biome_music": {
+        "music_definition": "jungle_edge"
+      },
+      "minecraft:cubemap_identifier": {
+        "cubemap_identifier": "aurora:night_sky_cubemap"
+      }
+    }
+  }
+}

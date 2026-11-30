@@ -1,0 +1,35 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:water_settings": {
+    "description": {
+      "identifier": "aurora:swamp_water"
+    },
+    "particle_concentrations": {
+      "cdom": 1.85,
+      "chlorophyll": 0.92,
+      "suspended_sediment": 2.6
+    },
+    "waves": {
+      "enabled": true,
+      "depth": 0.06,
+      "direction_increment": 58.0,
+      "frequency": 0.46,
+      "frequency_scaling": 1.12,
+      "mix": 0.22,
+      "octaves": 14,
+      "pull": 0.12,
+      "sampleWidth": 0.85,
+      "shape": 1.08,
+      "speed": 0.85,
+      "speed_scaling": 1.01
+    },
+    "caustics": {
+      "enabled": true,
+      "frame_length": 0.095,
+      "power": 3,
+      "scale": 0.42,
+      "texture": "textures/misc/aurora_caustics"
+    },
+    "biome_water_color_contribution": 0.58
+  }
+}

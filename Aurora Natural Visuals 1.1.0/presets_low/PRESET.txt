@@ -1,9 +1,0 @@
-Aurora Natural Visuals — Low
-
-Waves: off; octaves: 1.
-Caustics: off; power: 1.
-Tone mapper: reinhard.
-Foliage flipbook: off.
-Height-map bump detail: off.
-
-Select the preset in the pack's Subpacks settings. Pair it with the Video settings recommended in the included guide.

@@ -1,0 +1,35 @@
+{
+  "format_version": "1.26.0",
+  "minecraft:water_settings": {
+    "description": {
+      "identifier": "aurora:default_water"
+    },
+    "particle_concentrations": {
+      "cdom": 0.14,
+      "chlorophyll": 0.05,
+      "suspended_sediment": 0.06
+    },
+    "waves": {
+      "enabled": true,
+      "depth": 0.15,
+      "direction_increment": 46.0,
+      "frequency": 0.72,
+      "frequency_scaling": 1.22,
+      "mix": 0.28,
+      "octaves": 14,
+      "pull": 0.42,
+      "sampleWidth": 0.68,
+      "shape": 1.28,
+      "speed": 1.85,
+      "speed_scaling": 1.04
+    },
+    "caustics": {
+      "enabled": true,
+      "frame_length": 0.075,
+      "power": 3,
+      "scale": 0.55,
+      "texture": "textures/misc/aurora_caustics"
+    },
+    "biome_water_color_contribution": 0.48
+  }
+}
