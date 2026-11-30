@@ -33,7 +33,7 @@
           "uniform": false
         },
         "water": {
-          "max_density": 0.24,
+          "max_density": 0.06,
           "uniform": true
         }
       },

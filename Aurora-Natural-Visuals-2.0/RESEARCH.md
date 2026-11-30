@@ -217,7 +217,30 @@ terminal on the phone.
 
 ---
 
-## Sources
+## 8. The visible-bug pass (2.1.3)
+
+Symptoms reported from device screenshots: no sun, washed-out sky, no visible god-rays,
+no reflections, an opaque blue wall underwater, and the shader appearing to switch itself
+off and on.
+
+| # | Sev | Finding | Fix |
+| --- | --- | --- | --- |
+| 1 | A | `textures/environment/sun_vv.png` — the file that Vibrant Visuals actually draws the sun from — was a **ring with a dark band across the disc**. Vanilla ships a 165-byte soft disc; this project shipped a 769-byte torus. That is why there is no sun. | Removed the override so the vanilla sun returns; pruned it from `textures_list.json`. |
+| 2 | A | `atmospherics` `horizon_blend_stops.start` reached **0.95** at the sunrise/sunset shoulders and 0.82 at noon. The stop is the fraction of the sky the horizon→zenith gradient covers, so 0.82-0.95 paints the entire dome in bright horizon haze. | Default atmosphere now stops at 0.45 by day, 0.78 at sunrise/sunset, with `mie_start` and `max` pulled down to match. |
+| 3 | A | `sun_glare_shape` peaked at **7.0 at midnight** and hit its minimum of 1.6 at sunset — an inverted curve. | Re-keyed to peak at sunrise/sunset (4.2) and fall to 1.2-1.6 at noon and midnight. |
+| 4 | A | Water volumetric `max_density` was **0.24** (0.20 in the oceans) per block: `e^(-0.24·10) = 9 %` transmittance at ten blocks. That is the blue wall in the underwater screenshot. | 0.06 in all 49 water-bearing fog files, which is ~55 % at ten blocks. |
+| 5 | A | Every fog's `transition_fog.init_fog.fog_end` was **0.01** — one centimetre of visibility — and it re-arms every time the fog state re-starts, i.e. on every biome change and every dive. That is the "shaders disable and enable subsequently" symptom, and it is also why a fresh dive is fully opaque. | `init_fog.fog_end` now matches the target distance (60) in all 79 fogs, so the transition is a no-op instead of a blackout. |
+| 6 | A | `cubemaps/aurora_night_cubemap.json` had `directional_light_contribution: 0.0`. With `sky_light_contribution: 0.18` as well, image-based reflections received almost no light at all. | `directional_light_contribution: 0.55` (sunlight only, so night is untouched) and `affected_by_atmospheric_scattering: true`. |
+| 7 | B | Legacy `biomes_client.json` shipped **alongside** the 89 `biomes/*.client_biome.json` files, defining the same fog twice in two schemas. Whichever the engine prefers, the duplicate is a maintenance trap and a plausible source of state flicker. | Deleted; the `biomes/` files are the authoritative definition. |
+
+Not fixable from JSON, worth knowing: god-rays are a **volumetric fog** feature. Setting
+Volumetric Fog to Off or Low removes them entirely, no matter what the pack says. The
+README now recommends Medium and says why.
+
+Still open (needs a device, not a guess): whether the 75 texture sets that pass a MERS
+*uniform array* instead of an image are accepted or dropped with `CONTENT_ERROR`; and
+whether the ~150 MB pack size causes the renderer to fall back under memory pressure on a
+6 GB phone. Both are measured, not inferred, in the next pass.
 
 * Microsoft Learn, *Vibrant Visuals* — `vibrantvisuals/` hub plus `watercustomization`,
   `shadowscustomization`, `lightingcustomization`, `atmosphericscustomization`,

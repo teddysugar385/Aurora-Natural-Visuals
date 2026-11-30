@@ -17,8 +17,8 @@
         "1.000000": 0.0
       },
       "sky_light_contribution": 0.18,
-      "directional_light_contribution": 0.0,
-      "affected_by_atmospheric_scattering": false,
+      "directional_light_contribution": 0.55,
+      "affected_by_atmospheric_scattering": true,
       "affected_by_volumetric_scattering": true
     }
   }
