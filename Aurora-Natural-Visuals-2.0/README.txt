@@ -1,5 +1,14 @@
-AURORA NATURAL VISUALS 2.0
+AURORA NATURAL VISUALS 2.1.2
 Official Vibrant Visuals resource pack for Bedrock 1.26.50+ / 26.x.
+
+WHAT IS NEW IN 2.1.2
+- Fixed two false positives in the shipped validator: shadows/, pbr/ and
+  local_lighting/ carry no description.identifier in the documented schema, and
+  a 1x1 RGBA MERS .tga is 48 bytes (18 header + 4 pixels + 26 footer), which the
+  old blanket 64-byte minimum rejected. Both are now correct.
+- Every push that changes the pack publishes a GitHub Release tagged
+  v<version> carrying Aurora-Natural-Visuals-<version>.mcpack and the same
+  archive as .zip. Nothing is built by hand any more.
 
 WHAT IS NEW IN 2.0
 - Fixed subpacks/ directory structure so all 4 quality tiers load properly in Bedrock.
@@ -19,6 +28,14 @@ WHAT IS NEW IN 2.1 (TAAU / thermal pass - see RESEARCH.md)
 - tools/ now holds the validator, the .mcpack builder and the NSS texture pipeline that
   NOTICE.md has been referring to since 1.0.1 but which was never shipped.
 - .github/workflows/aurora-ci.yml validates, self-tests and packages the pack on every push.
+
+INSTALL FROM THE RELEASE (no terminal needed)
+1. Open github.com/teddysugar385/Test/releases and pick the newest v* release.
+2. Download Aurora-Natural-Visuals-<version>.mcpack and open it: Minecraft
+   imports the pack, then activate it under Settings > Global Resources and
+   choose a subpack.
+3. The .zip is the same archive for anyone who prefers to unzip it into
+   com.mojang/resource_packs/ by hand. Do not install both.
 
 RECOMMENDED VIDEO SETTINGS ON IPHONE 13 PRO MAX (60 FPS LOCK)
 1. Subpack: "iPhone 13 Pro Max - Locked 60 FPS"

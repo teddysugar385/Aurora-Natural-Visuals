@@ -2,7 +2,9 @@ name: Aurora pack CI
 
 # Nothing can be built or tested on the device this pack is authored on, so CI
 # is where the pack gets verified: JSON schema floors, cross-references, the
-# texture-set layers, the NSS maths, and a packaged .mcpack you can download.
+# texture-set layers, the NSS maths, and the packaged archives. A push to main
+# that carries a pack change also publishes them as a v<manifest version>
+# release, which is how the pack gets onto a phone.
 
 on:
   push:
@@ -13,6 +15,9 @@ on:
     paths:
       - 'Aurora-Natural-Visuals-2.0/**'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   validate:
@@ -44,11 +49,43 @@ jobs:
       - name: Build and verify the .mcpack
         run: python Aurora-Natural-Visuals-2.0/tools/build_mcpack.py --verify
 
+      - name: Build and verify the .zip
+        run: python Aurora-Natural-Visuals-2.0/tools/build_mcpack.py --zip-only --verify
+
+      - name: Read the pack version
+        id: pack
+        run: |
+          python -c "import json; print('version=' + '.'.join(str(p) for p in json.load(open('Aurora-Natural-Visuals-2.0/manifest.json', encoding='utf-8-sig'))['header']['version']))" >> "$GITHUB_OUTPUT"
+
       - name: Upload the pack and the reports
         uses: actions/upload-artifact@v4
         with:
           name: aurora-natural-visuals
           path: |
             Aurora-Natural-Visuals-2.0/dist/*.mcpack
+            Aurora-Natural-Visuals-2.0/dist/*.zip
             Aurora-Natural-Visuals-2.0/build/*.md
           if-no-files-found: error
+
+      - name: Publish the release
+        # A pull request must never publish anything.
+        if: github.event_name != 'pull_request'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.pack.outputs.version }}
+          name: Aurora Natural Visuals ${{ steps.pack.outputs.version }}
+          body: |
+            Aurora Natural Visuals ${{ steps.pack.outputs.version }}, packaged by
+            the pack's own build script once its validator passed.
+
+            - `Aurora-Natural-Visuals-*.mcpack` - open it in Minecraft to import
+              the pack, then activate it under Settings > Global Resources.
+            - `Aurora-Natural-Visuals-*.zip` - the same archive, for unzipping
+              into `com.mojang/resource_packs/` by hand. Install one or the other.
+
+            Then pick a subpack: iPhone 13 Pro Max (60 FPS), Balanced, Cinematic
+            or Ultra.
+          files: |
+            Aurora-Natural-Visuals-2.0/dist/*.mcpack
+            Aurora-Natural-Visuals-2.0/dist/*.zip
+          fail_on_unmatched_files: true
