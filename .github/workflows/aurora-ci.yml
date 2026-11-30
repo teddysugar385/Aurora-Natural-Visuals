@@ -1,0 +1,54 @@
+name: Aurora pack CI
+
+# Nothing can be built or tested on the device this pack is authored on, so CI
+# is where the pack gets verified: JSON schema floors, cross-references, the
+# texture-set layers, the NSS maths, and a packaged .mcpack you can download.
+
+on:
+  push:
+    paths:
+      - 'Aurora-Natural-Visuals-2.0/**'
+      - '.github/workflows/aurora-ci.yml'
+  pull_request:
+    paths:
+      - 'Aurora-Natural-Visuals-2.0/**'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install texture dependencies
+        run: python -m pip install --upgrade pip numpy pillow
+
+      - name: Self-test the NSS texture maths
+        run: python Aurora-Natural-Visuals-2.0/tools/nss_texture_pipeline.py --selftest
+
+      - name: Validate the pack
+        run: python Aurora-Natural-Visuals-2.0/tools/validate_pack.py
+
+      - name: Texture stability report
+        # Informational: one unreadable texture must never block the package.
+        continue-on-error: true
+        run: |
+          python Aurora-Natural-Visuals-2.0/tools/nss_texture_pipeline.py analyze \
+            Aurora-Natural-Visuals-2.0/textures/blocks \
+            --out Aurora-Natural-Visuals-2.0/build/nss-report.md
+
+      - name: Build and verify the .mcpack
+        run: python Aurora-Natural-Visuals-2.0/tools/build_mcpack.py --verify
+
+      - name: Upload the pack and the reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: aurora-natural-visuals
+          path: |
+            Aurora-Natural-Visuals-2.0/dist/*.mcpack
+            Aurora-Natural-Visuals-2.0/build/*.md
+          if-no-files-found: error
