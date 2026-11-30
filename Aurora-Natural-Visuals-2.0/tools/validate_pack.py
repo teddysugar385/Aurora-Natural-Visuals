@@ -964,6 +964,13 @@ def main(argv):
         for where, message in report.notes:
             print("note    %-46s %s" % (where, message))
         print("")
+        # Repeat the errors as a block at the very end: in CI the log tail is
+        # what a reader sees first, and the detailed lines scroll far above it.
+        if report.errors:
+            print("FAILED with %d error(s):" % len(report.errors))
+            for where, message in report.errors:
+                print("  %s - %s" % (where, message))
+            print("")
         print("%d error(s), %d warning(s), %d file(s) scanned -> %s"
               % (len(report.errors), len(report.warnings), len(validator.files), out_path))
 
