@@ -71,6 +71,11 @@ SCHEMAS = {
     "texture_set": ("minecraft:texture_set", (1, 16, 100)),
 }
 
+# Root objects whose documented schema carries no description/identifier:
+# shadows and the pbr fallbacks are a single global block, and local lighting
+# is a flat map of emitters whose keys are the block identifiers themselves.
+DESCRIPTIONLESS = {"shadows", "pbr", "local_lighting"}
+
 # The engine floor that a pack claiming the pbr capability must meet.
 PBR_ENGINE_FLOOR = (1, 21, 120)
 
@@ -377,7 +382,9 @@ class Validator(object):
             description = body.get("description")
             if isinstance(description, dict):
                 identifier = description.get("identifier")
-            if kind != "texture_set":
+            if kind in DESCRIPTIONLESS:
+                identifier = None
+            elif kind != "texture_set":
                 if not identifier:
                     self.report.error(rel, "description.identifier is missing")
                 elif ":" not in str(identifier):
@@ -496,9 +503,11 @@ class Validator(object):
                     continue
                 if isinstance(value, list):
                     if layer.startswith("metalness"):
-                        self.report.warn(rel, "'%s' uses a uniform value; Microsoft "
-                                              "documents image-based MER/MERS only, "
-                                              "so this may be ignored" % layer)
+                        self.report.warn(rel, "'%s' is a uniform value: one "
+                                              "metal/rough pair for the whole block. "
+                                              "Acceptable for painted metal and glass, "
+                                              "but an image is what keeps highlights "
+                                              "stable under TAAU" % layer)
                     else:
                         self.report.error(rel, "'%s' must be a texture reference, "
                                                "not an array" % layer)
@@ -511,13 +520,15 @@ class Validator(object):
                     self.report.error(rel, "'%s' references '%s', which does not "
                                            "exist next to the set" % (layer, value))
                     continue
-                if os.path.getsize(os.path.join(self.root, found)) < 64:
-                    self.report.error(rel, "'%s' resolves to '%s' (%d bytes), too "
-                                           "small to be a %s layer"
-                                      % (layer, found,
-                                         os.path.getsize(os.path.join(self.root, found)),
-                                         "MERS/4-channel" if "subsurface" in layer
-                                         else layer))
+                full = os.path.join(self.root, found)
+                is_error, detail = image_problem(full)
+                if detail:
+                    message = "'%s' resolves to '%s' (%d bytes) %s" % (
+                        layer, found, os.path.getsize(full), detail)
+                    if is_error:
+                        self.report.error(rel, message)
+                    else:
+                        self.report.warn(rel, message)
                 if layer == "metalness_emissive_roughness_subsurface" and \
                         found.lower().endswith(".tga") is False:
                     self.report.warn(rel, "MERS layer '%s' is not a .tga; 4-channel "
@@ -882,6 +893,52 @@ def png_size(path):
     width = int.from_bytes(head[16:20], "big")
     height = int.from_bytes(head[20:24], "big")
     return width, height
+
+
+def image_problem(path):
+    """Return (is_error, message) for an image that cannot carry a layer.
+
+    A blanket byte-count used to flag 1x1 layers that are perfectly valid
+    (a 1x1 RGBA TGA is 18 header bytes + 4 pixels + a 26-byte footer = 48
+    bytes), so the size test is per format and the header is read when it can
+    be: an empty or truncated companion image is what makes Minecraft drop a
+    whole texture set, and a header that names no pixels is worth a warning.
+    """
+    try:
+        size = os.path.getsize(path)
+        with open(path, "rb") as handle:
+            head = handle.read(26)
+    except OSError as exc:
+        return True, "cannot be read: %s" % exc
+
+    lower = path.lower()
+    if lower.endswith(".png"):
+        if size < 33:
+            return True, "is smaller than a 1x1 PNG, so the layer is empty"
+        if head[1:4] != b"PNG":
+            return False, "does not start with a PNG signature"
+        width = int.from_bytes(head[16:20], "big")
+        height = int.from_bytes(head[20:24], "big")
+        if width == 0 or height == 0:
+            return False, "declares a %dx%d image" % (width, height)
+        return False, None
+
+    if lower.endswith(".tga"):
+        if size < 22:
+            return True, "is smaller than a 1x1 TGA, so the layer is empty"
+        image_type = head[2]
+        if image_type not in (2, 3, 10, 11):
+            return False, ("is not a TGA image (header type %d); the engine may "
+                           "log CONTENT_ERROR for this set" % image_type)
+        width = int.from_bytes(head[12:14], "little")
+        height = int.from_bytes(head[14:16], "little")
+        if width == 0 or height == 0:
+            return False, "declares a %dx%d image" % (width, height)
+        return False, None
+
+    if size < 64:
+        return True, "is too small to be a texture layer"
+    return False, None
 
 
 def render(report, validator, strict):
