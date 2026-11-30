@@ -1,0 +1,2214 @@
+{
+ "extended_end_factor": 2.0,
+ "water": {
+  "start": 2.0,
+  "end": 64.0,
+  "relative": false
+ },
+ "profiles": {
+  "aurora_borealis_night": {
+   "always": {
+    "air": {
+     "start": 1020.0,
+     "end": 1028.0,
+     "color": "#59f9cf",
+     "relative": false
+    },
+    "water_color": "#42a2ef",
+    "extended": {
+     "air": {
+      "start": 1020.0,
+      "end": 1028.0,
+      "color": "#59f9cf",
+      "relative": false
+     },
+     "weather": {
+      "start": 1020.0,
+      "end": 1028.0,
+      "color": "#59f9cf",
+      "relative": false
+     }
+    }
+   }
+  },
+  "basalt_deltas": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#958c86",
+     "relative": false
+    },
+    "water_color": "#3a9eef",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#958c86",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#958c86",
+      "relative": false
+     }
+    }
+   }
+  },
+  "birch": {
+   "dawn_early": {
+    "air": {
+     "start": 5.33,
+     "end": 154.66,
+     "color": "#dfc090",
+     "relative": false
+    },
+    "water_color": "#0d76d3"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#8595bd",
+     "relative": false
+    },
+    "water_color": "#0e77d3"
+   },
+   "day": {
+    "air": {
+     "start": 20.0,
+     "end": 128.0,
+     "color": "#7fc0ee",
+     "relative": false
+    },
+    "water_color": "#1072d3"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#e6c77d",
+     "relative": false
+    },
+    "water_color": "#0c6cd3"
+   },
+   "evening": {
+    "air": {
+     "start": 6.66,
+     "end": 173.33,
+     "color": "#907cb0",
+     "relative": false
+    },
+    "water_color": "#0b6cd3"
+   },
+   "morning": {
+    "air": {
+     "start": 6.66,
+     "end": 173.33,
+     "color": "#8f7db0",
+     "relative": false
+    },
+    "water_color": "#0f77d3"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#323969",
+     "relative": false
+    },
+    "water_color": "#0a6cc9"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 5.33,
+     "end": 154.66,
+     "color": "#dfc390",
+     "relative": false
+    },
+    "water_color": "#0d6cd3"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.66,
+     "end": 117.33,
+     "color": "#6952c8",
+     "relative": false
+    },
+    "water_color": "#0c6cd3"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#a773a7",
+     "relative": false
+    },
+    "water_color": "#0d6cd3"
+   }
+  },
+  "blizzard": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 38.0,
+     "color": "#6179a6",
+     "relative": false
+    },
+    "water_color": "#1556a1"
+   }
+  },
+  "caves": {
+   "always": {
+    "air": {
+     "start": 8.0,
+     "end": 128.0,
+     "color": "#8193a6",
+     "relative": false
+    },
+    "water_color": "#40a1ef"
+   }
+  },
+  "cherry_grove": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#b97fb7",
+     "relative": false
+    },
+    "water_color": "#58a8e9"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 80.0,
+     "color": "#0015f9",
+     "relative": false
+    },
+    "water_color": "#57a8e9"
+   },
+   "day": {
+    "air": {
+     "start": 10.0,
+     "end": 124.0,
+     "color": "#c898c4",
+     "relative": false
+    },
+    "water_color": "#58aae9"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 98.66,
+     "color": "#5243bf",
+     "relative": false
+    },
+    "water_color": "#5fb9f5"
+   },
+   "evening": {
+    "air": {
+     "start": 5.33,
+     "end": 154.66,
+     "color": "#c1939b",
+     "relative": false
+    },
+    "water_color": "#60b9f5"
+   },
+   "morning": {
+    "air": {
+     "start": 6.0,
+     "end": 164.0,
+     "color": "#b39ccf",
+     "relative": false
+    },
+    "water_color": "#57a7e9"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#232950",
+     "relative": false
+    },
+    "water_color": "#5aade9"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 5.33,
+     "end": 154.66,
+     "color": "#c1929b",
+     "relative": false
+    },
+    "water_color": "#5fb8f5"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.66,
+     "end": 117.33,
+     "color": "#5f4fc8",
+     "relative": false
+    },
+    "water_color": "#5fb9f5"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#a472a7",
+     "relative": false
+    },
+    "water_color": "#5fb8f5"
+   }
+  },
+  "cold": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#aae3ff",
+     "relative": false
+    },
+    "water_color": "#0f4f9f"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#aae2ff",
+     "relative": false
+    },
+    "water_color": "#0f4f9f"
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#9fd0ed",
+     "relative": false
+    },
+    "water_color": "#114897"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#43516f",
+     "relative": false
+    },
+    "water_color": "#0f4997"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#759db3",
+     "relative": false
+    },
+    "water_color": "#0f4a97"
+   },
+   "morning": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#a3879e",
+     "relative": false
+    },
+    "water_color": "#104e9f"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#212850",
+     "relative": false
+    },
+    "water_color": "#0d4c97"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#9b8196",
+     "relative": false
+    },
+    "water_color": "#104897"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#406489",
+     "relative": false
+    },
+    "water_color": "#0f4997"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#3d98cb",
+     "relative": false
+    },
+    "water_color": "#0f4997"
+   }
+  },
+  "cold_biome": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#abe4fc",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#abe4fc",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#daf0ff",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#2f4371",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "morning": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#f0d7ff",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#242c52",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#8b72a7",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#2f4371",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#2f4371",
+     "relative": false
+    },
+    "water_color": "#14559b"
+   }
+  },
+  "crimson_forest": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#901210",
+     "relative": false
+    },
+    "water_color": "#8c5451",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#901210",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#901210",
+      "relative": false
+     }
+    }
+   }
+  },
+  "deep_dark": {
+   "always": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#1fd2ed",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 8.0,
+      "end": 192.0,
+      "color": "#1fd2ed",
+      "relative": false
+     },
+     "weather": {
+      "start": 8.0,
+      "end": 192.0,
+      "color": "#1fd2ed",
+      "relative": false
+     }
+    }
+   }
+  },
+  "default": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#8d65a7",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#b488b2",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "day": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#3daaf3",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#3b294e",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#6779d9",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "morning": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#4c8cf5",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#222b58",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#4498f5"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#795174",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   }
+  },
+  "desert": {
+   "dawn_early": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#f49689",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#aa8295",
+     "relative": false
+    },
+    "water_color": "#32a598"
+   },
+   "day": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#ffc08a",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "dusk": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#413956",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "evening": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#fea498",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "morning": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#fea498",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#667eb7",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#f49689",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#793f82",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#823f66",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   }
+  },
+  "desert_sand_wind": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 96.0,
+     "color": "#b17066",
+     "relative": false
+    },
+    "water_color": "#446a7c"
+   }
+  },
+  "desert_sandstorm": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 96.0,
+     "color": "#b17066",
+     "relative": false
+    },
+    "water_color": "#446a7c"
+   }
+  },
+  "dripstone_caves": {
+   "always": {
+    "air": {
+     "start": 8.0,
+     "end": 128.0,
+     "color": "#e0a873",
+     "relative": false
+    },
+    "water_color": "#4eb3ff"
+   }
+  },
+  "end": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 148.0,
+     "color": "#351147",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 148.0,
+      "color": "#351147",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 148.0,
+      "color": "#351147",
+      "relative": false
+     }
+    }
+   }
+  },
+  "jungle": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#739292",
+     "relative": false
+    },
+    "water_color": "#17b3cc"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#749292",
+     "relative": false
+    },
+    "water_color": "#17b4cd"
+   },
+   "day": {
+    "air": {
+     "start": 10.0,
+     "end": 128.0,
+     "color": "#5bc2a8",
+     "relative": false
+    },
+    "water_color": "#1ab9cc"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 90.0,
+     "color": "#4a5663",
+     "relative": false
+    },
+    "water_color": "#17b1ca"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#6c8e90",
+     "relative": false
+    },
+    "water_color": "#16b1ca"
+   },
+   "morning": {
+    "air": {
+     "start": 10.0,
+     "end": 128.0,
+     "color": "#6bba7a",
+     "relative": false
+    },
+    "water_color": "#18b6cd"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#252f54",
+     "relative": false
+    },
+    "water_color": "#15aeca"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#6c8f90",
+     "relative": false
+    },
+    "water_color": "#18b3ca"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 90.0,
+     "color": "#57686b",
+     "relative": false
+    },
+    "water_color": "#17b2ca"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#729191",
+     "relative": false
+    },
+    "water_color": "#17b3ca"
+   }
+  },
+  "lush_caves": {
+   "always": {
+    "air": {
+     "start": 8.0,
+     "end": 96.0,
+     "color": "#ff6c00",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   }
+  },
+  "mesa": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#f49689",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#aa8295",
+     "relative": false
+    },
+    "water_color": "#32a598"
+   },
+   "day": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#ffc08a",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#413956",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "evening": {
+    "air": {
+     "start": 6.66,
+     "end": 173.33,
+     "color": "#fea498",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "morning": {
+    "air": {
+     "start": 6.0,
+     "end": 164.0,
+     "color": "#fea498",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#667eb7",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#f49689",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#793f82",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#823f66",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   }
+  },
+  "mesa_sand_wind": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#b17066",
+     "relative": false
+    },
+    "water_color": "#446a7c"
+   }
+  },
+  "mesa_sandstorm": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#b17066",
+     "relative": false
+    },
+    "water_color": "#446a7c"
+   }
+  },
+  "mushroom_island": {
+   "dawn_early": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#8d65a7",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#b488b2",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 96.0,
+     "color": "#3daaf3",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 384.0,
+      "color": "#3daaf3",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 384.0,
+      "color": "#3daaf3",
+      "relative": false
+     }
+    }
+   },
+   "dusk": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#3b294e",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "evening": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#6779d9",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "morning": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#4c8cf5",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#222b58",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#4498f5"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#795174",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 4.0,
+     "end": 136.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   }
+  },
+  "nether_wastes": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#68252a",
+     "relative": false
+    },
+    "water_color": "#3bbefb",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#68252a",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#68252a",
+      "relative": false
+     }
+    }
+   }
+  },
+  "pale_garden": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#8e8884",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#8e8884",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "morning": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#848c9f",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b3d42",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#848c9f",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 32.0,
+      "color": "#3b3d42",
+      "relative": false
+     }
+    }
+   }
+  },
+  "rain": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#224263",
+     "relative": false
+    },
+    "water_color": "#44a9ef"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#34577e",
+     "relative": false
+    },
+    "water_color": "#44a8ef"
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#375378",
+     "relative": false
+    },
+    "water_color": "#49aefb"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#406a96",
+     "relative": false
+    },
+    "water_color": "#4cb5fb"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#345071",
+     "relative": false
+    },
+    "water_color": "#4cb6fb"
+   },
+   "morning": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#345479",
+     "relative": false
+    },
+    "water_color": "#44a7ef"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#bcebff",
+     "relative": false
+    },
+    "water_color": "#4ab7fb"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#314e6f",
+     "relative": false
+    },
+    "water_color": "#4cb4fb"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#446c97",
+     "relative": false
+    },
+    "water_color": "#4cb5fb"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#3d6087",
+     "relative": false
+    },
+    "water_color": "#4cb4fb"
+   }
+  },
+  "roofed_forest": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#8d65a7",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#b488b2",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "day": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#3daaf3",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#3b294e",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#6779d9",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "morning": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#4c8cf5",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#222b58",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#4498f5"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#795174",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   }
+  },
+  "savanna": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#f49689",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#aa8295",
+     "relative": false
+    },
+    "water_color": "#32a598"
+   },
+   "day": {
+    "air": {
+     "start": 16.0,
+     "end": 192.0,
+     "color": "#ffc08a",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#413956",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "evening": {
+    "air": {
+     "start": 6.66,
+     "end": 173.33,
+     "color": "#fea498",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "morning": {
+    "air": {
+     "start": 6.0,
+     "end": 164.0,
+     "color": "#fea498",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#667eb7",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#f49689",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#793f82",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 108.0,
+     "color": "#823f66",
+     "relative": false
+    },
+    "water_color": "#5b8da6"
+   }
+  },
+  "savanna_sandstorm": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 64.0,
+     "color": "#b17066",
+     "relative": false
+    },
+    "water_color": "#446a7c"
+   }
+  },
+  "savanna_wind": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 96.0,
+     "color": "#b17066",
+     "relative": false
+    },
+    "water_color": "#446a7c"
+   }
+  },
+  "snow": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 64.0,
+     "color": "#dde3eb",
+     "relative": false
+    },
+    "water_color": "#0d5695"
+   }
+  },
+  "soulsand_valley": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#538e95",
+     "relative": false
+    },
+    "water_color": "#3999ef",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#538e95",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#538e95",
+      "relative": false
+     }
+    }
+   }
+  },
+  "sulfur_caves": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#b88db5",
+     "relative": false
+    },
+    "water_color": "#4cb2fb"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#b086ac",
+     "relative": false
+    },
+    "water_color": "#48a8ef"
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#f8ff73",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#54b0fb",
+     "relative": false
+    },
+    "water_color": "#acda40",
+    "extended": {
+     "air": {
+      "start": 8.0,
+      "end": 384.0,
+      "color": "#f8ff73",
+      "relative": false
+     },
+     "weather": {
+      "start": 8.0,
+      "end": 384.0,
+      "color": "#f8ff73",
+      "relative": false
+     },
+     "water": {
+      "start": 2.0,
+      "end": 64.0,
+      "color": "#acda40",
+      "relative": false
+     }
+    }
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#584658",
+     "relative": false
+    },
+    "water_color": "#51b6fb"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#baa070",
+     "relative": false
+    },
+    "water_color": "#51b6fb"
+   },
+   "morning": {
+    "air": {
+     "start": 8.0,
+     "end": 192.0,
+     "color": "#4fa9ef",
+     "relative": false
+    },
+    "water_color": "#48a7ef"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#272f54",
+     "relative": false
+    },
+    "water_color": "#50b7fb"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#ab7895",
+     "relative": false
+    },
+    "water_color": "#50b4fb"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#896479",
+     "relative": false
+    },
+    "water_color": "#50b5fb"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#ab7895",
+     "relative": false
+    },
+    "water_color": "#50b5fb"
+   }
+  },
+  "sulfur_caves_underground": {
+   "always": {
+    "air": {
+     "start": 8.0,
+     "end": 96.0,
+     "color": "#f0f166",
+     "relative": false
+    },
+    "weather": {
+     "start": 8.0,
+     "end": 128.0,
+     "color": "#bbbc30",
+     "relative": false
+    },
+    "water_color": "#a5cc35",
+    "extended": {
+     "air": {
+      "start": 0.2,
+      "end": 0.4,
+      "color": "#f0f166",
+      "relative": true
+     },
+     "weather": {
+      "start": 0.02,
+      "end": 0.6,
+      "color": "#bbbc30",
+      "relative": true
+     },
+     "water": {
+      "start": 0.02,
+      "end": 32.0,
+      "color": "#a5cc35",
+      "relative": false
+     }
+    }
+   }
+  },
+  "swamp": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#778c69",
+     "relative": false
+    },
+    "water_color": "#4a7050"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#6f8b8d",
+     "relative": false
+    },
+    "water_color": "#4c6559"
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#7a9562",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 80.0,
+     "color": "#7a9562",
+     "relative": false
+    },
+    "water_color": "#4a7050",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 80.0,
+      "color": "#7a9562",
+      "relative": false
+     }
+    }
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 90.0,
+     "color": "#485961",
+     "relative": false
+    },
+    "water_color": "#4a7050"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 48.0,
+     "color": "#778c69",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#778c69",
+     "relative": false
+    },
+    "water_color": "#4a7050",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 124.0,
+      "color": "#778c69",
+      "relative": false
+     }
+    }
+   },
+   "morning": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#6c8457",
+     "relative": false
+    },
+    "weather": {
+     "start": 2.0,
+     "end": 80.0,
+     "color": "#6c8457",
+     "relative": false
+    },
+    "water_color": "#4a7050",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 80.0,
+      "color": "#6c8457",
+      "relative": false
+     }
+    }
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#242c52",
+     "relative": false
+    },
+    "water_color": "#4a7050"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#778c69",
+     "relative": false
+    },
+    "water_color": "#4a7050"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 90.0,
+     "color": "#556268",
+     "relative": false
+    },
+    "water_color": "#4a7050"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#6f868d",
+     "relative": false
+    },
+    "water_color": "#4a7050"
+   }
+  },
+  "taiga": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#8d65a7",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#b488b2",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "day": {
+    "air": {
+     "start": 8.0,
+     "end": 128.0,
+     "color": "#3daaf3",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 90.0,
+     "color": "#3b294e",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#6779d9",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "morning": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#4c8cf5",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 100.0,
+     "color": "#222b58",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#4498f5"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#795174",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 124.0,
+     "color": "#a77291",
+     "relative": false
+    },
+    "water_color": "#44aff5"
+   }
+  },
+  "thunder": {
+   "dawn_early": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#212c39",
+     "relative": false
+    },
+    "water_color": "#3faafb"
+   },
+   "dawn_late": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#344255",
+     "relative": false
+    },
+    "water_color": "#3fabfb"
+   },
+   "day": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#343b49",
+     "relative": false
+    },
+    "water_color": "#41a9fb"
+   },
+   "dusk": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#364862",
+     "relative": false
+    },
+    "water_color": "#3a99ef"
+   },
+   "evening": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#2d323e",
+     "relative": false
+    },
+    "water_color": "#3999ef"
+   },
+   "morning": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#354050",
+     "relative": false
+    },
+    "water_color": "#40acfb"
+   },
+   "night": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#1f2937",
+     "relative": false
+    },
+    "water_color": "#399cef"
+   },
+   "sunset_early": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#2b313c",
+     "relative": false
+    },
+    "water_color": "#3a9aef"
+   },
+   "sunset_late": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#3b4a62",
+     "relative": false
+    },
+    "water_color": "#3a99ef"
+   },
+   "sunset_mid": {
+    "air": {
+     "start": 2.0,
+     "end": 32.0,
+     "color": "#354054",
+     "relative": false
+    },
+    "water_color": "#3a99ef"
+   }
+  },
+  "warped_forest": {
+   "always": {
+    "air": {
+     "start": 2.0,
+     "end": 110.0,
+     "color": "#3b9b93",
+     "relative": false
+    },
+    "water_color": "#44aff5",
+    "extended": {
+     "air": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#3b9b93",
+      "relative": false
+     },
+     "weather": {
+      "start": 2.0,
+      "end": 110.0,
+      "color": "#3b9b93",
+      "relative": false
+     }
+    }
+   }
+  }
+ }
+}

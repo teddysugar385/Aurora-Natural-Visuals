@@ -1,0 +1,113 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "leaf_acacia_wind_before",
+ "texture": "leaf_acacia",
+ "blend": "cutout",
+ "lighting": "world",
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "emitter": {
+  "mode": "once",
+  "duration": 1,
+  "rate": {
+   "perSecond": 10,
+   "max": 10
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -0.5,
+      0.5
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.5,
+      0.5
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.5,
+      0.5
+     ],
+     "per": "particle"
+    }
+   ],
+   "direction": [
+    17,
+    {
+     "random": [
+      -2.2,
+      -1.2
+     ]
+    },
+    {
+     "random": [
+      -3,
+      3
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    1,
+    2
+   ]
+  },
+  "speed": {
+   "random": [
+    10,
+    20
+   ]
+  },
+  "motion": {
+   "acceleration": [
+    0.25,
+    0,
+    0
+   ],
+   "gravity": 0.2
+  },
+  "size": {
+   "multiply": [
+    0.3125,
+    {
+     "fade": {
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air",
+   "minecraft:acacia_leaves"
+  ],
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   }
+  },
+  "color": "#a39827"
+ }
+}

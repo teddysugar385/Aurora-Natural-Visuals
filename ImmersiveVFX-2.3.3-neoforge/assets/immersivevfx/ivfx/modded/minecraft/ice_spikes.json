@@ -1,0 +1,9 @@
+{
+  "mod": "minecraft",
+  "biome": "minecraft:ice_spikes",
+  "dimension": "minecraft:overworld",
+  "override": {
+    "fogStart": 2,
+    "fogEnd": 150
+  }
+}

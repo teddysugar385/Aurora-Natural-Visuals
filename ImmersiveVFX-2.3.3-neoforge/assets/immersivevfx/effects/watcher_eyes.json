@@ -1,0 +1,72 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "watcher_eyes",
+ "texture": "watcher_eyes",
+ "blend": "additive",
+ "lighting": "emissive",
+ "textureColors": true,
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    {
+     "random": [
+      1.8,
+      2.4
+     ],
+     "per": "particle"
+    },
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    5.5,
+    7.5
+   ]
+  },
+  "speed": 0,
+  "dieNearerThan": 12,
+  "size": 0.5,
+  "alpha": {
+   "multiply": [
+    {
+     "fade": {
+      "in": 0.12,
+      "out": 0.45,
+      "smooth": true
+     }
+    },
+    {
+     "add": [
+      0.85,
+      {
+       "multiply": [
+        0.15,
+        {
+         "wave": {
+          "period": {
+           "random": [
+            1.4,
+            2.0
+           ]
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "facing": "camera"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "spores_mushroom_before",
+ "effect": "mushroom_spores_before",
+ "when": {
+  "profile": [
+   "mushroom_island"
+  ],
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 125,
+  "density": true,
+  "box": [
+   0,
+   10,
+   0,
+   17.5,
+   10,
+   17.5
+  ],
+  "landOn": [
+   "minecraft:brown_mushroom_block",
+   "minecraft:red_mushroom_block",
+   "minecraft:brown_mushroom",
+   "minecraft:red_mushroom"
+  ]
+ },
+ "retired": true
+}

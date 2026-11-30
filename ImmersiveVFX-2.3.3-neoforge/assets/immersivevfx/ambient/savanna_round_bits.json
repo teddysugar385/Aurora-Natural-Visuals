@@ -1,0 +1,14 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "savanna_round_bits",
+ "rebuild": true,
+ "effect": "savanna_round_bits",
+ "when": {
+  "profile": [
+   "savanna",
+   "savanna_wind",
+   "savanna_sandstorm"
+  ],
+  "setting": "windGustsDry"
+ }
+}

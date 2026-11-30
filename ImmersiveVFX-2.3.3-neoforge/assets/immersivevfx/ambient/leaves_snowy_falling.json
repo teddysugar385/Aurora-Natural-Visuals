@@ -1,0 +1,31 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_snowy_falling",
+ "effects": {
+  "minecraft:spruce_leaves": "needle_snowy",
+  "minecraft:oak_leaves": "leaf_oak_snowy",
+  "minecraft:birch_leaves": "leaf_birch_snowy"
+ },
+ "when": {
+  "profile": [
+   "snow"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 300,
+  "density": true,
+  "box": [
+   0,
+   16,
+   0,
+   32,
+   18,
+   32
+  ],
+  "exposedBelow": true
+ },
+ "rebuild": true
+}

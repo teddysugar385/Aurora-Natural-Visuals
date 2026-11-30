@@ -1,0 +1,33 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snow_dust_cold_before",
+ "effect": "snow_dust_before",
+ "when": {
+  "profile": [
+   "cold",
+   "cold_biome"
+  ],
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 80,
+  "density": true,
+  "box": [
+   0,
+   0,
+   0,
+   0,
+   2.5,
+   0
+  ],
+  "landOn": [
+   "minecraft:snow"
+  ],
+  "ring": [
+   6,
+   24
+  ]
+ },
+ "retired": true
+}

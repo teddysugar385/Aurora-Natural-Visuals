@@ -1,0 +1,143 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "soul_flame_wisp",
+ "texture": "soul_wisp_strip",
+ "blend": "translucent",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    0.55,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    1.4,
+    2.4
+   ]
+  },
+  "velocity": [
+   {
+    "random": [
+     -0.12,
+     0.12
+    ]
+   },
+   {
+    "random": [
+     0.35,
+     0.7
+    ]
+   },
+   {
+    "random": [
+     -0.12,
+     0.12
+    ]
+   }
+  ],
+  "motion": {
+   "acceleration": [
+    {
+     "multiply": [
+      0.45,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          0.9,
+          1.4
+         ],
+         "link": "sway"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "sway"
+        }
+       }
+      }
+     ]
+    },
+    0.1,
+    {
+     "multiply": [
+      0.45,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          1.1,
+          1.6
+         ],
+         "link": "sway2"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "sway2"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "drag": 0.45
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.45,
+      0.75
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.1,
+      "out": 0.25,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera_upright",
+  "onlyIn": [
+   "air"
+  ],
+  "color": "#5b4538",
+  "alpha": {
+   "multiply": [
+    0.6,
+    {
+     "fade": {
+      "in": 0.1,
+      "out": 0.25,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "sprite": {
+   "grid": [
+    16,
+    1
+   ],
+   "frame": "over_life"
+  }
+ }
+}

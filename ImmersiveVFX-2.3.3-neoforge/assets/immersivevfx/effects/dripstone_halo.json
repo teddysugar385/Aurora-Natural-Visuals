@@ -1,0 +1,89 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "dripstone_halo",
+ "texture": "halo_dripstone",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 3.6
+   },
+   "max": 80
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    5,
+    0
+   ],
+   "halfSize": [
+    15,
+    9,
+    15
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "lifetime": {
+   "random": [
+    4.5,
+    6.5
+   ]
+  },
+  "speed": {
+   "random": [
+    0.2,
+    0.45
+   ]
+  },
+  "motion": {
+   "drag": 0.2
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      2.2,
+      2.9
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.3,
+      "out": 0.35,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "color": "#ffb066"
+ }
+}

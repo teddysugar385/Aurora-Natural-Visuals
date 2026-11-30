@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "basalt_deltas_glow_halo",
+ "rebuild": true,
+ "effect": "basalt_deltas_glow_halo",
+ "when": {
+  "profile": [
+   "basalt_deltas"
+  ],
+  "setting": "specks"
+ }
+}

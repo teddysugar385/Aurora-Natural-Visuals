@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "rain_veil_before",
+ "effect": "rain_veil_before",
+ "when": {
+  "profile": [
+   "rain"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "weatherMist"
+ },
+ "retired": true
+}

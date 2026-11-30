@@ -1,0 +1,144 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "lush_caves_spore_mote_before",
+ "texture": "mote",
+ "blend": "translucent",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 40.0
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    0,
+    {
+     "random": [
+      -5.0,
+      20.0
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "radius": {
+    "random": [
+     4.0,
+     16.0
+    ],
+    "per": "particle"
+   },
+   "normal": "y",
+   "surfaceOnly": true,
+   "direction": [
+    {
+     "random": [
+      -1.5,
+      -0.2
+     ]
+    },
+    {
+     "random": [
+      -1.5,
+      -0.2
+     ]
+    },
+    {
+     "random": [
+      -1.5,
+      -0.2
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    3.0,
+    5.0
+   ]
+  },
+  "speed": {
+   "random": [
+    0.3,
+    1.5
+   ]
+  },
+  "size": {
+   "multiply": [
+    0.08,
+    {
+     "add": [
+      {
+       "random": [
+        0,
+        0.03
+       ],
+       "link": "grain"
+      },
+      {
+       "fade": {
+        "in": 0.3,
+        "out": 0.3,
+        "smooth": true
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "color": "#436329",
+  "alpha": {
+   "overLife": {
+    "keys": [
+     [
+      0,
+      0
+     ],
+     [
+      0.1,
+      0.55
+     ],
+     [
+      0.2,
+      0.86
+     ],
+     [
+      0.33,
+      1
+     ],
+     [
+      0.5,
+      0.84
+     ],
+     [
+      0.67,
+      0.5
+     ],
+     [
+      0.8,
+      0.22
+     ],
+     [
+      0.9,
+      0.06
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   }
+  }
+ }
+}

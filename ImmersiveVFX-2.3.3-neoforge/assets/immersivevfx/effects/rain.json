@@ -1,0 +1,71 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "rain",
+ "texture": "rain_sheet",
+ "blend": "translucent",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 291
+   },
+   "max": 1455
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0.0,
+    34,
+    0
+   ],
+   "halfSize": [
+    21,
+    0,
+    21
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 2.96,
+  "velocity": [
+   0,
+   {
+    "random": [
+     -31,
+     -25
+    ]
+   },
+   0
+  ],
+  "motion": {
+   "gravity": 2.5
+  },
+  "size": [
+   6.8,
+   {
+    "random": [
+     2.0,
+     2.48
+    ]
+   }
+  ],
+  "color": "#96a4ca",
+  "alpha": 0.13,
+  "facing": "look_at_upright",
+  "collide": {
+   "fluids": true,
+   "radius": 0.1,
+   "dieOnContact": true
+  }
+ },
+ "events": {
+  "onDeath": [
+   {
+    "spawn": "rain_ripple",
+    "chance": 0.45
+   }
+  ]
+ }
+}

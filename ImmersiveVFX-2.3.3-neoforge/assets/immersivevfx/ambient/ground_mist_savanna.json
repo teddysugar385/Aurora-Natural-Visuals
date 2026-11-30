@@ -1,0 +1,33 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "ground_mist_savanna",
+ "effect": "ground_mist_savanna",
+ "when": {
+  "profile": [
+   "savanna"
+  ],
+  "setting": "groundMistDry"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 90,
+  "density": true,
+  "radius": 30,
+  "startHeight": 20,
+  "maxDistance": 40,
+  "cone": 10,
+  "passThrough": [
+   "air",
+   "minecraft:short_grass",
+   "minecraft:tall_grass",
+   "minecraft:fern",
+   "minecraft:large_fern",
+   "minecraft:dead_bush",
+   "#minecraft:flowers",
+   "#minecraft:leaves"
+  ],
+  "landOn": [
+   "minecraft:grass_block"
+  ]
+ }
+}

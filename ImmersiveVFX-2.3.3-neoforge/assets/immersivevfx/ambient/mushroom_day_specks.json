@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "mushroom_day_specks",
+ "effect": "mushroom_day_specks",
+ "when": {
+  "profile": [
+   "mushroom_island"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

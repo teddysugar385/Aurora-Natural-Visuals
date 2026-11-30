@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "mushroom_night_specks",
+ "effect": "mushroom_night_specks",
+ "when": {
+  "profile": [
+   "mushroom_island"
+  ],
+  "time": "night",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

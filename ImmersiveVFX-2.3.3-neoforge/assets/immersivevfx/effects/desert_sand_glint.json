@@ -1,0 +1,60 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "desert_sand_glint",
+ "texture": "pixel_white",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    0.05,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    0.4,
+    0.9
+   ]
+  },
+  "speed": 0,
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.04,
+      0.07
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.4,
+      "out": 0.6
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "color": "#fff9d6",
+  "alpha": {
+   "multiply": [
+    1.0,
+    {
+     "fade": {
+      "in": 0.4,
+      "out": 0.6
+     }
+    }
+   ]
+  }
+ }
+}

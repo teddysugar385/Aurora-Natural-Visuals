@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "badlands_wind_dust",
+ "rebuild": true,
+ "effect": "badlands_wind_dust",
+ "when": {
+  "profile": [
+   "mesa_sand_wind"
+  ],
+  "setting": "sandWind"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "swamp_night_specks",
+ "effect": "swamp_night_specks",
+ "when": {
+  "profile": [
+   "swamp"
+  ],
+  "time": "night",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

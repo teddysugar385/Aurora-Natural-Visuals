@@ -1,0 +1,27 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_taiga_before",
+ "effects": {
+  "minecraft:spruce_leaves": "needle_taiga_before"
+ },
+ "when": {
+  "profile": [
+   "taiga"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 1000,
+  "density": true,
+  "box": [
+   0,
+   35,
+   0,
+   35,
+   35,
+   35
+  ]
+ },
+ "retired": true
+}

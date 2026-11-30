@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "warped_forest_glow_motes",
+ "rebuild": true,
+ "effect": "warped_forest_glow_motes",
+ "when": {
+  "profile": [
+   "warped_forest"
+  ],
+  "setting": "specks"
+ }
+}

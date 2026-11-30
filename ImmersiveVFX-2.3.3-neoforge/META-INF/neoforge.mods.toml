@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+showAsResourcePack=false
+
+[[mods]]
+modId="immersivevfx"
+version="2.3.3"
+displayName="ImmersiveVFX"
+iconFile="immersivevfx_logo.png"
+iconBlur=false
+authors="Shinyflvres"
+credits="Inspired by the original add-on 'Realistic Biomes' by Oreville Studios. No assets/code is included of the original - Recreated/similar assets: End/Nether particles, wind sway, firefly particles, dust/desert particles, rain particles. Biome fog colors taken from the original."
+description='''
+Living atmosphere for every biome. Fog, light and particles change with the biome, the time of day and the weather.
+'''
+
+[[dependencies.immersivevfx]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.3.0.80,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[mixins]]
+config="immersivevfx.mixins.json"
+
+[[dependencies.immersivevfx]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.3]"
+    ordering="NONE"
+    side="CLIENT"

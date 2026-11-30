@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "crimson_forest_glow_motes",
+ "rebuild": true,
+ "effect": "crimson_forest_glow_motes",
+ "when": {
+  "profile": [
+   "crimson_forest"
+  ],
+  "setting": "specks"
+ }
+}

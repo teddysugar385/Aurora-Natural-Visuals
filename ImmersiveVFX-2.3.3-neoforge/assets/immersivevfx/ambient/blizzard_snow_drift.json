@@ -1,0 +1,38 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "blizzard_snow_drift",
+ "effect": "blizzard_snow_drift",
+ "when": {
+  "profile": [
+   "blizzard"
+  ],
+  "visuals": "not_vanilla"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 220,
+  "density": true,
+  "radius": 22,
+  "startHeight": 12,
+  "maxDistance": 30,
+  "cone": 0,
+  "passThrough": [
+   "air",
+   "#minecraft:replaceable"
+  ],
+  "landOn": [
+   "minecraft:snow",
+   "minecraft:snow_block",
+   "minecraft:powder_snow",
+   "minecraft:ice",
+   "minecraft:packed_ice",
+   "minecraft:blue_ice",
+   "minecraft:grass_block",
+   "minecraft:dirt",
+   "minecraft:stone",
+   "minecraft:gravel",
+   "minecraft:spruce_leaves"
+  ]
+ },
+ "rebuild": true
+}

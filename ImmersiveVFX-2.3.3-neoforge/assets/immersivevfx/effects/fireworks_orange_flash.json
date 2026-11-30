@@ -1,0 +1,62 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_orange_flash",
+ "texture": "firework_flash_crop",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point"
+  }
+ },
+ "particle": {
+  "lifetime": 1.8,
+  "speed": 0,
+  "size": {
+   "multiply": [
+    238,
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0.3
+       ],
+       [
+        0.45,
+        0.85
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "ease": "smooth"
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "color": "#ff7c44",
+  "alpha": {
+   "overLife": {
+    "keys": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "ease": "smooth"
+   }
+  }
+ }
+}

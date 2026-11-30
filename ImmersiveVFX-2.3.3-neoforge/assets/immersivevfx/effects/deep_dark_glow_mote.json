@@ -1,0 +1,117 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "deep_dark_glow_mote",
+ "texture": "glow_square",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 70
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    -2,
+    0
+   ],
+   "halfSize": [
+    24,
+    10,
+    24
+   ],
+   "direction": [
+    {
+     "random": [
+      -0.3,
+      0.3
+     ]
+    },
+    1,
+    {
+     "random": [
+      -0.3,
+      0.3
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "lifetime": {
+   "random": [
+    2.4,
+    4.0
+   ]
+  },
+  "speed": {
+   "random": [
+    0.7,
+    1.6
+   ]
+  },
+  "motion": {
+   "drag": 0.35
+  },
+  "size": {
+   "either": [
+    {
+     "multiply": [
+      0.13,
+      {
+       "fade": {
+        "in": 0.25,
+        "out": 0.3,
+        "smooth": true
+       }
+      }
+     ]
+    },
+    {
+     "multiply": [
+      0.075,
+      {
+       "fade": {
+        "in": 0.25,
+        "out": 0.3,
+        "smooth": true
+       }
+      }
+     ]
+    }
+   ],
+   "chance": 0.12,
+   "link": "big"
+  },
+  "alpha": {
+   "add": [
+    0.75,
+    {
+     "multiply": [
+      0.25,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          0.6,
+          1.2
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "color": "#009295"
+ }
+}

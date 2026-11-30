@@ -1,0 +1,166 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "soul_sand_valley_glow_motes",
+ "texture": "glow_square_large",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 32
+   },
+   "max": 420
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    {
+     "random": [
+      -4,
+      10
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "halfSize": [
+    20,
+    0,
+    20
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      -0.3,
+      0.6
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    6.0,
+    9.5
+   ]
+  },
+  "speed": {
+   "random": [
+    0.08,
+    0.25
+   ]
+  },
+  "motion": {
+   "acceleration": [
+    {
+     "multiply": [
+      0.16,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          2.8,
+          4.4
+         ],
+         "link": "sway"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "sway"
+        }
+       }
+      }
+     ]
+    },
+    0.03,
+    {
+     "multiply": [
+      0.16,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          3.2,
+          5.0
+         ],
+         "link": "sway2"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "sway2"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "drag": 0.55
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.1,
+      0.17
+     ],
+     "link": "size"
+    },
+    {
+     "fade": {
+      "in": 0.15,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "dieNearerThan": 1.0,
+  "color": "#01a2a7",
+  "alpha": {
+   "multiply": [
+    1.0,
+    {
+     "fade": {
+      "in": 0.2,
+      "out": 0.35,
+      "smooth": true
+     }
+    },
+    {
+     "cameraDistance": {
+      "fadeIn": [
+       1.0,
+       3.0
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

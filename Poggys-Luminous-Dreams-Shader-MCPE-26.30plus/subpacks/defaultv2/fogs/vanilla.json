@@ -1,0 +1,69 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "pbr:vanilla_test"
+    },
+    "distance": {
+      "water": {
+        "fog_start": 0.7,
+        "fog_end": 16,
+        "fog_color": "#005c7d",
+        "render_distance_type": "fixed"
+      }
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.2,
+          "zero_density_height": 99,
+          "max_density_height": 64,
+          "uniform": false
+        },
+        "water": {
+          "max_density": 0.05,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.0166,
+            0.0166,
+            0.0166
+          ],
+          "absorption": [
+            0.0,
+            0.0,
+            0.0
+          ]
+
+        },
+        "water": {
+          "scattering": [
+            0.0166,
+            0.0166,
+            0.0166
+          ],
+          "absorption": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "cloud": {
+          "scattering": [
+            0.00055,
+            0.00055,
+            0.00055
+          ],
+          "absorption": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

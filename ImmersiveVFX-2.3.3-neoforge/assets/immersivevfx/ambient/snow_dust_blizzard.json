@@ -1,0 +1,33 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snow_dust_blizzard",
+ "effect": "snow_dust",
+ "when": {
+  "profile": [
+   "blizzard"
+  ],
+  "visuals": "not_vanilla",
+  "time": "day",
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 80,
+  "density": true,
+  "box": [
+   0,
+   0,
+   0,
+   0,
+   2.5,
+   0
+  ],
+  "landOn": [
+   "minecraft:snow"
+  ],
+  "ring": [
+   6,
+   24
+  ]
+ }
+}

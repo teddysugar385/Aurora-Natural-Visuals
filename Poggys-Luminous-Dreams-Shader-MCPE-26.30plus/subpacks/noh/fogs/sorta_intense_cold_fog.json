@@ -1,0 +1,49 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "pbr:sorta_intense_cold_fog"
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 1,
+          "zero_density_height": 128,
+          "max_density_height": 64,
+          "uniform": false
+        },
+        "water": {
+          "max_density": 1.0,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.0135,
+            0.0135,
+            0.0269
+          ],
+          "absorption": [
+            0.002,
+            0.0008,
+            0.0
+          ]
+
+        },
+        "cloud": {
+          "scattering": [
+            0.100,
+            0.100,
+            0.100
+          ],
+          "absorption": [
+            0.003,
+            0.003,
+            0.003
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "pbr:mild_fog_forest"
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.83,
+          "zero_density_height": 107,
+          "max_density_height": 74,
+          "uniform": false
+        },
+        "water": {
+          "max_density": 1.0,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "cloud": {
+          "scattering": [
+            0.0185,
+            0.0185,
+            0.0185
+          ],
+          "absorption": [
+            0.003,
+            0.003,
+            0.003
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_cactus",
+ "effects": {
+  "minecraft:cactus": "petal_cactus"
+ },
+ "when": {
+  "profile": [
+   "desert"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 38,
+  "density": true,
+  "box": [
+   0,
+   1,
+   0,
+   0,
+   1.2,
+   0
+  ],
+  "radius": 13
+ },
+ "rebuild": true
+}

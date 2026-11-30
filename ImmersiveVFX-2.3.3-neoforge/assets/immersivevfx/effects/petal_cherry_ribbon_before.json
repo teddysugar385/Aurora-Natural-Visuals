@@ -1,0 +1,194 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "petal_cherry_ribbon_before",
+ "texture": "petal_cherry",
+ "textureColors": true,
+ "blend": "cutout",
+ "lighting": "world",
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 60
+  },
+  "shape": {
+   "type": "point"
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    5,
+    8
+   ]
+  },
+  "path": {
+   "position": [
+    {
+     "add": [
+      {
+       "age": 10
+      },
+      {
+       "multiply": [
+        {
+         "random": [
+          -0.5,
+          0.5
+         ],
+         "link": "row"
+        },
+        {
+         "random": [
+          10,
+          15
+         ],
+         "per": "emitter"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "add": [
+      {
+       "multiply": [
+        0.25,
+        {
+         "wave": {
+          "period": 1.2,
+          "phase": {
+           "random": [
+            0,
+            6
+           ],
+           "link": "row"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "multiply": [
+        {
+         "random": [
+          -1.8,
+          1.8
+         ],
+         "link": "lift"
+        },
+        {
+         "overLife": {
+          "keys": [
+           [
+            0,
+            1
+           ],
+           [
+            0.5,
+            1
+           ],
+           [
+            1,
+            0.25
+           ]
+          ],
+          "ease": "smooth"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "add": [
+      {
+       "multiply": [
+        0.25,
+        {
+         "wave": {
+          "period": 1.2,
+          "phase": {
+           "random": [
+            0.25,
+            6.25
+           ],
+           "link": "row"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "multiply": [
+        {
+         "random": [
+          -1.8,
+          1.8
+         ],
+         "link": "side"
+        },
+        {
+         "overLife": {
+          "keys": [
+           [
+            0,
+            1
+           ],
+           [
+            0.5,
+            1
+           ],
+           [
+            1,
+            0.25
+           ]
+          ],
+          "ease": "smooth"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -360,
+     360
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.4375,
+    {
+     "fade": {
+      "in": 0.3,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  }
+ }
+}

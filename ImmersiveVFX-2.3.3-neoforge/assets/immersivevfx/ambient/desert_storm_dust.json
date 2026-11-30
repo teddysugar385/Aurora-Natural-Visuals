@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "desert_storm_dust",
+ "rebuild": true,
+ "effect": "desert_storm_dust",
+ "when": {
+  "profile": [
+   "desert_sandstorm"
+  ],
+  "setting": "sandStorm"
+ },
+ "density": 2.2
+}

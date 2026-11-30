@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "savanna_night_specks",
+ "effect": "savanna_night_specks",
+ "when": {
+  "profile": [
+   "savanna"
+  ],
+  "time": "night",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "caves_dust_mote_before",
+ "effect": "caves_dust_mote_before",
+ "when": {
+  "profile": [
+   "caves"
+  ],
+  "setting": "specks"
+ },
+ "retired": true
+}

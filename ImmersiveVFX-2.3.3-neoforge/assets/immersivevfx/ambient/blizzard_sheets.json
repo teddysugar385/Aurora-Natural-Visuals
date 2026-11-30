@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "blizzard_sheets",
+ "effect": "blizzard_sheets",
+ "when": {
+  "profile": [
+   "blizzard"
+  ],
+  "visuals": "not_vanilla"
+ },
+ "rebuild": true
+}

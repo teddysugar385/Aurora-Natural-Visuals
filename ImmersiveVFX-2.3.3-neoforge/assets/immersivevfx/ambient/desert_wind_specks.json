@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "desert_wind_specks",
+ "rebuild": true,
+ "effect": "desert_wind_specks",
+ "when": {
+  "profile": [
+   "desert_sand_wind"
+  ],
+  "setting": "sandWind"
+ }
+}

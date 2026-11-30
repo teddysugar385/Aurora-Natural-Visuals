@@ -1,0 +1,77 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_orange_star",
+ "texture": "glow_square_large",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "direction": [
+    {
+     "var": "dir_x"
+    },
+    {
+     "var": "dir_y"
+    },
+    {
+     "var": "dir_z"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 2.0,
+  "speed": {
+   "var": "pace"
+  },
+  "motion": {
+   "gravity": 1.2,
+   "drag": 2.0
+  },
+  "size": 1.19,
+  "facing": "camera",
+  "color": "#ffb85b",
+  "alpha": {
+   "overLife": {
+    "keys": [
+     [
+      0,
+      1
+     ],
+     [
+      0.25,
+      1
+     ],
+     [
+      0.5,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "ease": "smooth"
+   }
+  }
+ },
+ "events": {
+  "every": {
+   "seconds": 0.3,
+   "from": 0.2,
+   "until": 1.1,
+   "actions": [
+    {
+     "spawn": "fireworks_orange_crackle",
+     "chance": 0.6
+    }
+   ]
+  }
+ }
+}

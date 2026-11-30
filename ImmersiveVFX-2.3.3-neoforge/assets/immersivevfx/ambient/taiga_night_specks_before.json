@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "taiga_night_specks_before",
+ "effect": "taiga_night_specks_before",
+ "when": {
+  "profile": [
+   "taiga"
+  ],
+  "time": "night",
+  "setting": "specks"
+ },
+ "retired": true
+}

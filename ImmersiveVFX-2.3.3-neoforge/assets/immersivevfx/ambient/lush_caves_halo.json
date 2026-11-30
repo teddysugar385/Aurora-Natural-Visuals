@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "lush_caves_halo",
+ "rebuild": true,
+ "effect": "lush_caves_halo",
+ "when": {
+  "profile": [
+   "lush_caves"
+  ],
+  "setting": "specks"
+ }
+}

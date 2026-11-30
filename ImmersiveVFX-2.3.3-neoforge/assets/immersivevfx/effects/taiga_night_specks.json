@@ -1,0 +1,92 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "taiga_night_specks",
+ "texture": "mote",
+ "blend": "cutout",
+ "lighting": "world_night_dimmed",
+ "tint": "grass",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 24
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    6,
+    0
+   ],
+   "halfSize": [
+    22,
+    11,
+    22
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      -0.5,
+      0.5
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    3.2,
+    5.4
+   ]
+  },
+  "speed": {
+   "random": [
+    0.3,
+    0.7
+   ]
+  },
+  "motion": {
+   "drag": 0.3
+  },
+  "size": {
+   "multiply": [
+    0.06,
+    {
+     "random": [
+      0.85,
+      1.15
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.25,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "alpha": 1.0,
+  "color": "#609978"
+ }
+}

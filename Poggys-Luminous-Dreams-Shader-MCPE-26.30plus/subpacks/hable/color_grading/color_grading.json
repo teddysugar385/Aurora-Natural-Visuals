@@ -1,0 +1,29 @@
+{
+    "minecraft:color_grading_settings": {
+        "description": {
+            "identifier": "my_pack:default_color_grading"
+        },
+        "color_grading": {
+            "midtones": {
+                "contrast": [
+                    1.449,
+                    1.449,
+                    1.449
+                ],
+                "gamma": [
+                    1.47,
+                    1.47,
+                    1.47
+                ],
+                "saturation": [
+                    1.4,
+                    1.4,
+                    1.4
+                ]
+            }
+        },
+        "tone_mapping": {
+            "operator": "aces"
+        }
+    }
+}

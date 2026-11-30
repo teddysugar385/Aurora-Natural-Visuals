@@ -1,0 +1,28 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_lush_before",
+ "effects": {
+  "minecraft:cave_vines": "leaf_lush_before",
+  "minecraft:cave_vines_plant": "leaf_lush_before"
+ },
+ "when": {
+  "profile": [
+   "lush_caves"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 500,
+  "density": true,
+  "box": [
+   0,
+   20,
+   0,
+   35,
+   20,
+   35
+  ]
+ },
+ "retired": true
+}

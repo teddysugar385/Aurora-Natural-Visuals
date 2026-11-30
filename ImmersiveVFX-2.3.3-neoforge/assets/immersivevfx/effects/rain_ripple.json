@@ -1,0 +1,60 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "rain_ripple",
+ "texture": "splash_ring",
+ "blend": "translucent",
+ "lighting": "world",
+ "pass": "after_water",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1,
+   "nearCamera": 11
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    0.04,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    0.28,
+    0.48
+   ]
+  },
+  "size": {
+   "random": [
+    0.22,
+    0.42
+   ]
+  },
+  "color": "#a7b5cf",
+  "alpha": {
+   "fade": {
+    "out": 0.55
+   }
+  },
+  "facing": "flat_xz",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "over_life"
+  }
+ },
+ "events": {
+  "onSpawn": [
+   {
+    "spawn": "rain_droplet",
+    "chance": 0.7
+   }
+  ]
+ }
+}

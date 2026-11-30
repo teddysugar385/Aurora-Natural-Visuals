@@ -1,0 +1,94 @@
+{
+    "minecraft:color_grading_settings": {
+        "description": {
+            "identifier": "my_pack:default_color_grading"
+        },
+        "color_grading": {
+            "midtones": {
+                "contrast": [
+                    1.2,
+                    1.2,
+                    1.2
+                ],
+                "gain": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "gamma": [
+                    2.2,
+                    2.2,
+                    2.2
+                ],
+                "offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "saturation": [
+                    1.78,
+                    1.78,
+                    1.78
+                ]
+            },
+            "shadows": {
+                "shadowsMax": 0.7,
+                "contrast": [
+                    1.7,
+                    1.7,
+                    1.7
+                ],
+                "gain": [
+                    1.2,
+                    1.2,
+                    1.2
+                ],
+                "gamma": [
+                    2.2,
+                    2.2,
+                    2.2
+                ],
+                "offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "saturation": [
+                    1.05,
+                    1.05,
+                    1.05
+                ]
+            },
+            "highlights": {
+                "contrast": [
+                    1.2,
+                    1.2,
+                    1.2
+                ],
+                "gain": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "gamma": [
+                    2.2,
+                    2.2,
+                    2.2
+                ],
+                "offset": [
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "saturation": [
+                    1.78,
+                    1.78,
+                    1.78
+                ]
+            }
+        },
+        "tone_mapping": {
+            "operator": "aces"
+        }
+    }
+}

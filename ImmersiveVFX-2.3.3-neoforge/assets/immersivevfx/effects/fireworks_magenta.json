@@ -1,0 +1,58 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_magenta",
+ "texture": "pixel_white",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1,
+   "nearCamera": 160
+  },
+  "shape": {
+   "type": "point"
+  }
+ },
+ "particle": {
+  "lifetime": 0.05,
+  "speed": 0,
+  "size": 0,
+  "facing": "camera",
+  "color": "#000000",
+  "alpha": 0
+ },
+ "events": {
+  "onSpawn": [
+   {
+    "spawn": [
+     "fireworks_magenta_rocket",
+     "fireworks_magenta_rocket_trail",
+     "fireworks_magenta_rocket_glow",
+     "fireworks_magenta_rocket_halo"
+    ],
+    "with": {
+     "tilt_x": {
+      "random": [
+       -0.22,
+       0.22
+      ]
+     },
+     "tilt_z": {
+      "random": [
+       -0.22,
+       0.22
+      ]
+     },
+     "climb": {
+      "random": [
+       56,
+       63
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

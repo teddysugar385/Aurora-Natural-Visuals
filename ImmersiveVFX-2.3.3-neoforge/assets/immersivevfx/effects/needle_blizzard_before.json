@@ -1,0 +1,105 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "needle_blizzard_before",
+ "texture": "needle_spruce",
+ "blend": "cutout",
+ "lighting": "world",
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "emitter": {
+  "mode": "once",
+  "duration": 1,
+  "rate": {
+   "perSecond": 10,
+   "max": 10
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -0.1,
+      0.1
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.1,
+      0.1
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.1,
+      0.1
+     ],
+     "per": "particle"
+    }
+   ],
+   "direction": [
+    17,
+    {
+     "random": [
+      -2.2,
+      -1.2
+     ]
+    },
+    {
+     "random": [
+      -3,
+      3
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    1,
+    2
+   ]
+  },
+  "speed": {
+   "random": [
+    10,
+    20
+   ]
+  },
+  "motion": {
+   "acceleration": [
+    0.25,
+    0,
+    0
+   ],
+   "gravity": 0.2
+  },
+  "size": {
+   "multiply": [
+    0.3125,
+    {
+     "fade": {
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "velocity",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air",
+   "minecraft:spruce_leaves"
+  ],
+  "color": "#5e9374"
+ }
+}

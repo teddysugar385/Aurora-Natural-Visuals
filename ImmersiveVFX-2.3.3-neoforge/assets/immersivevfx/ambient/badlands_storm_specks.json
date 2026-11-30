@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "badlands_storm_specks",
+ "rebuild": true,
+ "effect": "badlands_storm_specks",
+ "when": {
+  "profile": [
+   "mesa_sandstorm"
+  ],
+  "setting": "sandStorm"
+ }
+}

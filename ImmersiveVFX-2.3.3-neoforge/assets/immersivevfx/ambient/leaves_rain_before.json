@@ -1,0 +1,31 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_rain_before",
+ "effects": {
+  "minecraft:jungle_leaves": "leaf_jungle_rain_before",
+  "minecraft:oak_leaves": "leaf_oak_rain_before",
+  "minecraft:birch_leaves": "leaf_birch_rain_before",
+  "minecraft:spruce_leaves": "needle_rain_before"
+ },
+ "when": {
+  "profile": [
+   "rain"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 1000,
+  "density": true,
+  "box": [
+   0,
+   40,
+   0,
+   35,
+   40,
+   35
+  ]
+ },
+ "retired": true
+}

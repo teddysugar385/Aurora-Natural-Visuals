@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "birch_day_specks_before",
+ "effect": "birch_day_specks_before",
+ "when": {
+  "profile": [
+   "birch"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "retired": true
+}

@@ -1,0 +1,27 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_forest_before",
+ "effects": {
+  "minecraft:oak_leaves": "leaf_forest_oak_before"
+ },
+ "when": {
+  "profile": [
+   "forest"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 1000,
+  "density": true,
+  "box": [
+   0,
+   20,
+   0,
+   35,
+   20,
+   35
+  ]
+ },
+ "retired": true
+}

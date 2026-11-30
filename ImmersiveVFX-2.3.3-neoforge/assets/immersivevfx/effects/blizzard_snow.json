@@ -1,0 +1,176 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "blizzard_snow",
+ "texture": "snow_dots",
+ "blend": "cutout",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 900
+   },
+   "max": 5000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    -14,
+    5,
+    0
+   ],
+   "halfSize": [
+    22,
+    9,
+    22
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    3,
+    5.5
+   ]
+  },
+  "velocity": [
+   {
+    "random": [
+     6,
+     16
+    ]
+   },
+   {
+    "random": [
+     -2.8,
+     -1.2
+    ]
+   },
+   {
+    "random": [
+     -1.2,
+     1.2
+    ]
+   }
+  ],
+  "motion": {
+   "acceleration": [
+    {
+     "multiply": [
+      {
+       "random": [
+        1.4,
+        4.5
+       ],
+       "link": "flutter"
+      },
+      {
+       "wave": {
+        "period": 0.9,
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "phase"
+        }
+       }
+      }
+     ]
+    },
+    0,
+    {
+     "multiply": [
+      {
+       "random": [
+        1.4,
+        4.5
+       ],
+       "link": "flutter"
+      },
+      {
+       "wave": {
+        "period": 1.05,
+        "phase": {
+         "add": [
+          {
+           "random": [
+            0,
+            1
+           ],
+           "link": "phase"
+          },
+          0.25
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.1,
+      0.24
+     ],
+     "link": "shade"
+    },
+    {
+     "fade": {
+      "in": 0.05,
+      "out": 0.1,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "color": [
+   {
+    "multiply": [
+     {
+      "random": [
+       0.9,
+       1.0
+      ],
+      "link": "shade"
+     },
+     0.93
+    ]
+   },
+   {
+    "multiply": [
+     {
+      "random": [
+       0.9,
+       1.0
+      ],
+      "link": "shade"
+     },
+     0.97
+    ]
+   },
+   {
+    "random": [
+     0.9,
+     1.0
+    ],
+    "link": "shade"
+   }
+  ],
+  "sprite": {
+   "grid": [
+    4,
+    1
+   ],
+   "frame": "random"
+  }
+ }
+}

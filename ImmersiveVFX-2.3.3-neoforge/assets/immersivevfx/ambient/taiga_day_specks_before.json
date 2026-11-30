@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "taiga_day_specks_before",
+ "effect": "taiga_day_specks_before",
+ "when": {
+  "profile": [
+   "taiga"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "retired": true
+}

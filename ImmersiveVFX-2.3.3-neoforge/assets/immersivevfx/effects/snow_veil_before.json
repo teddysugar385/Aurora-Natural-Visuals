@@ -1,0 +1,98 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "snow_veil_before",
+ "texture": "veil_puff",
+ "blend": "additive",
+ "lighting": "world_at_night",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 10
+   },
+   "max": 200
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    16,
+    0
+   ],
+   "halfSize": [
+    16,
+    0,
+    16
+   ],
+   "surfaceOnly": true,
+   "direction": [
+    0,
+    -1,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 6,
+  "speed": 2,
+  "motion": {
+   "gravity": 0.2
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   }
+  },
+  "size": {
+   "random": [
+    8,
+    10
+   ]
+  },
+  "color": "#ffffff",
+  "alpha": {
+   "multiply": [
+    0.05,
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0
+       ],
+       [
+        0.1,
+        0.5
+       ],
+       [
+        0.25,
+        0.9
+       ],
+       [
+        0.4,
+        1.0
+       ],
+       [
+        0.6,
+        0.8
+       ],
+       [
+        0.8,
+        0.39
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "facing": "camera"
+ }
+}

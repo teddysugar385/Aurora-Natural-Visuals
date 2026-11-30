@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "pale_garden_day_halo",
+ "effect": "pale_garden_day_halo",
+ "when": {
+  "profile": [
+   "pale_garden"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

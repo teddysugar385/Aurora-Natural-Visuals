@@ -1,0 +1,40 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "ground_mist_pale_garden_night",
+ "effect": "ground_mist_pale_garden_night",
+ "when": {
+  "profile": [
+   "pale_garden"
+  ],
+  "time": "night",
+  "setting": "groundMistDry"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 80,
+  "density": true,
+  "radius": 30,
+  "startHeight": 20,
+  "maxDistance": 40,
+  "cone": 10,
+  "passThrough": [
+   "air",
+   "minecraft:pale_hanging_moss",
+   "minecraft:pale_oak_log",
+   "minecraft:tall_grass",
+   "minecraft:fern",
+   "minecraft:large_fern",
+   "minecraft:dead_bush",
+   "#minecraft:flowers",
+   "#minecraft:leaves"
+  ],
+  "landOn": [
+   "minecraft:grass_block",
+   "minecraft:pale_moss_block",
+   "minecraft:pale_moss_carpet",
+   "minecraft:short_grass",
+   "minecraft:closed_eyeblossom",
+   "minecraft:open_eyeblossom"
+  ]
+ }
+}

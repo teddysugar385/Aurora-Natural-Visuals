@@ -1,0 +1,32 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "watcher_eyes_before",
+ "effect": "watcher_eyes_before",
+ "when": {
+  "profile": [
+   "pale_garden"
+  ],
+  "time": "night",
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 5,
+  "density": true,
+  "radius": 30,
+  "startHeight": 20,
+  "maxDistance": 40,
+  "cone": 10,
+  "passThrough": [
+   "air",
+   "minecraft:pale_hanging_moss",
+   "minecraft:pale_oak_log"
+  ],
+  "landOn": [
+   "minecraft:grass_block",
+   "minecraft:pale_moss_block",
+   "minecraft:pale_moss_carpet"
+  ]
+ },
+ "retired": true
+}

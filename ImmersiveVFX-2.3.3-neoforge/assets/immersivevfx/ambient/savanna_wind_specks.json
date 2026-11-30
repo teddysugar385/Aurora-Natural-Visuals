@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "savanna_wind_specks",
+ "rebuild": true,
+ "effect": "savanna_wind_specks",
+ "when": {
+  "profile": [
+   "savanna_wind"
+  ],
+  "setting": "sandWind"
+ }
+}

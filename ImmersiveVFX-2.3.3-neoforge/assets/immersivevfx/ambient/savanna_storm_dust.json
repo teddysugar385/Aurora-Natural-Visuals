@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "savanna_storm_dust",
+ "rebuild": true,
+ "effect": "savanna_storm_dust",
+ "when": {
+  "profile": [
+   "savanna_sandstorm"
+  ],
+  "setting": "sandStorm"
+ },
+ "density": 2.2
+}

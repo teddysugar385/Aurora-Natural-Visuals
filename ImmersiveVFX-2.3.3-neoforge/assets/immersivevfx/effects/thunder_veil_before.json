@@ -1,0 +1,70 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "thunder_veil_before",
+ "texture": "veil_puff",
+ "blend": "translucent",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 20
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    -32,
+    40,
+    0
+   ],
+   "halfSize": [
+    24,
+    0,
+    24
+   ],
+   "direction": [
+    1,
+    -1,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 1.25,
+  "speed": {
+   "random": [
+    32,
+    40
+   ]
+  },
+  "motion": {
+   "gravity": 4
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   }
+  },
+  "size": 16,
+  "color": "#697a8c",
+  "alpha": {
+   "multiply": [
+    0.25,
+    {
+     "fade": {
+      "in": 0.2,
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera"
+ }
+}

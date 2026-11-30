@@ -1,0 +1,142 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "petal_cherry_ribbon",
+ "texture": "petal_cherry",
+ "blend": "cutout",
+ "lighting": "world",
+ "textureColors": true,
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": {
+    "random": [
+     38,
+     56
+    ]
+   }
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -1,
+      1
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.8,
+      0.8
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -6,
+      6
+     ],
+     "per": "particle"
+    }
+   ],
+   "direction": [
+    1,
+    {
+     "random": [
+      -0.05,
+      0.05
+     ]
+    },
+    {
+     "random": [
+      -0.08,
+      0.08
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    5,
+    8
+   ]
+  },
+  "speed": {
+   "random": [
+    7,
+    11
+   ]
+  },
+  "motion": {
+   "drag": 0.12,
+   "acceleration": [
+    0,
+    {
+     "multiply": [
+      0.9,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          1.0,
+          1.5
+         ],
+         "link": "lift"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "row"
+        }
+       }
+      }
+     ]
+    },
+    0
+   ]
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -300,
+     300
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.42,
+    {
+     "fade": {
+      "in": 0.3,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  }
+ }
+}

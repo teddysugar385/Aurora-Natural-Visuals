@@ -1,0 +1,9 @@
+{
+  "mod": "minecraft",
+  "biome": "minecraft:deep_frozen_ocean",
+  "dimension": "minecraft:overworld",
+  "override": {
+    "fogStart": 2,
+    "fogEnd": 150
+  }
+}

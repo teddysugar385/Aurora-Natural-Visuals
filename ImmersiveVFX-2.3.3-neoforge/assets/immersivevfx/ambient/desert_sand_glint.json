@@ -1,0 +1,30 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "desert_sand_glint",
+ "rebuild": true,
+ "effect": "desert_sand_glint",
+ "when": {
+  "profile": [
+   "desert"
+  ],
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 26,
+  "density": true,
+  "radius": 18,
+  "startHeight": 6,
+  "maxDistance": 14,
+  "cone": 0,
+  "passThrough": [
+   "air",
+   "#minecraft:replaceable"
+  ],
+  "landOn": [
+   "minecraft:sand",
+   "minecraft:red_sand",
+   "minecraft:water"
+  ]
+ }
+}

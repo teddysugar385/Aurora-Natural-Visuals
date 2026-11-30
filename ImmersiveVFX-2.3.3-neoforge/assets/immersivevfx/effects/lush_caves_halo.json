@@ -1,0 +1,89 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "lush_caves_halo",
+ "texture": "halo_lush_caves",
+ "blend": "additive",
+ "lighting": "emissive",
+ "textureColors": true,
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 4.5
+   },
+   "max": 80
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "halfSize": [
+    14,
+    7,
+    14
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      -1,
+      -0.3
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "lifetime": {
+   "random": [
+    3.5,
+    5.5
+   ]
+  },
+  "speed": {
+   "random": [
+    0.2,
+    0.45
+   ]
+  },
+  "motion": {
+   "drag": 0.2
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      2.2,
+      2.9
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.3,
+      "out": 0.35,
+      "smooth": true
+     }
+    }
+   ]
+  }
+ }
+}

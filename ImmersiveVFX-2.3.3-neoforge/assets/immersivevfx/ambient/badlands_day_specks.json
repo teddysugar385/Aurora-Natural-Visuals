@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "badlands_day_specks",
+ "effect": "badlands_day_specks",
+ "when": {
+  "profile": [
+   "mesa"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

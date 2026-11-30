@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "cherry_day_specks_before",
+ "effect": "cherry_day_specks_before",
+ "when": {
+  "profile": [
+   "cherry_grove"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "retired": true
+}

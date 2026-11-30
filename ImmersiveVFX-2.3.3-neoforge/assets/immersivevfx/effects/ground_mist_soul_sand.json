@@ -1,0 +1,144 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "ground_mist_soul_sand",
+ "texture": "mist_wisp",
+ "blend": "additive",
+ "lighting": "world",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    8,
+    12
+   ]
+  },
+  "speed": {
+   "random": [
+    0.05,
+    0.2
+   ]
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -12.5,
+     12.5
+    ]
+   }
+  },
+  "size": {
+   "add": [
+    {
+     "random": [
+      4,
+      8
+     ],
+     "link": "size"
+    },
+    {
+     "wave": {
+      "period": 8,
+      "phase": 0.5
+     }
+    },
+    {
+     "multiply": [
+      8,
+      {
+       "cameraDistance": {
+        "fadeIn": [
+         0,
+         32
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "color": "#0fd2d8",
+  "alpha": {
+   "multiply": [
+    0.025,
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0
+       ],
+       [
+        0.1,
+        0.55
+       ],
+       [
+        0.2,
+        0.86
+       ],
+       [
+        0.33,
+        1
+       ],
+       [
+        0.5,
+        0.84
+       ],
+       [
+        0.67,
+        0.5
+       ],
+       [
+        0.8,
+        0.22
+       ],
+       [
+        0.9,
+        0.06
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "cameraDistance": {
+      "fadeIn": [
+       3,
+       12
+      ],
+      "fadeOut": [
+       32,
+       64
+      ]
+     }
+    }
+   ]
+  },
+  "facing": "look_at",
+  "sprite": {
+   "mirror": "random_xy"
+  }
+ }
+}

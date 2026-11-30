@@ -1,0 +1,161 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "sunbeam",
+ "texture": "light_shaft_beam_crop",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "multiply": [
+      {
+       "var": "sun_x"
+      },
+      {
+       "var": "span"
+      },
+      0.5
+     ]
+    },
+    {
+     "multiply": [
+      {
+       "var": "sun_y"
+      },
+      {
+       "var": "span"
+      },
+      0.5
+     ]
+    },
+    {
+     "multiply": [
+      {
+       "var": "sun_z"
+      },
+      {
+       "var": "span"
+      },
+      0.5
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    5.5,
+    10.0
+   ]
+  },
+  "speed": 0,
+  "size": [
+   {
+    "multiply": [
+     {
+      "var": "span"
+     },
+     1.05
+    ]
+   },
+   {
+    "random": [
+     1.6,
+     2.0
+    ]
+   }
+  ],
+  "facing": {
+   "along": [
+    {
+     "var": "sun_x"
+    },
+    {
+     "var": "sun_y"
+    },
+    {
+     "var": "sun_z"
+    }
+   ]
+  },
+  "spin": {
+   "start": -90
+  },
+  "color": [
+   {
+    "var": "tint_r"
+   },
+   {
+    "var": "tint_g"
+   },
+   {
+    "var": "tint_b"
+   }
+  ],
+  "alpha": {
+   "multiply": [
+    {
+     "var": "ray_strength"
+    },
+    {
+     "multiply": [
+      {
+       "fadeInSeconds": 0.6
+      },
+      {
+       "overLife": {
+        "keys": [
+         [
+          0,
+          1
+         ],
+         [
+          0.12,
+          1
+         ],
+         [
+          1,
+          0
+         ]
+        ],
+        "ease": "smooth"
+       }
+      }
+     ]
+    },
+    {
+     "clamp": [
+      {
+       "cameraFalloff": {
+        "strength": 0.6,
+        "near": 8,
+        "beyond": 0.35
+       }
+      },
+      0,
+      0.3
+     ]
+    },
+    {
+     "cameraDistance": {
+      "fadeIn": [
+       1,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  "sprite": {
+   "mirror": "random_y"
+  }
+ }
+}

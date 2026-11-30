@@ -1,0 +1,92 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "birch_night_specks",
+ "texture": "glow_square",
+ "blend": "additive",
+ "lighting": "world_night_dimmed",
+ "tint": "grass",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 34
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    6,
+    0
+   ],
+   "halfSize": [
+    22,
+    11,
+    22
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      -0.5,
+      0.5
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    3.2,
+    5.4
+   ]
+  },
+  "speed": {
+   "random": [
+    0.3,
+    0.7
+   ]
+  },
+  "motion": {
+   "drag": 0.3
+  },
+  "size": {
+   "multiply": [
+    0.14,
+    {
+     "random": [
+      0.85,
+      1.15
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.25,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "alpha": 0.7,
+  "color": "#fff69e"
+ }
+}

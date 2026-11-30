@@ -1,0 +1,119 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "leaf_jungle_thunder",
+ "texture": "leaf_jungle",
+ "blend": "cutout",
+ "lighting": "world",
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "tint": "foliage",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": {
+    "random": [
+     2,
+     4.6
+    ]
+   }
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -0.45,
+      0.45
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.2,
+      0.0
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.45,
+      0.45
+     ],
+     "per": "particle"
+    }
+   ],
+   "direction": [
+    1,
+    {
+     "random": [
+      -1.0,
+      -0.6
+     ]
+    },
+    {
+     "random": [
+      -0.25,
+      0.25
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    1.2,
+    2.2
+   ]
+  },
+  "speed": {
+   "random": [
+    9,
+    17
+   ]
+  },
+  "motion": {
+   "gravity": 0.4,
+   "drag": 0.15
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -400,
+     400
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.3,
+    {
+     "fade": {
+      "out": 0.15,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air",
+   "minecraft:jungle_leaves"
+  ]
+ }
+}

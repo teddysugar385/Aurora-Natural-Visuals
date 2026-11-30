@@ -1,0 +1,61 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_cyan_rocket",
+ "texture": "glow_square_large",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "direction": [
+    {
+     "var": "tilt_x"
+    },
+    1,
+    {
+     "var": "tilt_z"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 2.0,
+  "speed": {
+   "var": "climb"
+  },
+  "motion": {
+   "gravity": 25,
+   "drag": 0.1
+  },
+  "size": 3.56,
+  "facing": "camera",
+  "color": "#63fff9",
+  "alpha": 1.0
+ },
+ "events": {
+  "every": {
+   "seconds": 0.05,
+   "from": 0.0,
+   "until": 1.95,
+   "actions": [
+    {
+     "spawn": "fireworks_cyan_rocket_sparks"
+    }
+   ]
+  },
+  "onDeath": [
+   {
+    "spawn": [
+     "fireworks_cyan_flash",
+     "fireworks_cyan_flicker",
+     "fireworks_cyan_burst"
+    ]
+   }
+  ]
+ }
+}

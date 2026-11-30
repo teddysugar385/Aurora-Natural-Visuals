@@ -1,0 +1,69 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "swamp_drizzle_before",
+ "texture": "drizzle_streak",
+ "blend": "translucent",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 200
+   },
+   "max": 900
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    30,
+    0
+   ],
+   "halfSize": [
+    24,
+    0,
+    24
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 3.0,
+  "velocity": [
+   0,
+   {
+    "random": [
+     -24,
+     -18
+    ]
+   },
+   0
+  ],
+  "motion": {
+   "gravity": 3
+  },
+  "size": [
+   0.05,
+   {
+    "random": [
+     1.0,
+     1.5
+    ]
+   }
+  ],
+  "color": "#b8daa7",
+  "alpha": 0.25,
+  "facing": "look_at_upright",
+  "collide": {
+   "radius": 0.08,
+   "dieOnContact": true
+  }
+ },
+ "events": {
+  "onDeath": [
+   {
+    "spawn": "rain_ripple_before"
+   }
+  ]
+ }
+}

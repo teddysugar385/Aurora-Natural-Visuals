@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "jungle_night_specks",
+ "effect": "jungle_night_specks",
+ "when": {
+  "profile": [
+   "jungle"
+  ],
+  "time": "not_twilight",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

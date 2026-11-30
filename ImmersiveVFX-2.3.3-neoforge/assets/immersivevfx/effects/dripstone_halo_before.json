@@ -1,0 +1,103 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "dripstone_halo_before",
+ "texture": "halo_dripstone",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 2.0
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    0,
+    {
+     "random": [
+      -5.0,
+      16.0
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "radius": {
+    "random": [
+     4.0,
+     16.0
+    ],
+    "per": "particle"
+   },
+   "normal": "y",
+   "surfaceOnly": true,
+   "direction": [
+    {
+     "random": [
+      -1.0,
+      1.0
+     ]
+    },
+    {
+     "random": [
+      -1.0,
+      1.0
+     ]
+    },
+    {
+     "random": [
+      -1.0,
+      1.0
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    4.0,
+    6.0
+   ]
+  },
+  "speed": 0.5,
+  "motion": {
+   "acceleration": [
+    0,
+    0,
+    0
+   ]
+  },
+  "size": {
+   "add": [
+    {
+     "random": [
+      0,
+      0.06
+     ]
+    },
+    {
+     "multiply": [
+      2.6,
+      {
+       "fade": {
+        "in": 0.3,
+        "out": 0.3,
+        "smooth": true
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "color": "#ffb066"
+ }
+}

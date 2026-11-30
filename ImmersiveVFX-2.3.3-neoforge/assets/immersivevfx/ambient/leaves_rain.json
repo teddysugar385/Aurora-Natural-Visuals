@@ -1,0 +1,32 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_rain",
+ "effects": {
+  "minecraft:jungle_leaves": "leaf_jungle_rain",
+  "minecraft:oak_leaves": "leaf_oak_rain",
+  "minecraft:birch_leaves": "leaf_birch_rain",
+  "minecraft:spruce_leaves": "needle_rain"
+ },
+ "when": {
+  "profile": [
+   "rain"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 2000,
+  "density": true,
+  "box": [
+   0,
+   16,
+   0,
+   32,
+   18,
+   32
+  ],
+  "exposedBelow": true
+ },
+ "rebuild": true
+}

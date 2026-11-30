@@ -1,0 +1,14 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "light_snow_cold",
+ "effect": "snowfall",
+ "density": 0.1,
+ "when": {
+  "profile": [
+   "cold",
+   "cold_biome"
+  ],
+  "setting": "specks"
+ },
+ "rebuild": true
+}

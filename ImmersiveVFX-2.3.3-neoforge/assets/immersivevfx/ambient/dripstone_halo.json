@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "dripstone_halo",
+ "rebuild": true,
+ "effect": "dripstone_halo",
+ "when": {
+  "profile": [
+   "dripstone_caves"
+  ],
+  "setting": "specks"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snowfall",
+ "effect": "snowfall",
+ "when": {
+  "profile": [
+   "snow",
+   "cold_biome"
+  ],
+  "weather": [
+   "rain"
+  ],
+  "visuals": "not_vanilla"
+ },
+ "rebuild": true
+}

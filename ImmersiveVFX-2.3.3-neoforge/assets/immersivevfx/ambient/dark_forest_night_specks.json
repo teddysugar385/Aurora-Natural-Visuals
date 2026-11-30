@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "dark_forest_night_specks",
+ "effect": "dark_forest_night_specks",
+ "when": {
+  "profile": [
+   "roofed_forest"
+  ],
+  "setting": "specks"
+ },
+ "rebuild": true
+}

@@ -1,0 +1,33 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snow_dust_cold",
+ "effect": "snow_dust",
+ "when": {
+  "profile": [
+   "cold",
+   "cold_biome"
+  ],
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 75,
+  "density": true,
+  "box": [
+   0,
+   0,
+   0,
+   0,
+   2.2,
+   0
+  ],
+  "landOn": [
+   "minecraft:snow"
+  ],
+  "ring": [
+   5,
+   22
+  ]
+ },
+ "rebuild": true
+}

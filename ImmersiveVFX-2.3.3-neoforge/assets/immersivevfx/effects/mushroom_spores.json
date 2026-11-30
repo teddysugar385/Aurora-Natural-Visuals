@@ -1,0 +1,169 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "mushroom_spores",
+ "texture": "mote",
+ "blend": "translucent",
+ "lighting": "world",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": {
+    "random": [
+     3,
+     6.6
+    ]
+   }
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -1.5,
+      1.5
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      0,
+      1
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -1.5,
+      1.5
+     ],
+     "per": "particle"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    6,
+    13
+   ]
+  },
+  "velocity": [
+   {
+    "random": [
+     -0.4,
+     0.4
+    ]
+   },
+   {
+    "random": [
+     0.2,
+     0.8
+    ]
+   },
+   {
+    "random": [
+     -0.4,
+     0.4
+    ]
+   }
+  ],
+  "motion": {
+   "drag": 0.4,
+   "acceleration": [
+    {
+     "multiply": [
+      0.15,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          2.2,
+          3.4
+         ],
+         "link": "flutter"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "beat"
+        }
+       }
+      }
+     ]
+    },
+    0,
+    {
+     "multiply": [
+      0.15,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          2.2,
+          3.4
+         ],
+         "link": "flutter"
+        },
+        "phase": {
+         "add": [
+          {
+           "random": [
+            0,
+            1
+           ],
+           "link": "beat"
+          },
+          0.25
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "size": {
+   "multiply": [
+    0.06,
+    {
+     "random": [
+      0.85,
+      1.15
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.05,
+      "out": 0.15,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "color": "#8b7173",
+  "alpha": {
+   "overLife": {
+    "keys": [
+     [
+      0,
+      0
+     ],
+     [
+      0.25,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "ease": "smooth"
+   }
+  },
+  "facing": "camera"
+ }
+}

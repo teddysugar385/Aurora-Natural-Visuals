@@ -1,0 +1,49 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "pbr:mild_fog_birch"
+    },
+    "volumetric": {
+      "density": {
+        "air": {
+          "max_density": 0.86,
+          "zero_density_height": 98,
+          "max_density_height": 74,
+          "uniform": false
+        },
+        "water": {
+          "max_density": 1.0,
+          "uniform": true
+        }
+      },
+      "media_coefficients": {
+        "air": {
+          "scattering": [
+            0.0205,
+            0.0205,
+            0.0205
+          ],
+          "absorption": [
+            0.003,
+            0.003,
+            0.003
+          ]
+
+        },
+        "cloud": {
+          "scattering": [
+            0.100,
+            0.100,
+            0.100
+          ],
+          "absorption": [
+            0.003,
+            0.003,
+            0.003
+          ]
+        }
+      }
+    }
+  }
+}

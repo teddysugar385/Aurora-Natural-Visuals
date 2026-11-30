@@ -1,0 +1,71 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_magenta_star_trail",
+ "texture": "firework_comet_trail",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "direction": [
+    {
+     "var": "dir_x"
+    },
+    {
+     "var": "dir_y"
+    },
+    {
+     "var": "dir_z"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 1.5,
+  "speed": {
+   "var": "pace"
+  },
+  "motion": {
+   "gravity": 1.2,
+   "drag": 2.0
+  },
+  "size": [
+   0.2,
+   {
+    "multiply": [
+     20,
+     {
+      "overLife": {
+       "keys": [
+        [
+         0,
+         1
+        ],
+        [
+         0.5,
+         0.75
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "ease": "smooth"
+      }
+     }
+    ]
+   }
+  ],
+  "facing": "velocity",
+  "spin": {
+   "start": -180
+  },
+  "color": "#ffe5ff",
+  "alpha": 1.0
+ }
+}

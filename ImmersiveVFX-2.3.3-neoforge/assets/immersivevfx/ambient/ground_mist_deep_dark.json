@@ -1,0 +1,39 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "ground_mist_deep_dark",
+ "effect": "ground_mist_deep_dark",
+ "when": {
+  "profile": [
+   "deep_dark"
+  ],
+  "setting": "groundMistDry"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 80,
+  "density": true,
+  "radius": 30,
+  "startHeight": 20,
+  "maxDistance": 40,
+  "cone": 10,
+  "passThrough": [
+   "air",
+   "minecraft:short_grass",
+   "minecraft:tall_grass",
+   "minecraft:fern",
+   "minecraft:large_fern",
+   "minecraft:dead_bush",
+   "#minecraft:flowers",
+   "#minecraft:leaves"
+  ],
+  "landOn": [
+   "minecraft:sculk",
+   "minecraft:sculk_vein",
+   "minecraft:deepslate",
+   "minecraft:tuff",
+   "minecraft:deepslate_tiles",
+   "minecraft:polished_basalt",
+   "minecraft:cracked_deepslate_tiles"
+  ]
+ }
+}

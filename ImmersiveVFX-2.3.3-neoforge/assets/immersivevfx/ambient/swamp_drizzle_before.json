@@ -1,0 +1,11 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "swamp_drizzle_before",
+ "effect": "swamp_drizzle_before",
+ "when": {
+  "profile": [
+   "swamp"
+  ]
+ },
+ "retired": true
+}

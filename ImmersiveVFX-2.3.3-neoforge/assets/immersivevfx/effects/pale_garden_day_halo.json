@@ -1,0 +1,90 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "pale_garden_day_halo",
+ "texture": "halo_pale_garden_day",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 2.2
+   },
+   "max": 60
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    2,
+    0
+   ],
+   "halfSize": [
+    14,
+    6,
+    14
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      0.2,
+      1
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    4.5,
+    6.5
+   ]
+  },
+  "speed": {
+   "random": [
+    0.25,
+    0.55
+   ]
+  },
+  "motion": {
+   "drag": 0.2
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      2.2,
+      2.9
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.3,
+      "out": 0.35,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air",
+   "minecraft:pale_oak_leaves"
+  ],
+  "color": "#cfe8d8"
+ }
+}

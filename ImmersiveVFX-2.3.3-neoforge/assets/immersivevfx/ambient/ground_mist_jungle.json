@@ -1,0 +1,38 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "ground_mist_jungle",
+ "effect": "ground_mist_jungle",
+ "when": {
+  "profile": [
+   "jungle"
+  ],
+  "setting": "groundMistDry"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 80,
+  "density": true,
+  "radius": 30,
+  "startHeight": 20,
+  "maxDistance": 40,
+  "cone": 10,
+  "passThrough": [
+   "air",
+   "minecraft:vine",
+   "minecraft:bamboo",
+   "minecraft:fern",
+   "minecraft:jungle_leaves",
+   "minecraft:oak_leaves",
+   "minecraft:short_grass",
+   "minecraft:tall_grass",
+   "minecraft:large_fern",
+   "minecraft:dead_bush",
+   "#minecraft:flowers",
+   "#minecraft:leaves"
+  ],
+  "landOn": [
+   "minecraft:grass_block",
+   "minecraft:podzol"
+  ]
+ }
+}

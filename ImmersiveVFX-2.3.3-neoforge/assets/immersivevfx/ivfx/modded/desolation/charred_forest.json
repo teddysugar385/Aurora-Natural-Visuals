@@ -1,0 +1,14 @@
+{
+  "mod": "desolation",
+  "biome": "desolation:charred_forest",
+  "dimension": "minecraft:overworld",
+  "detectedProfile": "forest,overworld",
+  "override": {
+    "fogStart": 2,
+    "fogEnd": 38,
+    "fogColor": "#878796",
+    "waterFogEnd": 64,
+    "waterFogColor": "#97A1B3",
+    "skyColor": "#878796"
+  }
+}

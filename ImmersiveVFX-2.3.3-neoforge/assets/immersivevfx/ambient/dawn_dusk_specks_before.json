@@ -1,0 +1,17 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "dawn_dusk_specks_before",
+ "effect": "dawn_dusk_specks_before",
+ "when": {
+  "profile": [
+   "birch",
+   "cherry_grove",
+   "desert",
+   "jungle",
+   "forest"
+  ],
+  "time": "twilight",
+  "setting": "specks"
+ },
+ "retired": true
+}

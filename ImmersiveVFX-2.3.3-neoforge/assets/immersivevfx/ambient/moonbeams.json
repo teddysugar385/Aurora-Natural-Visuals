@@ -1,0 +1,55 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "moonbeams",
+ "rebuild": true,
+ "effect": "moonbeam",
+ "when": {
+  "time": "night",
+  "weather": [
+   "clear"
+  ],
+  "setting": "lightRays"
+ },
+ "except": [
+  {
+   "profile": [
+    "end",
+    "basalt_deltas",
+    "crimson_forest",
+    "nether_wastes",
+    "soulsand_valley",
+    "warped_forest",
+    "nether_default",
+    "caves",
+    "deep_dark",
+    "lush_caves",
+    "dripstone_caves"
+   ]
+  }
+ ],
+ "tint": {
+  "default": "#bcefff"
+ },
+ "placement": {
+  "type": "sun_gap",
+  "perSecond": 125.0,
+  "radius": 28,
+  "maxDistance": 30,
+  "passThrough": [
+   "air",
+   "#minecraft:replaceable",
+   "#minecraft:small_flowers",
+   "minecraft:pink_petals",
+   "minecraft:wildflowers",
+   "minecraft:vine",
+   "minecraft:glass",
+   "minecraft:glass_pane"
+  ],
+  "landOn": [
+   "#minecraft:leaves",
+   "minecraft:red_mushroom_block",
+   "minecraft:brown_mushroom_block",
+   "minecraft:mushroom_stem"
+  ]
+ }
+}

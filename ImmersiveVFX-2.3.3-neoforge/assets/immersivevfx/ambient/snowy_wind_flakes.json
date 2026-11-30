@@ -1,0 +1,14 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snowy_wind_flakes",
+ "rebuild": true,
+ "effect": "snowy_wind_flakes",
+ "when": {
+  "profile": [
+   "cold_biome",
+   "cold",
+   "frozen_or_grove"
+  ],
+  "setting": "windGustsDry"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "crimson_forest_haze_veil",
+ "rebuild": true,
+ "effect": "crimson_forest_haze_veil",
+ "when": {
+  "profile": [
+   "crimson_forest"
+  ]
+ }
+}

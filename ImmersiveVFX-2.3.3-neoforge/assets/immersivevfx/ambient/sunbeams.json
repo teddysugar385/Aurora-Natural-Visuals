@@ -1,0 +1,76 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "sunbeams",
+ "rebuild": true,
+ "effect": "sunbeam",
+ "when": {
+  "time": "day",
+  "weather": [
+   "clear"
+  ],
+  "setting": "lightRays"
+ },
+ "except": [
+  {
+   "profile": [
+    "end",
+    "basalt_deltas",
+    "crimson_forest",
+    "nether_wastes",
+    "soulsand_valley",
+    "warped_forest",
+    "nether_default",
+    "caves",
+    "deep_dark",
+    "lush_caves",
+    "dripstone_caves"
+   ]
+  }
+ ],
+ "tint": {
+  "default": "#ffc760",
+  "birch": "#ffe8a6",
+  "cherry_grove": "#ffabf8",
+  "desert_sand_wind": "#ffd57a",
+  "desert": "#ffc760",
+  "jungle": "#76da58",
+  "mesa_sand_wind": "#ff8f52",
+  "mesa": "#da6838",
+  "mushroom_island": "#cd8eff",
+  "savanna_wind": "#ffbc5c",
+  "savanna": "#ffb54c",
+  "cold": "#aaddff",
+  "snow": "#ebf6ff",
+  "cold_biome": "#dceeff",
+  "swamp": "#9abf7e",
+  "taiga": "#b8dab0",
+  "roofed_forest": "#82ad67",
+  "desert_sandstorm": "#e69749",
+  "mesa_sandstorm": "#c8683e",
+  "savanna_sandstorm": "#da8b40",
+  "blizzard": "#cde6ff",
+  "pale_garden": "#b5b5b5"
+ },
+ "placement": {
+  "type": "sun_gap",
+  "perSecond": 125.0,
+  "radius": 28,
+  "maxDistance": 30,
+  "passThrough": [
+   "air",
+   "#minecraft:replaceable",
+   "#minecraft:small_flowers",
+   "minecraft:pink_petals",
+   "minecraft:wildflowers",
+   "minecraft:vine",
+   "minecraft:glass",
+   "minecraft:glass_pane"
+  ],
+  "landOn": [
+   "#minecraft:leaves",
+   "minecraft:red_mushroom_block",
+   "minecraft:brown_mushroom_block",
+   "minecraft:mushroom_stem"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+Aurora Natural Visuals — Ultra
+
+Waves: on; octaves: 24.
+Caustics: on; power: 3.
+Tone mapper: generic (Mojang filmic).
+Foliage flipbook: on.
+Height-map bump detail: on.
+
+Select the preset in the pack's Subpacks settings. Pair it with the Video settings recommended in the included guide.

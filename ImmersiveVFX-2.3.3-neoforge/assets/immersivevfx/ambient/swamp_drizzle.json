@@ -1,0 +1,11 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "swamp_drizzle",
+ "effect": "swamp_drizzle",
+ "when": {
+  "profile": [
+   "swamp"
+  ]
+ },
+ "rebuild": true
+}

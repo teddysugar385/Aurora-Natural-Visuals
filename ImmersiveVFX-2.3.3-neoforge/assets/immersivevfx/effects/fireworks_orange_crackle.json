@@ -1,0 +1,124 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_orange_crackle",
+ "texture": "firework_sparkle_field_crop",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "box",
+   "halfSize": [
+    0.5,
+    1.5,
+    0.5
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    -1,
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    0.9,
+    1.8
+   ]
+  },
+  "speed": {
+   "random": [
+    2.5,
+    4.5
+   ]
+  },
+  "motion": {
+   "acceleration": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    0,
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ],
+   "gravity": 0.4,
+   "drag": 1.0
+  },
+  "size": {
+   "random": [
+    12.4,
+    16.4
+   ]
+  },
+  "facing": "camera",
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   }
+  },
+  "color": "#fff9e5",
+  "alpha": {
+   "multiply": [
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0
+       ],
+       [
+        0.5,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "ease": "smooth"
+     }
+    },
+    {
+     "add": [
+      0.72,
+      {
+       "multiply": [
+        0.28,
+        {
+         "wave": {
+          "period": 0.11
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

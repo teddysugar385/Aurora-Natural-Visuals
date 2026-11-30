@@ -1,0 +1,68 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_magenta_flicker",
+ "texture": "firework_soft_glow_crop",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 14
+  },
+  "shape": {
+   "type": "point"
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    0.08,
+    0.16
+   ]
+  },
+  "speed": 0,
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      2,
+      41
+     ]
+    },
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "ease": "smooth"
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "color": "#ffe5ff",
+  "alpha": {
+   "overLife": {
+    "keys": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "ease": "smooth"
+   }
+  }
+ }
+}

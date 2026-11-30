@@ -1,0 +1,32 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_savanna_storm",
+ "effects": {
+  "minecraft:acacia_leaves": "leaf_acacia_storm",
+  "minecraft:oak_leaves": "leaf_oak_storm"
+ },
+ "when": {
+  "profile": [
+   "savanna_sandstorm"
+  ],
+  "setting": [
+   "leaves",
+   "sandStorm"
+  ]
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 2000,
+  "density": true,
+  "box": [
+   -12,
+   9,
+   0,
+   18,
+   9,
+   34
+  ],
+  "exposedBelow": false
+ },
+ "rebuild": true
+}

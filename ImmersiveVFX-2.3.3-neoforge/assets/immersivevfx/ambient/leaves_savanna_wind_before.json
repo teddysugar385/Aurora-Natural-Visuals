@@ -1,0 +1,31 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_savanna_wind_before",
+ "effects": {
+  "minecraft:acacia_leaves": "leaf_acacia_wind_before",
+  "minecraft:oak_leaves": "leaf_oak_wind_before"
+ },
+ "when": {
+  "profile": [
+   "savanna_wind"
+  ],
+  "setting": [
+   "leaves",
+   "sandWind"
+  ]
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 1000,
+  "density": true,
+  "box": [
+   0,
+   10,
+   0,
+   35,
+   10,
+   35
+  ]
+ },
+ "retired": true
+}

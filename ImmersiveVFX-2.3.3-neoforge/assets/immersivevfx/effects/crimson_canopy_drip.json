@@ -1,0 +1,143 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "crimson_canopy_drip",
+ "texture": "pixel_white",
+ "blend": "cutout",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    -0.08,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    2.4,
+    3.2
+   ]
+  },
+  "speed": 0,
+  "motion": {
+   "gravity": {
+    "overLife": {
+     "keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.3,
+       0
+      ],
+      [
+       0.4,
+       8
+      ],
+      [
+       1,
+       8
+      ]
+     ],
+     "ease": "step"
+    }
+   },
+   "drag": 0.1
+  },
+  "size": [
+   0.05,
+   {
+    "overLife": {
+     "keys": [
+      [
+       0,
+       0.06
+      ],
+      [
+       0.3,
+       0.14
+      ],
+      [
+       1,
+       0.14
+      ]
+     ]
+    }
+   }
+  ],
+  "facing": "camera_upright",
+  "onlyIn": [
+   "air"
+  ],
+  "collide": {
+   "radius": 0.04,
+   "dieOnContact": true
+  },
+  "color": [
+   {
+    "overLife": {
+     "keys": [
+      [
+       0.0,
+       0.9372549019607843
+      ],
+      [
+       0.17,
+       0.8823529411764706
+      ],
+      [
+       1.0,
+       0.8823529411764706
+      ]
+     ]
+    }
+   },
+   {
+    "overLife": {
+     "keys": [
+      [
+       0.0,
+       0.8431372549019608
+      ],
+      [
+       0.17,
+       0.592156862745098
+      ],
+      [
+       1.0,
+       0.4666666666666667
+      ]
+     ]
+    }
+   },
+   {
+    "overLife": {
+     "keys": [
+      [
+       0.0,
+       0.5647058823529412
+      ],
+      [
+       0.17,
+       0.3764705882352941
+      ],
+      [
+       1.0,
+       0.19215686274509805
+      ]
+     ]
+    }
+   }
+  ],
+  "alpha": 1.0
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "caves_dust_mote",
+ "rebuild": true,
+ "effect": "caves_dust_mote",
+ "when": {
+  "profile": [
+   "caves"
+  ],
+  "setting": "specks"
+ }
+}

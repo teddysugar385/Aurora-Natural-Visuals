@@ -1,0 +1,462 @@
+{
+  "format_version": [
+    1,
+    0,
+    0
+  ],
+  "directional_lights": {
+    "sun": {
+      "illuminance": {
+        "0.0": 0.0, // Midnight
+        "0.10": 0.0, // Pre-dawn
+        "0.15": 17, // Dawn
+        "0.25": 28, // Morning
+        "0.32": 87, // Late Morning
+        "0.50": 55, // Noon
+        "0.68": 87, // Afternoon
+        "0.72": 45, // Late Afternoon
+        "0.75": 17, // Late Afternoon
+        "0.78": 12 // Dusk
+      },
+      "color": {
+        "0.390000": [
+          255,
+          238,
+          212,
+          225
+        ],
+        "0.000000": [
+          0,
+          0,
+          0,
+          225
+        ],
+        "0.330000": [
+          255,
+          208,
+          156,
+          225
+        ],
+        "0.150000": [
+          0,
+          0,
+          0,
+          225
+        ],
+        "0.690000": [
+          253.79783935546877,
+          178.87938094514453,
+          113.95005032286352,
+          225
+        ],
+        "0.250000": [
+          238.49783935546873,
+          39.27132789926157,
+          19.124826740768714,
+          225
+        ],
+        "0.300000": [
+          246.14783935546873,
+          132.0955814283721,
+          22.605413818359377,
+          100
+        ],
+        "0.470000": [
+          252.52283935546876,
+          237.57761008749205,
+          215.15976618552693,
+          225
+        ],
+        "0.550000": [
+          250,
+          242,
+          232,
+          225
+        ],
+        "0.570000": [
+          255,
+          244,
+          219,
+          225
+        ],
+        "0.640000": [
+          255,
+          195,
+          143,
+          225
+        ],
+        "0.710000": [
+          255,
+          98,
+          25,
+          225
+        ],
+        "0.720000": [
+          255,
+          98,
+          25,
+          225
+        ],
+        "0.830000": [
+          0,
+          0,
+          0,
+          225
+        ]
+      }
+    },
+    "moon": {
+      "illuminance": {
+        "0.750000": 17.149999618530273,
+        "0.000000": 150,
+        "0.250000": 17.149999618530273,
+        "0.350000": 17.149999618530273,
+        "1.000000": 150,
+        "0.650000": 17.149999618530273,
+        "0.500000": 17.149999618530273,
+        "0.850000": 150
+      },
+      "color": {
+        "0.000000": [
+          13,
+          85,
+          255,
+          225
+        ]
+      }
+    },
+    "orbital_offset_degrees": {
+      "0.75": 20.0, // Sunrise
+      "1.0": 15.0, // Noon
+      "0.25": 20.0 // Sunset
+    }
+  },
+  "point_lights": {
+    "colors": {
+      "minecraft:lit_pumpkin": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:ochre_froglight": [
+        181,
+        141,
+        81
+      ],
+      "minecraft:campfire": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:lit_smoker": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:torch": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:oxidized_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:lit_furnace": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:black_candle": [
+        69,
+        69,
+        69
+      ],
+      "minecraft:soul_campfire": [
+        0,
+        255,
+        255
+      ],
+      "minecraft:pearlescent_froglight": [
+        255,
+        99,
+        154
+      ],
+      "minecraft:purple_candle": [
+        127,
+        47,
+        247
+      ],
+      "minecraft:exposed_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:light_blue_candle": [
+        44,
+        129,
+        209
+      ],
+      "minecraft:waxed_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:waxed_oxidized_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:waxed_exposed_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:waxed_weathered_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:weathered_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:gray_candle": [
+        69,
+        69,
+        69
+      ],
+      "minecraft:candle": [
+        255,
+        205,
+        140
+      ],
+      "minecraft:redstone_lamp_lit": [
+        184,
+        149,
+        103
+      ],
+      "minecraft:magma": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:light_block": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:ender_chest": [
+        127,
+        47,
+        247
+      ],
+      "minecraft:colored_torch_blue": [
+        0,
+        0,
+        255
+      ],
+      "minecraft:colored_torch_purple": [
+        255,
+        0,
+        255
+      ],
+      "minecraft:colored_torch_red": [
+        255,
+        0,
+        0
+      ],
+      "minecraft:lime_candle": [
+        124,
+        255,
+        84
+      ],
+      "minecraft:colored_torch_green": [
+        0,
+        255,
+        0
+      ],
+      "minecraft:redstone_torch": [
+        255,
+        0,
+        0
+      ],
+      "minecraft:end_rod": [
+        255,
+        255,
+        255
+      ],
+      "minecraft:blue_candle": [
+        49,
+        73,
+        212
+      ],
+      "minecraft:enchanting_table": [
+        84,
+        144,
+        204
+      ],
+      "minecraft:soul_fire": [
+        0,
+        255,
+        255
+      ],
+      "minecraft:lantern": [
+        255,
+        133,
+        46
+      ],
+      "minecraft:cave_vines_body_with_berries": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:pink_candle": [
+        255,
+        125,
+        205
+      ],
+      "minecraft:brown_candle": [
+        69,
+        48,
+        30
+      ],
+      "minecraft:soul_lantern": [
+        0,
+        255,
+        255
+      ],
+      "minecraft:cave_vines_head_with_berries": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:portal": [
+        93,
+        23,
+        255
+      ],
+      "better_on_bedrock:waystone": [
+        127,
+        47,
+        247
+      ],
+      "minecraft:beacon": [
+        84,
+        144,
+        204
+      ],
+      "minecraft:end_portal": [
+        93,
+        23,
+        255
+      ],
+      "minecraft:lit_redstone_lamp": [
+        184,
+        149,
+        103
+      ],
+      "minecraft:redstone_lamp": [
+        184,
+        149,
+        103
+      ],
+      "minecraft:red_candle": [
+        255,
+        66,
+        66
+      ],
+      "minecraft:magenta_candle": [
+        178,
+        57,
+        191
+      ],
+      "minecraft:green_candle": [
+        46,
+        117,
+        45
+      ],
+      "minecraft:cyan_candle": [
+        0,
+        171,
+        166
+      ],
+      "minecraft:white_candle": [
+        255,
+        255,
+        255
+      ],
+      "minecraft:orange_candle": [
+        255,
+        137,
+        64
+      ],
+      "minecraft:yellow_candle": [
+        255,
+        234,
+        0
+      ],
+      "minecraft:light_gray_candle": [
+        69,
+        69,
+        69
+      ],
+      "minecraft:sea_lantern": [
+        136,
+        153,
+        252
+      ],
+      "minecraft:fire": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:respawn_anchor": [
+        217,
+        99,
+        30
+      ]
+    }
+  },
+  "pbr": {
+    "blocks": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        0
+      ]
+    },
+    "actors": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        0
+      ]
+    },
+    "particles": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        0
+      ]
+    },
+    "items": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        0
+      ]
+    }
+  }
+}

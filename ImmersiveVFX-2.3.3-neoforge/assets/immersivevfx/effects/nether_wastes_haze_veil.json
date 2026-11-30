@@ -1,0 +1,93 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "nether_wastes_haze_veil",
+ "texture": "haze_smoke",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 9
+   },
+   "max": 150
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    0,
+    {
+     "random": [
+      -8,
+      6
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "radius": {
+    "random": [
+     34,
+     92
+    ],
+    "per": "particle"
+   },
+   "normal": "y",
+   "surfaceOnly": true
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    9.0,
+    14.0
+   ]
+  },
+  "speed": 0,
+  "size": [
+   {
+    "random": [
+     11,
+     24
+    ]
+   },
+   {
+    "random": [
+     55,
+     170
+    ]
+   }
+  ],
+  "facing": "camera_upright",
+  "spin": {
+   "start": {
+    "random": [
+     -4,
+     4
+    ]
+   }
+  },
+  "alpha": {
+   "multiply": [
+    0.2,
+    {
+     "fade": {
+      "in": 0.25,
+      "out": 0.3,
+      "smooth": true
+     }
+    },
+    {
+     "cameraDistance": {
+      "fadeIn": [
+       32,
+       80
+      ]
+     }
+    }
+   ]
+  },
+  "color": "#854815"
+ }
+}

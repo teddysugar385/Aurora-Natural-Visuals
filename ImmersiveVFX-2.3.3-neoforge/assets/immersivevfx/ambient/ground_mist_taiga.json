@@ -1,0 +1,31 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "ground_mist_taiga",
+ "effect": "ground_mist_taiga",
+ "when": {
+  "profile": [
+   "taiga"
+  ],
+  "setting": "groundMistDry"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 40,
+  "density": true,
+  "radius": 24,
+  "box": [
+   0,
+   0,
+   0,
+   0,
+   3,
+   0
+  ],
+  "landOn": [
+   "minecraft:grass_block",
+   "minecraft:fern",
+   "minecraft:dirt",
+   "minecraft:podzol"
+  ]
+ }
+}

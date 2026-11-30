@@ -1,0 +1,132 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "dripstone_dust_mote_before",
+ "texture": "mote",
+ "blend": "cutout",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 120.0
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    0,
+    {
+     "random": [
+      -10.0,
+      20.0
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "radius": {
+    "random": [
+     4.0,
+     32.0
+    ],
+    "per": "particle"
+   },
+   "normal": "y",
+   "surfaceOnly": true,
+   "direction": [
+    {
+     "random": [
+      -1.0,
+      -0.133
+     ]
+    },
+    {
+     "random": [
+      -1.0,
+      -0.133
+     ]
+    },
+    {
+     "random": [
+      -1.0,
+      -0.133
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    2.0,
+    4.0
+   ]
+  },
+  "speed": {
+   "random": [
+    1.0,
+    2.0
+   ]
+  },
+  "size": {
+   "either": [
+    {
+     "multiply": [
+      0.08,
+      {
+       "add": [
+        {
+         "random": [
+          0,
+          0.03
+         ],
+         "link": "grain"
+        },
+        {
+         "fade": {
+          "in": 0.3,
+          "out": 0.3,
+          "smooth": true
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "multiply": [
+      0.03,
+      {
+       "add": [
+        {
+         "random": [
+          0,
+          0.03
+         ],
+         "link": "grain"
+        },
+        {
+         "fade": {
+          "in": 0.3,
+          "out": 0.3,
+          "smooth": true
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "chance": 0.1,
+   "link": "big"
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "color": "#c79770",
+  "alpha": 1.0
+ }
+}

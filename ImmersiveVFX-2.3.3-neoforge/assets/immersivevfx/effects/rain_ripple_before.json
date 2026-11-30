@@ -1,0 +1,60 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "rain_ripple_before",
+ "texture": "splash_ring",
+ "blend": "translucent",
+ "lighting": "world",
+ "pass": "after_water",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1,
+   "nearCamera": 10
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    0.04,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    0.25,
+    0.5
+   ]
+  },
+  "size": {
+   "random": [
+    0.2,
+    0.4
+   ]
+  },
+  "color": "#a7b5cf",
+  "alpha": {
+   "fade": {
+    "out": 0.6
+   }
+  },
+  "facing": "flat_xz",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "over_life"
+  }
+ },
+ "events": {
+  "onSpawn": [
+   {
+    "spawn": "rain_droplet_before",
+    "chance": 0.75
+   }
+  ]
+ }
+}

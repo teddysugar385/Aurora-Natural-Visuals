@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "thunder_rain_before",
+ "effect": "thunder_rain_before",
+ "when": {
+  "profile": [
+   "thunder"
+  ],
+  "visuals": "custom"
+ },
+ "retired": true
+}

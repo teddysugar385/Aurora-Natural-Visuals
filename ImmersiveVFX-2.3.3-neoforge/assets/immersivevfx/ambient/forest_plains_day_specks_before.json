@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "forest_plains_day_specks_before",
+ "effect": "forest_plains_day_specks_before",
+ "when": {
+  "profile": [
+   "forest"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "retired": true
+}

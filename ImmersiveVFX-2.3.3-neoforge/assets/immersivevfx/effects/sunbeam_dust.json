@@ -1,0 +1,197 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "sunbeam_dust",
+ "texture": "pixel_white",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 6
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    {
+     "multiply": [
+      {
+       "var": "sun_x"
+      },
+      {
+       "var": "span"
+      },
+      {
+       "random": [
+        0.05,
+        0.6
+       ]
+      }
+     ]
+    },
+    {
+     "multiply": [
+      {
+       "var": "sun_y"
+      },
+      {
+       "var": "span"
+      },
+      {
+       "random": [
+        0.05,
+        0.6
+       ]
+      }
+     ]
+    },
+    {
+     "multiply": [
+      {
+       "var": "sun_z"
+      },
+      {
+       "var": "span"
+      },
+      {
+       "random": [
+        0.05,
+        0.6
+       ]
+      }
+     ]
+    }
+   ],
+   "halfSize": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      -0.4,
+      0.4
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    4.0,
+    7.0
+   ]
+  },
+  "speed": {
+   "random": [
+    0.02,
+    0.08
+   ]
+  },
+  "motion": {
+   "acceleration": [
+    {
+     "multiply": [
+      0.05,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          3,
+          5
+         ],
+         "link": "drift"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "drift"
+        }
+       }
+      }
+     ]
+    },
+    -0.004,
+    0
+   ],
+   "drag": 0.7
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.04,
+      0.07
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.2,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "color": [
+   {
+    "var": "tint_r"
+   },
+   {
+    "var": "tint_g"
+   },
+   {
+    "var": "tint_b"
+   }
+  ],
+  "alpha": {
+   "multiply": [
+    {
+     "var": "ray_strength"
+    },
+    {
+     "fade": {
+      "in": 0.2,
+      "out": 0.3,
+      "smooth": true
+     }
+    },
+    {
+     "cameraFalloff": {
+      "strength": 3.0,
+      "near": 64,
+      "beyond": 1
+     }
+    },
+    {
+     "cameraDistance": {
+      "fadeIn": [
+       1.5,
+       4
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

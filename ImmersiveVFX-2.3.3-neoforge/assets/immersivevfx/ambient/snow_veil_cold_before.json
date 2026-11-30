@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snow_veil_cold_before",
+ "effect": "snow_veil_before",
+ "when": {
+  "profile": [
+   "cold",
+   "cold_biome"
+  ],
+  "setting": "weatherMist"
+ },
+ "retired": true
+}

@@ -1,0 +1,72 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "rain_droplet",
+ "texture": "droplet",
+ "blend": "translucent",
+ "lighting": "world",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": {
+    "random": [
+     1,
+     2.99
+    ]
+   }
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    0.05,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    0.6,
+    1.5
+   ]
+  },
+  "velocity": [
+   {
+    "random": [
+     -0.8,
+     0.8
+    ]
+   },
+   {
+    "random": [
+     2.2,
+     3.4
+    ]
+   },
+   {
+    "random": [
+     -0.8,
+     0.8
+    ]
+   }
+  ],
+  "motion": {
+   "gravity": 10,
+   "drag": 0.5
+  },
+  "size": [
+   0.05,
+   0.12
+  ],
+  "color": "#b9c6dc",
+  "alpha": 0.6,
+  "facing": "velocity",
+  "collide": {
+   "fluids": true,
+   "radius": 0.03,
+   "bounce": 0.3,
+   "friction": 0.6
+  }
+ }
+}

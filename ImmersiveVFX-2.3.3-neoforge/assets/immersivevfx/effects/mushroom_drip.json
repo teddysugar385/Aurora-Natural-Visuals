@@ -1,0 +1,91 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "mushroom_drip",
+ "texture": "mote",
+ "blend": "cutout",
+ "lighting": "world",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": {
+    "random": [
+     1,
+     2.6
+    ]
+   }
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -0.45,
+      0.45
+     ],
+     "per": "particle"
+    },
+    0,
+    {
+     "random": [
+      -0.45,
+      0.45
+     ],
+     "per": "particle"
+    }
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 3.5,
+  "speed": {
+   "random": [
+    0.6,
+    1.2
+   ]
+  },
+  "motion": {
+   "gravity": 6
+  },
+  "size": [
+   0.03,
+   {
+    "add": [
+     0.03,
+     {
+      "multiply": [
+       0.55,
+       {
+        "overLife": {
+         "keys": [
+          [
+           0,
+           0
+          ],
+          [
+           1,
+           1
+          ]
+         ],
+         "ease": "smooth"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "color": "#8b7173",
+  "facing": "look_at_upright",
+  "onlyIn": [
+   "air",
+   "minecraft:brown_mushroom_block",
+   "minecraft:red_mushroom_block"
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_orange_burst",
+ "texture": "pixel_white",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 32
+  },
+  "shape": {
+   "type": "point"
+  }
+ },
+ "particle": {
+  "lifetime": 0.05,
+  "speed": 0,
+  "size": 0,
+  "facing": "camera",
+  "color": "#000000",
+  "alpha": 0
+ },
+ "events": {
+  "onSpawn": [
+   {
+    "spawn": [
+     "fireworks_orange_star",
+     "fireworks_orange_star_glow",
+     "fireworks_orange_star_trail"
+    ],
+    "with": {
+     "dir_x": {
+      "add": [
+       {
+        "random": [
+         -1,
+         1
+        ]
+       },
+       {
+        "random": [
+         -1,
+         1
+        ]
+       },
+       {
+        "random": [
+         -1,
+         1
+        ]
+       }
+      ]
+     },
+     "dir_y": {
+      "add": [
+       {
+        "random": [
+         -1,
+         1
+        ]
+       },
+       {
+        "random": [
+         -1,
+         1
+        ]
+       },
+       {
+        "random": [
+         -1,
+         1
+        ]
+       }
+      ]
+     },
+     "dir_z": {
+      "add": [
+       {
+        "random": [
+         -1,
+         1
+        ]
+       },
+       {
+        "random": [
+         -1,
+         1
+        ]
+       },
+       {
+        "random": [
+         -1,
+         1
+        ]
+       }
+      ]
+     },
+     "pace": {
+      "random": [
+       64,
+       72
+      ]
+     }
+    }
+   }
+  ]
+ }
+}

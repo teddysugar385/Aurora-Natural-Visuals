@@ -1,0 +1,93 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_magenta_star_glow",
+ "texture": "firework_soft_glow_crop",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 2
+  },
+  "shape": {
+   "type": "point",
+   "direction": [
+    {
+     "var": "dir_x"
+    },
+    {
+     "var": "dir_y"
+    },
+    {
+     "var": "dir_z"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 2.0,
+  "speed": {
+   "var": "pace"
+  },
+  "motion": {
+   "gravity": 1.2,
+   "drag": 2.0
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      1.66,
+      3.3
+     ]
+    },
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0.5
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "ease": "smooth"
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "color": "#d051ef",
+  "alpha": {
+   "multiply": [
+    0.5,
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0
+       ],
+       [
+        0.12,
+        1
+       ],
+       [
+        0.5,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "ease": "smooth"
+     }
+    }
+   ]
+  }
+ }
+}

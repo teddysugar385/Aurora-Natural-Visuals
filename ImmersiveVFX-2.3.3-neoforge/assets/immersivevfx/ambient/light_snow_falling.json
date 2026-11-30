@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "light_snow_falling",
+ "effect": "snowfall",
+ "density": 0.1,
+ "when": {
+  "profile": [
+   "snow"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "specks"
+ }
+}

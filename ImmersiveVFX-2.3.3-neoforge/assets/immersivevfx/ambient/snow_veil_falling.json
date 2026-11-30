@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snow_veil_falling",
+ "effect": "snow_veil",
+ "when": {
+  "profile": [
+   "snow"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "weatherMist"
+ }
+}

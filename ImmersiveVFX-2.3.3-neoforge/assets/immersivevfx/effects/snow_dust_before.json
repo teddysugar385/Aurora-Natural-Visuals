@@ -1,0 +1,108 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "snow_dust_before",
+ "texture": {
+  "hd": "snowflake",
+  "pixel": "snowflake_pixel"
+ },
+ "blend": "cutout",
+ "lighting": "world_night_dimmed",
+ "emitter": {
+  "mode": "once",
+  "duration": 2,
+  "rate": {
+   "perSecond": {
+    "random": [
+     0,
+     5
+    ]
+   },
+   "max": 100
+  },
+  "shape": {
+   "type": "disc",
+   "radius": 2,
+   "normal": "y",
+   "direction": [
+    {
+     "random": [
+      -0.5,
+      0.5
+     ]
+    },
+    1,
+    {
+     "random": [
+      -0.5,
+      0.5
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    0.75,
+    1.25
+   ]
+  },
+  "speed": 0.25,
+  "motion": {
+   "acceleration": [
+    -1,
+    0,
+    {
+     "jitter": [
+      -1,
+      1
+     ]
+    }
+   ]
+  },
+  "size": {
+   "multiply": [
+    0.1,
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        1
+       ],
+       [
+        0.6,
+        1
+       ],
+       [
+        0.7,
+        0.93
+       ],
+       [
+        0.8,
+        0.74
+       ],
+       [
+        0.9,
+        0.5
+       ],
+       [
+        1,
+        0.26
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "color": "#ffffff"
+ }
+}

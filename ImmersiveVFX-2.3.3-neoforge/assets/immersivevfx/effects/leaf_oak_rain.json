@@ -1,0 +1,172 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "leaf_oak_rain",
+ "texture": "leaf_oak",
+ "blend": "cutout",
+ "lighting": "world",
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "tint": "foliage",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": {
+    "random": [
+     2,
+     5.6
+    ]
+   }
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -0.45,
+      0.45
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.2,
+      0.0
+     ],
+     "per": "particle"
+    },
+    {
+     "random": [
+      -0.45,
+      0.45
+     ],
+     "per": "particle"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    6,
+    9
+   ]
+  },
+  "velocity": [
+   {
+    "random": [
+     -0.3,
+     0.3
+    ]
+   },
+   {
+    "random": [
+     -0.4,
+     -0.1
+    ]
+   },
+   {
+    "random": [
+     -0.3,
+     0.3
+    ]
+   }
+  ],
+  "motion": {
+   "gravity": 1.1,
+   "drag": 1.0,
+   "acceleration": [
+    {
+     "multiply": [
+      1.4,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          2.2,
+          3.4
+         ],
+         "link": "flutter"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "beat"
+        }
+       }
+      }
+     ]
+    },
+    0,
+    {
+     "multiply": [
+      1.4,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          2.2,
+          3.4
+         ],
+         "link": "flutter"
+        },
+        "phase": {
+         "add": [
+          {
+           "random": [
+            0,
+            1
+           ],
+           "link": "beat"
+          },
+          0.25
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -120,
+     120
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.3,
+    {
+     "fade": {
+      "out": 0.15,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air",
+   "minecraft:oak_leaves"
+  ]
+ }
+}

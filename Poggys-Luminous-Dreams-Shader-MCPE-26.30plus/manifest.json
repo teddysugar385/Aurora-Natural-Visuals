@@ -1,0 +1,77 @@
+﻿{
+	"format_version": 2,
+	"header": {
+		"name": "Poggy's Luminous Dreams v0.5.3",
+		"description": "Pack by XxPoggyisLitxX, PBR Textures by xKingDark, XxPoggyisLitxX & HonKit26113",
+		"uuid": "d1a398e8-c566-4f1e-a760-6076f1e4c9ef",
+		"version": [
+			1,
+			0,
+			10
+		],
+		"min_engine_version": [
+			1,
+			26,
+			30
+		]
+	},
+	"modules": [
+		{
+			"description": "",
+			"type": "resources",
+			"uuid": "5a1bb411-11ef-4eeb-9eb6-ca1c4e823d09",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"settings": [
+		{
+			"type": "label",
+			"text": "Select which preset you want for the pack."
+		},
+		{
+			"type": "label",
+			"text": "- \"§6Poggy's Experimental Features - Desaturation§f\": This preset contains potential features or pack presets that are being tested. Features included may be removed in the future."
+		},
+		{
+			"type": "label",
+			"text": "- \"§6No Heightmaps§f\": This preset is the base, default pack without any heightmaps, but does include PBR to textures. This preset uses PBR, color-grading and biome-based fog."
+		},
+		{
+			"type": "label",
+			"text": "- \"§6Default with brighter sun§f\": This preset is the base, default pack, but it has an increase in illuminance values, which is essentially how bright the sun is. This is more pleasent to our eyes when we explore structures as this helsp a little bit to brighten up dark areas. It does however mess a lot with auto exposure."
+		},
+		{
+			"type": "label",
+			"text": "- \"§6Default§f\": This is the default configuration for Luminous Dreams. This is selected by default and it includes heightmaps, PBR, color-grading and biome-based fog."
+		}
+	],
+	"subpacks": [
+		{
+			"folder_name": "t",
+			"name": "Poggy's Experimental Features - Desaturation",
+			"memory_tier": 1
+		},
+		{
+			"folder_name": "noh",
+			"name": "No Heightmaps",
+			"memory_tier": 2
+		},
+		{
+			"folder_name": "hable",
+			"name": "Default with intense fog",
+			"memory_tier": 3
+		},
+		{
+			"folder_name": "defaultv2",
+			"name": "Default",
+			"memory_tier": 4
+		}
+	],
+	"capabilities": [
+		"pbr"
+	]
+}

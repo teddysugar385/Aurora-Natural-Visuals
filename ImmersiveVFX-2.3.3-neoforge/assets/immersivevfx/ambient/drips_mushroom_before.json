@@ -1,0 +1,30 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "drips_mushroom_before",
+ "effect": "mushroom_drip_before",
+ "when": {
+  "profile": [
+   "mushroom_island"
+  ],
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 250,
+  "density": true,
+  "box": [
+   0,
+   5,
+   0,
+   0,
+   10,
+   0
+  ],
+  "landOn": [
+   "minecraft:brown_mushroom_block",
+   "minecraft:red_mushroom_block"
+  ],
+  "radius": 24
+ },
+ "retired": true
+}

@@ -1,0 +1,32 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snow_dust_falling",
+ "effect": "snow_dust",
+ "when": {
+  "profile": [
+   "snow"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 80,
+  "density": true,
+  "box": [
+   0,
+   0,
+   0,
+   0,
+   2.5,
+   0
+  ],
+  "landOn": [
+   "minecraft:snow"
+  ],
+  "ring": [
+   6,
+   24
+  ]
+ }
+}

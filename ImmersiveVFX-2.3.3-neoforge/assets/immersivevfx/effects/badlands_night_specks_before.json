@@ -1,0 +1,119 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "badlands_night_specks_before",
+ "texture": "pebble",
+ "blend": "cutout",
+ "lighting": "world_night_dimmed",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 15.0
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    0,
+    {
+     "random": [
+      -5.0,
+      3.0
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "radius": {
+    "random": [
+     4.0,
+     24.0
+    ],
+    "per": "particle"
+   },
+   "normal": "y",
+   "surfaceOnly": true,
+   "direction": [
+    {
+     "random": [
+      -1.5,
+      0.5
+     ]
+    },
+    {
+     "random": [
+      -1.5,
+      0.5
+     ]
+    },
+    {
+     "random": [
+      -1.5,
+      0.5
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    3.0,
+    5.0
+   ]
+  },
+  "speed": 0.5,
+  "size": {
+   "multiply": [
+    0.1875,
+    {
+     "add": [
+      {
+       "random": [
+        0,
+        0.03
+       ],
+       "link": "grain"
+      },
+      {
+       "fade": {
+        "in": 0.3,
+        "out": 0.3,
+        "smooth": true
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "spin": {
+   "start": {
+    "random": [
+     0.0,
+     360.0
+    ]
+   },
+   "rate": {
+    "random": [
+     -10.0,
+     10.0
+    ]
+   }
+  },
+  "color": "#aa755a",
+  "alpha": 1.0,
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  }
+ }
+}

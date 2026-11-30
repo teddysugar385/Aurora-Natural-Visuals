@@ -1,0 +1,90 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "blizzard_flakes_before",
+ "texture": "snowflake",
+ "blend": "cutout",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 200
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    -40,
+    {
+     "random": [
+      -5,
+      36
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "halfSize": [
+    0,
+    0,
+    32
+   ],
+   "direction": [
+    17,
+    {
+     "random": [
+      -2.2,
+      -1.2
+     ]
+    },
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 3.75,
+  "speed": 20,
+  "motion": {
+   "acceleration": [
+    0.25,
+    0,
+    0
+   ],
+   "gravity": 0.2
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.2,
+    {
+     "fade": {
+      "in": 0.1,
+      "out": 0.1,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "color": "#dce7f8",
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air"
+  ]
+ }
+}

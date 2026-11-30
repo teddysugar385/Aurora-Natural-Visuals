@@ -1,0 +1,9 @@
+{
+  "mod": "minecraft",
+  "biome": "minecraft:frozen_river",
+  "dimension": "minecraft:overworld",
+  "override": {
+    "fogStart": 2,
+    "fogEnd": 150
+  }
+}

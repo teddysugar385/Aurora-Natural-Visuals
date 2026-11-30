@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "thunder_veil_before",
+ "effect": "thunder_veil_before",
+ "when": {
+  "profile": [
+   "thunder"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "weatherMist"
+ },
+ "retired": true
+}

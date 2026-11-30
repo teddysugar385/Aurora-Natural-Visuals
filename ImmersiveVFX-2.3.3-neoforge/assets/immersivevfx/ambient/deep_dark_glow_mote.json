@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "deep_dark_glow_mote",
+ "rebuild": true,
+ "effect": "deep_dark_glow_mote",
+ "when": {
+  "profile": [
+   "deep_dark"
+  ],
+  "setting": "specks"
+ }
+}

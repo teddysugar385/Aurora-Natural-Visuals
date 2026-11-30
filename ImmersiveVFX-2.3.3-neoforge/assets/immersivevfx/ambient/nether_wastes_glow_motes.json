@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "nether_wastes_glow_motes",
+ "rebuild": true,
+ "effect": "nether_wastes_glow_motes",
+ "when": {
+  "profile": [
+   "nether_wastes"
+  ],
+  "setting": "specks"
+ }
+}

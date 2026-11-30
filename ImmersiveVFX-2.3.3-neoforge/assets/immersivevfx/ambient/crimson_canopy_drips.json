@@ -1,0 +1,27 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "crimson_canopy_drips",
+ "rebuild": true,
+ "effect": "crimson_canopy_drip",
+ "when": {
+  "profile": [
+   "crimson_forest"
+  ]
+ },
+ "placement": {
+  "type": "ceiling",
+  "perSecond": 200,
+  "density": true,
+  "radius": 20,
+  "maxDistance": 22,
+  "passThrough": [
+   "air"
+  ],
+  "landOn": [
+   "minecraft:nether_wart_block",
+   "minecraft:weeping_vines",
+   "minecraft:weeping_vines_plant",
+   "minecraft:shroomlight"
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "thunder_rain_before",
+ "texture": "rain_sheet",
+ "blend": "translucent",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 312
+   },
+   "max": 1500
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    -30,
+    36,
+    0
+   ],
+   "radius": 22,
+   "normal": "y"
+  }
+ },
+ "particle": {
+  "lifetime": 2.6,
+  "velocity": [
+   {
+    "random": [
+     22,
+     27
+    ]
+   },
+   {
+    "random": [
+     -30,
+     -24
+    ]
+   },
+   0
+  ],
+  "motion": {
+   "gravity": 3
+  },
+  "size": [
+   7,
+   {
+    "random": [
+     1.8,
+     2.8
+    ]
+   }
+  ],
+  "color": "#697a8c",
+  "alpha": 0.25,
+  "facing": "velocity",
+  "collide": {
+   "radius": 0.1,
+   "dieOnContact": true
+  }
+ },
+ "events": {
+  "onDeath": [
+   {
+    "spawn": "rain_ripple_before",
+    "chance": 0.5
+   }
+  ]
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "crimson_forest_glow_halo",
+ "texture": "halo_nether_orange",
+ "blend": "additive",
+ "lighting": "emissive",
+ "textureColors": true,
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 1.3
+   },
+   "max": 18
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    0,
+    {
+     "random": [
+      0,
+      9
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "radius": {
+    "random": [
+     4,
+     28
+    ],
+    "per": "particle"
+   },
+   "normal": "y",
+   "surfaceOnly": true
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    8.0,
+    13.0
+   ]
+  },
+  "speed": 0,
+  "motion": {
+   "acceleration": [
+    {
+     "multiply": [
+      0.05,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          4.0,
+          6.5
+         ],
+         "link": "drift"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "drift"
+        }
+       }
+      }
+     ]
+    },
+    0.02,
+    {
+     "multiply": [
+      0.05,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          4.5,
+          7.0
+         ],
+         "link": "drift2"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "drift2"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "drag": 0.6
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.8,
+      1.5
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.2,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "alpha": {
+   "multiply": [
+    1.0,
+    {
+     "fade": {
+      "in": 0.2,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  }
+ }
+}

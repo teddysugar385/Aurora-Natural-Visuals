@@ -1,0 +1,28 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_forest",
+ "effects": {
+  "minecraft:oak_leaves": "leaf_forest_oak"
+ },
+ "when": {
+  "profile": [
+   "forest"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 2000,
+  "density": true,
+  "box": [
+   0,
+   16,
+   0,
+   32,
+   18,
+   32
+  ],
+  "exposedBelow": true
+ },
+ "rebuild": true
+}

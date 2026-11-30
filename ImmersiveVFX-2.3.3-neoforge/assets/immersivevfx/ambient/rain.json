@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "rain",
+ "effect": "rain",
+ "when": {
+  "profile": [
+   "rain"
+  ],
+  "visuals": "custom"
+ },
+ "rebuild": true
+}

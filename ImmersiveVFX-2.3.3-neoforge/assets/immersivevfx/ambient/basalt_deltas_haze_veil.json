@@ -1,0 +1,11 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "basalt_deltas_haze_veil",
+ "rebuild": true,
+ "effect": "basalt_deltas_haze_veil",
+ "when": {
+  "profile": [
+   "basalt_deltas"
+  ]
+ }
+}

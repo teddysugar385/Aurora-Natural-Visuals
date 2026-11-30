@@ -1,0 +1,122 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "snowfall",
+ "texture": {
+  "hd": "snowflake",
+  "pixel": "snowflake_pixel"
+ },
+ "blend": "cutout",
+ "lighting": "world_at_night",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 190
+   },
+   "max": 9000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    -8,
+    19,
+    0
+   ],
+   "halfSize": [
+    30,
+    20,
+    30
+   ],
+   "direction": [
+    {
+     "random": [
+      -0.5,
+      0.5
+     ]
+    },
+    -1,
+    {
+     "random": [
+      -0.5,
+      0.5
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    6,
+    12
+   ]
+  },
+  "speed": {
+   "random": [
+    1.8,
+    2.6
+   ]
+  },
+  "motion": {
+   "acceleration": [
+    {
+     "add": [
+      0.25,
+      {
+       "multiply": [
+        0.3,
+        {
+         "wave": {
+          "period": {
+           "random": [
+            2.5,
+            4.5
+           ],
+           "link": "sway"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    0,
+    0
+   ],
+   "gravity": 0.15
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.2,
+    {
+     "fade": {
+      "in": 0.08,
+      "out": 0.1,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air"
+  ],
+  "color": "#ffffff"
+ }
+}

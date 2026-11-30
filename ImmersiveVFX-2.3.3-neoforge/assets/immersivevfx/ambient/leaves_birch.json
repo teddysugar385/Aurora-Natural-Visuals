@@ -1,0 +1,28 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_birch",
+ "effects": {
+  "minecraft:birch_leaves": "leaf_birch"
+ },
+ "when": {
+  "profile": [
+   "birch"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 2000,
+  "density": true,
+  "box": [
+   0,
+   16,
+   0,
+   32,
+   18,
+   32
+  ],
+  "exposedBelow": true
+ },
+ "rebuild": true
+}

@@ -1,0 +1,94 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "pale_garden_night_specks",
+ "texture": "glow_square",
+ "blend": "additive",
+ "lighting": "world_night_dimmed",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 34
+   },
+   "max": 1000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    6,
+    0
+   ],
+   "halfSize": [
+    22,
+    11,
+    22
+   ],
+   "direction": [
+    {
+     "random": [
+      -0.6,
+      0.6
+     ]
+    },
+    {
+     "random": [
+      0.3,
+      1
+     ]
+    },
+    {
+     "random": [
+      -0.6,
+      0.6
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    3.2,
+    5.4
+   ]
+  },
+  "speed": {
+   "random": [
+    0.9,
+    1.9
+   ]
+  },
+  "motion": {
+   "drag": 0.3
+  },
+  "size": {
+   "multiply": [
+    0.08,
+    {
+     "random": [
+      0.85,
+      1.15
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.25,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "alpha": 1.0,
+  "color": "#ff953f",
+  "spin": {
+   "start": 45
+  }
+ }
+}

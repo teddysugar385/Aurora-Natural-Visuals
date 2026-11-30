@@ -1,0 +1,41 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "ground_mist_dark_forest",
+ "effect": "ground_mist_dark_forest",
+ "when": {
+  "profile": [
+   "roofed_forest"
+  ],
+  "setting": "groundMistDry"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 80,
+  "density": true,
+  "radius": 30,
+  "startHeight": 20,
+  "maxDistance": 40,
+  "cone": 10,
+  "passThrough": [
+   "air",
+   "minecraft:oak_log",
+   "minecraft:dark_oak_log",
+   "minecraft:birch_log",
+   "minecraft:oak_leaves",
+   "minecraft:dark_oak_leaves",
+   "minecraft:birch_leaves",
+   "minecraft:red_mushroom_block",
+   "minecraft:brown_mushroom_block",
+   "minecraft:short_grass",
+   "minecraft:tall_grass",
+   "minecraft:fern",
+   "minecraft:large_fern",
+   "minecraft:dead_bush",
+   "#minecraft:flowers",
+   "#minecraft:leaves"
+  ],
+  "landOn": [
+   "minecraft:grass_block"
+  ]
+ }
+}

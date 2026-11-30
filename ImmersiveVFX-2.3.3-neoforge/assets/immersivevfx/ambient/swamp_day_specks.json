@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "swamp_day_specks",
+ "effect": "swamp_day_specks",
+ "when": {
+  "profile": [
+   "swamp"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

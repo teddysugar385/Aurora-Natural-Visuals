@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "soul_sand_valley_glow_motes",
+ "rebuild": true,
+ "effect": "soul_sand_valley_glow_motes",
+ "when": {
+  "profile": [
+   "soulsand_valley"
+  ],
+  "setting": "specks"
+ }
+}

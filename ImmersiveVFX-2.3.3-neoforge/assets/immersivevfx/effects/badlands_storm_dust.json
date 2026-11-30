@@ -1,0 +1,116 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "badlands_storm_dust",
+ "texture": "mist_puff_wispy_crop",
+ "blend": "translucent",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 1.6
+   },
+   "max": 48
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    -28,
+    {
+     "random": [
+      -2,
+      7
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "halfSize": [
+    12,
+    0,
+    34
+   ],
+   "direction": [
+    1,
+    0,
+    {
+     "random": [
+      -0.1,
+      0.1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    8.0,
+    13.0
+   ]
+  },
+  "speed": {
+   "random": [
+    3.0,
+    5.5
+   ]
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      6,
+      13
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.25,
+      "out": 0.3,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -5,
+     5
+    ]
+   }
+  },
+  "color": "#aa755a",
+  "alpha": {
+   "multiply": [
+    0.3,
+    {
+     "fade": {
+      "in": 0.25,
+      "out": 0.3,
+      "smooth": true
+     }
+    },
+    {
+     "cameraDistance": {
+      "fadeIn": [
+       2,
+       8
+      ]
+     }
+    }
+   ]
+  },
+  "sprite": {
+   "mirror": "random_x"
+  }
+ }
+}

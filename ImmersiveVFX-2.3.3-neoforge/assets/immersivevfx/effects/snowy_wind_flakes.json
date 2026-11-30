@@ -1,0 +1,116 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "snowy_wind_flakes",
+ "texture": {
+  "hd": "snowflakes_hd_strip",
+  "pixel": "snowflakes_pixel_strip"
+ },
+ "blend": "additive",
+ "lighting": "emissive",
+ "textureColors": true,
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 9
+   },
+   "max": 150
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    -24,
+    {
+     "random": [
+      -2,
+      9
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "halfSize": [
+    8,
+    0,
+    26
+   ],
+   "direction": [
+    1,
+    {
+     "random": [
+      -0.05,
+      0.08
+     ]
+    },
+    {
+     "random": [
+      -0.12,
+      0.12
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    2.6,
+    4.2
+   ]
+  },
+  "speed": {
+   "random": [
+    4,
+    7
+   ]
+  },
+  "motion": {
+   "drag": 0.05
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.1,
+      0.2
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.12,
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "alpha": 1.0,
+  "sprite": {
+   "grid": [
+    4,
+    1
+   ],
+   "frame": "random",
+   "mirror": "random_x"
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -120,
+     120
+    ]
+   }
+  }
+ }
+}

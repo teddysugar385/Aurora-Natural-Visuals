@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "pale_garden_day_specks",
+ "effect": "pale_garden_day_specks",
+ "when": {
+  "profile": [
+   "pale_garden"
+  ],
+  "time": "day",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

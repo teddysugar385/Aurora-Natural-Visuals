@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "lush_caves_spore_mote_before",
+ "effect": "lush_caves_spore_mote_before",
+ "when": {
+  "profile": [
+   "lush_caves"
+  ],
+  "setting": "specks"
+ },
+ "retired": true
+}

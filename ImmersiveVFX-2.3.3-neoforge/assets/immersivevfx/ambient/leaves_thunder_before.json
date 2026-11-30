@@ -1,0 +1,31 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_thunder_before",
+ "effects": {
+  "minecraft:spruce_leaves": "needle_thunder_before",
+  "minecraft:oak_leaves": "leaf_oak_thunder_before",
+  "minecraft:birch_leaves": "leaf_birch_thunder_before",
+  "minecraft:jungle_leaves": "leaf_jungle_thunder_before"
+ },
+ "when": {
+  "profile": [
+   "thunder"
+  ],
+  "visuals": "not_vanilla",
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 1000,
+  "density": true,
+  "box": [
+   -11.666666666666666,
+   8,
+   0,
+   17.5,
+   8,
+   35
+  ]
+ },
+ "retired": true
+}

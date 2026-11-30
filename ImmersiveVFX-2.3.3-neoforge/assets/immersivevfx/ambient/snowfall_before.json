@@ -1,0 +1,16 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snowfall_before",
+ "effect": "snowfall_before",
+ "when": {
+  "profile": [
+   "snow",
+   "cold_biome"
+  ],
+  "weather": [
+   "rain"
+  ],
+  "visuals": "not_vanilla"
+ },
+ "retired": true
+}

@@ -1,0 +1,73 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "fireworks_magenta_rocket_trail",
+ "texture": "firework_comet_trail",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "direction": [
+    {
+     "var": "tilt_x"
+    },
+    1,
+    {
+     "var": "tilt_z"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 2.0,
+  "speed": {
+   "var": "climb"
+  },
+  "motion": {
+   "gravity": 25,
+   "drag": 0.1
+  },
+  "size": [
+   0.6,
+   {
+    "multiply": [
+     40,
+     {
+      "overLife": {
+       "keys": [
+        [
+         0,
+         0
+        ],
+        [
+         0.05,
+         1
+        ],
+        [
+         0.45,
+         0.6
+        ],
+        [
+         1,
+         0
+        ]
+       ],
+       "ease": "smooth"
+      }
+     }
+    ]
+   }
+  ],
+  "facing": "velocity",
+  "spin": {
+   "start": -180
+  },
+  "color": "#ffe5ff",
+  "alpha": 1.0
+ }
+}

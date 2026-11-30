@@ -1,0 +1,465 @@
+{
+  "format_version": [
+    1,
+    0,
+    0
+  ],
+  "directional_lights": {
+    "sun": {
+      "illuminance": {
+        "0.280000": 12,
+        "0.150000": 45,
+        "0.870000": 87,
+        "0.250000": 17,
+        "0.180000": 45,
+        "0.220000": 45,
+        "0.650000": 28,
+        "0.500000": 0,
+        "0.600000": 0,
+        "1.000000": 55
+      },
+      "color": {
+        "0.050000": [
+          250,
+          242,
+          232,
+          225
+        ],
+        "0.070000": [
+          255,
+          244,
+          219,
+          225
+        ],
+        "0.830000": [
+          253,
+          237,
+          218,
+          225
+        ],
+        "0.210000": [
+          255,
+          98,
+          25,
+          225
+        ],
+        "0.500000": [
+          0,
+          0,
+          0,
+          225
+        ],
+        "0.140000": [
+          255,
+          195,
+          143,
+          225
+        ],
+        "0.190000": [
+          253,
+          178,
+          113,
+          225
+        ],
+        "0.800000": [
+          251,
+          139,
+          32,
+          100
+        ],
+        "0.220000": [
+          255,
+          98,
+          25,
+          225
+        ],
+        "0.330000": [
+          0,
+          0,
+          0,
+          225
+        ],
+        "0.650000": [
+          0,
+          0,
+          0,
+          225
+        ],
+        "0.750000": [
+          238,
+          39,
+          19,
+          225
+        ],
+        "0.890000": [
+          255,
+          238,
+          212,
+          225
+        ],
+        "0.970000": [
+          252,
+          237,
+          215,
+          225
+        ]
+      }
+    },
+    "moon": {
+      "illuminance": {
+        "0.750000": 17.149999618530273,
+        "0.000000": 150,
+        "0.250000": 17.149999618530273,
+        "0.350000": 17.149999618530273,
+        "1.000000": 150,
+        "0.650000": 17.149999618530273,
+        "0.500000": 17.149999618530273,
+        "0.850000": 150
+      },
+      "color": {
+        "0.000000": [
+          13,
+          85,
+          255,
+          225
+        ]
+      }
+    },
+    "orbital_offset_degrees": {
+      "0.250000": 20,
+      "0.750000": 20,
+      "1.000000": 15
+    }
+  },
+  "point_lights": {
+    "colors": {
+      "minecraft:ochre_froglight": [
+        181,
+        141,
+        81
+      ],
+      "minecraft:lit_pumpkin": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:campfire": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:lit_smoker": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:torch": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:oxidized_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:lit_furnace": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:soul_campfire": [
+        0,
+        255,
+        255
+      ],
+      "minecraft:black_candle": [
+        69,
+        69,
+        69
+      ],
+      "minecraft:pearlescent_froglight": [
+        255,
+        99,
+        154
+      ],
+      "minecraft:exposed_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:purple_candle": [
+        127,
+        47,
+        247
+      ],
+      "minecraft:waxed_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:light_blue_candle": [
+        44,
+        129,
+        209
+      ],
+      "minecraft:waxed_exposed_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:waxed_oxidized_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:waxed_weathered_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:weathered_copper_bulb": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:magma": [
+        245,
+        168,
+        86
+      ],
+      "minecraft:redstone_lamp_lit": [
+        184,
+        149,
+        103
+      ],
+      "minecraft:candle": [
+        255,
+        205,
+        140
+      ],
+      "minecraft:gray_candle": [
+        69,
+        69,
+        69
+      ],
+      "minecraft:light_block": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:ender_chest": [
+        127,
+        47,
+        247
+      ],
+      "minecraft:colored_torch_blue": [
+        0,
+        0,
+        255
+      ],
+      "minecraft:colored_torch_purple": [
+        255,
+        0,
+        255
+      ],
+      "minecraft:colored_torch_red": [
+        255,
+        0,
+        0
+      ],
+      "minecraft:colored_torch_green": [
+        0,
+        255,
+        0
+      ],
+      "minecraft:lime_candle": [
+        124,
+        255,
+        84
+      ],
+      "minecraft:redstone_torch": [
+        255,
+        0,
+        0
+      ],
+      "minecraft:end_rod": [
+        255,
+        255,
+        255
+      ],
+      "minecraft:enchanting_table": [
+        84,
+        144,
+        204
+      ],
+      "minecraft:blue_candle": [
+        49,
+        73,
+        212
+      ],
+      "minecraft:lantern": [
+        255,
+        133,
+        46
+      ],
+      "minecraft:soul_fire": [
+        0,
+        255,
+        255
+      ],
+      "minecraft:cave_vines_body_with_berries": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:cave_vines_head_with_berries": [
+        239,
+        227,
+        157
+      ],
+      "minecraft:soul_lantern": [
+        0,
+        255,
+        255
+      ],
+      "minecraft:brown_candle": [
+        69,
+        48,
+        30
+      ],
+      "minecraft:pink_candle": [
+        255,
+        125,
+        205
+      ],
+      "minecraft:portal": [
+        93,
+        23,
+        255
+      ],
+      "minecraft:end_portal": [
+        93,
+        23,
+        255
+      ],
+      "minecraft:beacon": [
+        84,
+        144,
+        204
+      ],
+      "better_on_bedrock:waystone": [
+        127,
+        47,
+        247
+      ],
+      "minecraft:lit_redstone_lamp": [
+        184,
+        149,
+        103
+      ],
+      "minecraft:redstone_lamp": [
+        184,
+        149,
+        103
+      ],
+      "minecraft:red_candle": [
+        255,
+        66,
+        66
+      ],
+      "minecraft:green_candle": [
+        46,
+        117,
+        45
+      ],
+      "minecraft:magenta_candle": [
+        178,
+        57,
+        191
+      ],
+      "minecraft:cyan_candle": [
+        0,
+        171,
+        166
+      ],
+      "minecraft:white_candle": [
+        255,
+        255,
+        255
+      ],
+      "minecraft:orange_candle": [
+        255,
+        137,
+        64
+      ],
+      "minecraft:yellow_candle": [
+        255,
+        234,
+        0
+      ],
+      "minecraft:light_gray_candle": [
+        69,
+        69,
+        69
+      ],
+      "minecraft:sea_lantern": [
+        136,
+        153,
+        252
+      ],
+      "minecraft:fire": [
+        217,
+        99,
+        30
+      ],
+      "minecraft:respawn_anchor": [
+        217,
+        99,
+        30
+      ]
+    }
+  },
+  "pbr": {
+    "blocks": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        47
+      ]
+    },
+    "actors": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        0
+      ]
+    },
+    "particles": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        0
+      ]
+    },
+    "items": {
+      "global_metalness_emissive_roughness_subsurface": [
+        0,
+        0,
+        255,
+        0
+      ]
+    }
+  },
+  "emissive": {
+    "desaturation": 0
+  }
+}

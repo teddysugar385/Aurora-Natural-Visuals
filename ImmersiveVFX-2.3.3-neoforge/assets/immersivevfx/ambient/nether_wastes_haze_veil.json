@@ -1,0 +1,11 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "nether_wastes_haze_veil",
+ "rebuild": true,
+ "effect": "nether_wastes_haze_veil",
+ "when": {
+  "profile": [
+   "nether_wastes"
+  ]
+ }
+}

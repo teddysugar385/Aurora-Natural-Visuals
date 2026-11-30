@@ -1,0 +1,258 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "firefly_cluster",
+ "texture": "firefly_glow",
+ "blend": "additive",
+ "lighting": "emissive",
+ "emitter": {
+  "mode": "once",
+  "duration": 10,
+  "rate": {
+   "perSecond": 1,
+   "max": {
+    "random": [
+     3,
+     10
+    ]
+   }
+  },
+  "shape": {
+   "type": "disc",
+   "offset": [
+    0,
+    {
+     "random": [
+      1.75,
+      2.75
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "radius": 2,
+   "normal": "y",
+   "direction": "outwards"
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    5,
+    10
+   ]
+  },
+  "speed": 0,
+  "motion": {
+   "acceleration": [
+    {
+     "multiply": [
+      {
+       "random": [
+        0,
+        5
+       ],
+       "link": "tone"
+      },
+      {
+       "add": [
+        {
+         "multiply": [
+          0.62,
+          {
+           "wave": {
+            "period": {
+             "random": [
+              2.0,
+              3.2
+             ],
+             "link": "drift"
+            },
+            "phase": {
+             "random": [
+              0,
+              7.3
+             ],
+             "link": "drift"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "multiply": [
+          0.38,
+          {
+           "wave": {
+            "period": {
+             "random": [
+              0.9,
+              1.5
+             ],
+             "link": "drift"
+            },
+            "phase": {
+             "random": [
+              0,
+              3.1
+             ],
+             "link": "drift"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "add": [
+      {
+       "multiply": [
+        0.62,
+        {
+         "wave": {
+          "period": {
+           "random": [
+            0.6,
+            1.0
+           ],
+           "link": "drift"
+          },
+          "phase": {
+           "random": [
+            0,
+            7.3
+           ],
+           "link": "drift"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "multiply": [
+        0.38,
+        {
+         "wave": {
+          "period": {
+           "random": [
+            0.4,
+            0.6
+           ],
+           "link": "drift"
+          },
+          "phase": {
+           "random": [
+            0,
+            3.1
+           ],
+           "link": "drift"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "multiply": [
+      {
+       "random": [
+        0,
+        5
+       ],
+       "link": "side"
+      },
+      {
+       "add": [
+        {
+         "multiply": [
+          0.62,
+          {
+           "wave": {
+            "period": {
+             "random": [
+              2.2,
+              3.4
+             ],
+             "link": "side"
+            },
+            "phase": {
+             "random": [
+              0,
+              7.3
+             ],
+             "link": "side"
+            }
+           }
+          }
+         ]
+        },
+        {
+         "multiply": [
+          0.38,
+          {
+           "wave": {
+            "period": {
+             "random": [
+              1.0,
+              1.6
+             ],
+             "link": "side"
+            },
+            "phase": {
+             "random": [
+              0,
+              3.1
+             ],
+             "link": "side"
+            }
+           }
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "drag": 2
+  },
+  "size": {
+   "random": [
+    2,
+    4
+   ]
+  },
+  "color": {
+   "pick": [
+    "#f9ee82",
+    "#f9ee82",
+    "#f9ee82",
+    "#cef783"
+   ],
+   "link": "tone"
+  },
+  "alpha": {
+   "multiply": [
+    {
+     "cameraDistance": {
+      "fadeIn": [
+       4,
+       7
+      ]
+     }
+    },
+    {
+     "fade": {
+      "in": 0.1,
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera"
+ }
+}

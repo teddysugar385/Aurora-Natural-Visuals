@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "pale_garden_night_halo",
+ "effect": "pale_garden_night_halo",
+ "when": {
+  "profile": [
+   "pale_garden"
+  ],
+  "time": "night",
+  "setting": "specks"
+ },
+ "rebuild": true
+}

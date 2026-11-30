@@ -1,0 +1,89 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "deep_dark_halo",
+ "texture": "halo_deep_dark",
+ "blend": "additive",
+ "lighting": "emissive",
+ "textureColors": true,
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 2.2
+   },
+   "max": 60
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    3,
+    0
+   ],
+   "halfSize": [
+    14,
+    7,
+    14
+   ],
+   "direction": [
+    {
+     "random": [
+      -1,
+      1
+     ]
+    },
+    {
+     "random": [
+      0.3,
+      1
+     ]
+    },
+    {
+     "random": [
+      -1,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ],
+  "lifetime": {
+   "random": [
+    4.5,
+    6.5
+   ]
+  },
+  "speed": {
+   "random": [
+    0.2,
+    0.45
+   ]
+  },
+  "motion": {
+   "drag": 0.2
+  },
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      2.2,
+      2.9
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.3,
+      "out": 0.35,
+      "smooth": true
+     }
+    }
+   ]
+  }
+ }
+}

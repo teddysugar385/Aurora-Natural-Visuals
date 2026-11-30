@@ -1,0 +1,27 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_cherry",
+ "effects": {
+  "minecraft:cherry_leaves": "petal_cherry_ribbon"
+ },
+ "when": {
+  "profile": [
+   "cherry_grove"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 9,
+  "density": true,
+  "box": [
+   -14,
+   4,
+   0,
+   14,
+   4,
+   28
+  ]
+ },
+ "rebuild": true
+}

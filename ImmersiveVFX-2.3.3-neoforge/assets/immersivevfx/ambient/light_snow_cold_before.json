@@ -1,0 +1,14 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "light_snow_cold_before",
+ "effect": "snowfall_before",
+ "density": 0.1,
+ "when": {
+  "profile": [
+   "cold",
+   "cold_biome"
+  ],
+  "setting": "specks"
+ },
+ "retired": true
+}

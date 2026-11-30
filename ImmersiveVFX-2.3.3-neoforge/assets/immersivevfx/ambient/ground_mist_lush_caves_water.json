@@ -1,0 +1,35 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "ground_mist_lush_caves_water",
+ "effect": "ground_mist_lush_caves_water",
+ "when": {
+  "profile": [
+   "lush_caves"
+  ],
+  "setting": "groundMistDry"
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 120,
+  "density": true,
+  "radius": 30,
+  "startHeight": 20,
+  "maxDistance": 40,
+  "cone": 10,
+  "passThrough": [
+   "air",
+   "minecraft:cave_vines",
+   "minecraft:cave_vines_plant",
+   "minecraft:short_grass",
+   "minecraft:tall_grass",
+   "minecraft:fern",
+   "minecraft:large_fern",
+   "minecraft:dead_bush",
+   "#minecraft:flowers",
+   "#minecraft:leaves"
+  ],
+  "landOn": [
+   "minecraft:water"
+  ]
+ }
+}

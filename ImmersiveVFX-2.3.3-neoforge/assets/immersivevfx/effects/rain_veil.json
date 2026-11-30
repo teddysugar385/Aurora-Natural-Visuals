@@ -1,0 +1,93 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "rain_veil",
+ "texture": "veil_puff",
+ "blend": "additive",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 38
+   },
+   "max": 200
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    0,
+    38,
+    0
+   ],
+   "halfSize": [
+    16,
+    0,
+    16
+   ],
+   "direction": [
+    0,
+    -1,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 2.1,
+  "speed": {
+   "random": [
+    12,
+    24
+   ]
+  },
+  "motion": {
+   "gravity": 4
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -25,
+     25
+    ]
+   }
+  },
+  "size": {
+   "random": [
+    8,
+    10.5
+   ]
+  },
+  "color": "#575e75",
+  "alpha": {
+   "multiply": [
+    0.05,
+    {
+     "overLife": {
+      "keys": [
+       [
+        0,
+        0
+       ],
+       [
+        0.33,
+        1
+       ],
+       [
+        1.0,
+        0
+       ]
+      ],
+      "ease": "smooth"
+     }
+    }
+   ]
+  },
+  "facing": "look_at"
+ }
+}

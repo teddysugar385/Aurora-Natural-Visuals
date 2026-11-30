@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "badlands_clear_specks",
+ "rebuild": true,
+ "effect": "badlands_clear_specks",
+ "when": {
+  "profile": [
+   "mesa"
+  ],
+  "setting": "windGustsDry"
+ }
+}

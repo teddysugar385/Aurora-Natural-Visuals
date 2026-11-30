@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "blizzard_flakes_before",
+ "effect": "blizzard_flakes_before",
+ "when": {
+  "profile": [
+   "blizzard"
+  ],
+  "visuals": "not_vanilla"
+ },
+ "retired": true
+}

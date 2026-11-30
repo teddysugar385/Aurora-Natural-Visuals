@@ -1,0 +1,11 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "warped_forest_haze_veil",
+ "rebuild": true,
+ "effect": "warped_forest_haze_veil",
+ "when": {
+  "profile": [
+   "warped_forest"
+  ]
+ }
+}

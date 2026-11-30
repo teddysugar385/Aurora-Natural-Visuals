@@ -1,0 +1,84 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "blizzard_veil_before",
+ "texture": "veil_puff",
+ "blend": "translucent",
+ "lighting": "world",
+ "emitter": {
+  "mode": "loop",
+  "duration": 1,
+  "rate": {
+   "perSecond": {
+    "density": 50
+   },
+   "max": 10000
+  },
+  "shape": {
+   "type": "box",
+   "offset": [
+    -24,
+    {
+     "random": [
+      5,
+      32
+     ],
+     "per": "particle"
+    },
+    0
+   ],
+   "halfSize": [
+    0,
+    0,
+    24
+   ],
+   "direction": [
+    17,
+    {
+     "random": [
+      -2.2,
+      -1.2
+     ]
+    },
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": 2.25,
+  "speed": 20,
+  "motion": {
+   "acceleration": [
+    0.25,
+    0,
+    0
+   ],
+   "gravity": 0.2
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   }
+  },
+  "size": 16,
+  "color": "#f0f0f0",
+  "alpha": {
+   "multiply": [
+    0.25,
+    {
+     "fade": {
+      "in": 0.1,
+      "out": 0.1,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air"
+  ]
+ }
+}

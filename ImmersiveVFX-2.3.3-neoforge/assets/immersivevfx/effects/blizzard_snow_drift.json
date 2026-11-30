@@ -1,0 +1,118 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "blizzard_snow_drift",
+ "texture": "snow_dots",
+ "blend": "cutout",
+ "lighting": "world",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    0,
+    {
+     "random": [
+      0.1,
+      0.8
+     ],
+     "per": "particle"
+    },
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    2,
+    4
+   ]
+  },
+  "velocity": [
+   {
+    "random": [
+     10,
+     26
+    ]
+   },
+   {
+    "random": [
+     -0.3,
+     -0.1
+    ]
+   },
+   {
+    "random": [
+     -1,
+     1
+    ]
+   }
+  ],
+  "size": {
+   "multiply": [
+    {
+     "random": [
+      0.1,
+      0.22
+     ]
+    },
+    {
+     "fade": {
+      "in": 0.05,
+      "out": 0.15,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "onlyIn": [
+   "air",
+   "#minecraft:replaceable"
+  ],
+  "color": [
+   {
+    "multiply": [
+     {
+      "random": [
+       0.9,
+       1.0
+      ],
+      "link": "shade"
+     },
+     0.93
+    ]
+   },
+   {
+    "multiply": [
+     {
+      "random": [
+       0.9,
+       1.0
+      ],
+      "link": "shade"
+     },
+     0.97
+    ]
+   },
+   {
+    "random": [
+     0.9,
+     1.0
+    ],
+    "link": "shade"
+   }
+  ],
+  "sprite": {
+   "grid": [
+    4,
+    1
+   ],
+   "frame": "random"
+  }
+ }
+}

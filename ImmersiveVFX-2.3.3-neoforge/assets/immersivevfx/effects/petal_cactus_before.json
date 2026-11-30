@@ -1,0 +1,109 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "petal_cactus_before",
+ "texture": "petal_cactus",
+ "textureColors": true,
+ "blend": "cutout",
+ "lighting": "world",
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -1,
+      1
+     ],
+     "per": "particle"
+    },
+    0,
+    {
+     "random": [
+      -0.75,
+      0.75
+     ],
+     "per": "particle"
+    }
+   ],
+   "direction": [
+    {
+     "random": [
+      0,
+      1
+     ]
+    },
+    -1,
+    0
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    10,
+    15
+   ]
+  },
+  "speed": 0.5,
+  "motion": {
+   "acceleration": [
+    {
+     "jitter": [
+      -1,
+      1
+     ]
+    },
+    0,
+    {
+     "jitter": [
+      -1,
+      1
+     ]
+    }
+   ]
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -30,
+     30
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.25,
+    {
+     "fade": {
+      "in": 0.1,
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air",
+   "minecraft:cactus"
+  ]
+ }
+}

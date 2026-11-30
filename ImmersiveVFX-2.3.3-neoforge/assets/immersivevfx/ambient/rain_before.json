@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "rain_before",
+ "effect": "rain_before",
+ "when": {
+  "profile": [
+   "rain"
+  ],
+  "visuals": "custom"
+ },
+ "retired": true
+}

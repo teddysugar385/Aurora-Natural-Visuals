@@ -1,0 +1,29 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "soul_flame_wisps",
+ "rebuild": true,
+ "effect": "soul_flame_wisp",
+ "when": {
+  "profile": [
+   "soulsand_valley"
+  ]
+ },
+ "placement": {
+  "type": "surface",
+  "perSecond": 40,
+  "density": true,
+  "radius": 22,
+  "startHeight": 6,
+  "maxDistance": 24,
+  "cone": 0,
+  "passThrough": [
+   "air",
+   "minecraft:fire",
+   "minecraft:soul_fire"
+  ],
+  "landOn": [
+   "minecraft:soul_sand",
+   "minecraft:soul_soil"
+  ]
+ }
+}

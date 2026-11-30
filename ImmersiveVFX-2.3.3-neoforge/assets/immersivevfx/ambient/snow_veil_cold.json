@@ -1,0 +1,13 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "snow_veil_cold",
+ "effect": "snow_veil",
+ "when": {
+  "profile": [
+   "cold",
+   "cold_biome"
+  ],
+  "setting": "weatherMist"
+ },
+ "rebuild": true
+}

@@ -1,0 +1,29 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "leaves_savanna",
+ "effects": {
+  "minecraft:acacia_leaves": "leaf_acacia",
+  "minecraft:oak_leaves": "leaf_savanna_oak"
+ },
+ "when": {
+  "profile": [
+   "savanna"
+  ],
+  "setting": "leaves"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 250,
+  "density": true,
+  "box": [
+   0,
+   16,
+   0,
+   32,
+   18,
+   32
+  ],
+  "exposedBelow": true
+ },
+ "rebuild": true
+}

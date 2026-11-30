@@ -1,0 +1,31 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "drips_mushroom",
+ "effect": "mushroom_drip",
+ "when": {
+  "profile": [
+   "mushroom_island"
+  ],
+  "setting": "specks"
+ },
+ "placement": {
+  "type": "in_blocks",
+  "perSecond": 260,
+  "density": true,
+  "box": [
+   0,
+   6,
+   0,
+   0,
+   9,
+   0
+  ],
+  "landOn": [
+   "minecraft:brown_mushroom_block",
+   "minecraft:red_mushroom_block"
+  ],
+  "radius": 22,
+  "exposedBelow": true
+ },
+ "rebuild": true
+}

@@ -1,0 +1,162 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "petal_cactus",
+ "texture": "petal_cactus",
+ "blend": "cutout",
+ "lighting": "world",
+ "textureColors": true,
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "emitter": {
+  "mode": "once",
+  "duration": 0.1,
+  "burst": {
+   "count": 1
+  },
+  "shape": {
+   "type": "point",
+   "offset": [
+    {
+     "random": [
+      -0.9,
+      0.9
+     ],
+     "per": "particle"
+    },
+    0,
+    {
+     "random": [
+      -0.7,
+      0.7
+     ],
+     "per": "particle"
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    9,
+    14
+   ]
+  },
+  "velocity": [
+   {
+    "random": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "random": [
+     -0.4,
+     -0.1
+    ]
+   },
+   {
+    "random": [
+     -0.2,
+     0.2
+    ]
+   }
+  ],
+  "motion": {
+   "gravity": 0.5,
+   "drag": 1.2,
+   "acceleration": [
+    {
+     "multiply": [
+      0.9,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          2.2,
+          3.4
+         ],
+         "link": "flutter"
+        },
+        "phase": {
+         "random": [
+          0,
+          1
+         ],
+         "link": "beat"
+        }
+       }
+      }
+     ]
+    },
+    0,
+    {
+     "multiply": [
+      0.9,
+      {
+       "wave": {
+        "period": {
+         "random": [
+          2.2,
+          3.4
+         ],
+         "link": "flutter"
+        },
+        "phase": {
+         "add": [
+          {
+           "random": [
+            0,
+            1
+           ],
+           "link": "beat"
+          },
+          0.25
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "spin": {
+   "start": {
+    "random": [
+     0,
+     360
+    ]
+   },
+   "rate": {
+    "random": [
+     -40,
+     40
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.25,
+    {
+     "fade": {
+      "in": 0.1,
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air",
+   "minecraft:cactus"
+  ]
+ }
+}

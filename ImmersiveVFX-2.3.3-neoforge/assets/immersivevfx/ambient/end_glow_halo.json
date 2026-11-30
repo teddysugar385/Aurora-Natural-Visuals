@@ -1,0 +1,12 @@
+{
+ "format": "ivfx_ambient/1",
+ "name": "end_glow_halo",
+ "rebuild": true,
+ "effect": "end_glow_halo",
+ "when": {
+  "profile": [
+   "end"
+  ],
+  "setting": "endParticles"
+ }
+}

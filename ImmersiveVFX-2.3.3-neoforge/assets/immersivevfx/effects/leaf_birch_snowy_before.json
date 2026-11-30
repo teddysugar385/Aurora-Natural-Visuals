@@ -1,0 +1,141 @@
+{
+ "format": "ivfx_effect/1",
+ "name": "leaf_birch_snowy_before",
+ "texture": "leaf_birch",
+ "blend": "cutout",
+ "lighting": "world",
+ "behaviours": {
+  "floatOnWater": true
+ },
+ "emitter": {
+  "mode": "once",
+  "duration": 0.8,
+  "rate": {
+   "perSecond": 5,
+   "max": 10
+  },
+  "shape": {
+   "type": "point",
+   "direction": [
+    17,
+    {
+     "random": [
+      -2.2,
+      -1.2
+     ]
+    },
+    {
+     "random": [
+      -3,
+      3
+     ]
+    }
+   ]
+  }
+ },
+ "particle": {
+  "lifetime": {
+   "random": [
+    2,
+    4
+   ]
+  },
+  "path": {
+   "position": [
+    {
+     "age": 4
+    },
+    {
+     "add": [
+      {
+       "age": -0.33
+      },
+      {
+       "multiply": [
+        0.3,
+        {
+         "wave": {
+          "period": 2,
+          "phase": {
+           "random": [
+            0,
+            1
+           ],
+           "link": "loop"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "age": {
+      "random": [
+       -0.6,
+       0.6
+      ],
+      "link": "side"
+     }
+    }
+   ],
+   "spin": {
+    "add": [
+     90,
+     {
+      "multiply": [
+       20,
+       {
+        "wave": {
+         "period": 2,
+         "phase": {
+          "add": [
+           {
+            "random": [
+             0,
+             1
+            ],
+            "link": "loop"
+           },
+           0.25
+          ]
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "size": {
+   "multiply": [
+    0.3125,
+    {
+     "fade": {
+      "out": 0.2,
+      "smooth": true
+     }
+    }
+   ]
+  },
+  "facing": "camera",
+  "sprite": {
+   "grid": [
+    1,
+    4
+   ],
+   "frame": "random"
+  },
+  "onlyIn": [
+   "air",
+   "minecraft:birch_leaves"
+  ],
+  "color": "#779951",
+  "speed": {
+   "random": [
+    2.5,
+    5
+   ]
+  }
+ }
+}
