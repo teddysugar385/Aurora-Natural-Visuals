@@ -251,3 +251,110 @@ whether the ~150 MB pack size causes the renderer to fall back under memory pres
   r/MinecraftSwitch beta settings thread.
 * Local pack sources: `PrizmaVisuals 1.3.10 2/`, `Poggys-Luminous-Dreams-Shader-MCPE-26.30plus/`,
   `ImmersiveVFX-2.3.3-neoforge/` (decompiled resources, `META-INF`, class listing).
+
+
+---
+
+## 9. The daylight, water and per-biome pass (2.1.4)
+
+### 9.1 Why the sky was night at noon
+
+`textures/environment/overworld_cubemap/cubemap_0..5.png` were six aurora-borealis
+faces. In Vibrant Visuals the Overworld cubemap **is** the sky dome, and a cubemap is a
+single texture set with no time-of-day variant. So the aurora was drawn at every hour,
+and the diagonal bands in your daylight screenshots are its aurora curtains.
+
+`cubemap_settings` has no texture path field and no schedule — only a `lighting` block.
+There is therefore no way for a JSON pack to show the aurora at night *and* vanilla blue
+by day. Two options existed:
+
+1. keep the aurora and accept a purple sky at noon;
+2. drop the cubemap and let the vanilla sky plus `atmosphere_settings` colours return.
+
+Option 2 was taken. Aurora-at-night is lost; it is not deliverable in the current schema.
+
+### 9.2 Why the sun was missing
+
+Three separate faults stacked:
+
+* `orbital_offset_degrees` was **318–336° in all 13 lighting files**. Vanilla orbits at
+  0. A 330° offset tips the sun's arc almost onto the horizon plane, so from most
+  viewpoints the disc is either edge-on or below the visible band. Now 12–16°.
+* `horizon_blend_stops.start` reached 0.78 and a 0.95 before that. That stop is the
+  fraction of the dome covered by the horizon→zenith gradient, so most of the sky was
+  horizon haze — the icy white wash in the ice-spikes screenshot. Now 0.22 by day.
+* `sun_glare_shape` had been re-keyed to a 1.6–4.2 range but `sun_mie_strength` was
+  still 5.5 at sunrise/sunset, which smears the disc into the haze.
+
+`textures/environment/sun.png` (32×32, a soft disc) is intact and is now the sun that
+renders; `sun_vv.png` was deleted in 2.1.3 because it was a ring, not a disc.
+
+### 9.3 The white rectangles in the sky
+
+`textures/environment/clouds.png` was a 256×256 sheet that did not tile — the flat white
+and pale-blue slabs floating above the treeline. A cloud sheet must be seamless across
+the quad edges. Removed; vanilla clouds render instead. A correct replacement needs the
+vanilla layout (256×256, alpha-tested, tiling both axes), which is worth doing later.
+
+### 9.4 Why the water was a blue wall
+
+Two effects multiplied. The `distance.water` fog ended at **60 blocks** (fixed), and the
+volumetric water `max_density` was 0.06–0.24 with absorption up to 0.34/channel. Beer–
+Lambert: `e^(-0.34 x 10) = 0.033`, i.e. 3 % transmittance at ten blocks in a swamp.
+
+| water body | fog_end before | fog_end now | density before | density now |
+| --- | --- | --- | --- | --- |
+| ocean | 60 | 96 | 0.06 | 0.018 |
+| deep_ocean | 60 | 84 | 0.06 | 0.020 |
+| river | 60 | 96 | 0.06 | 0.020 (default) |
+| swamp | 30 | 64 | 0.10 | 0.030 |
+| default | 60 | 60 | 0.06 | 0.020 |
+
+Absorption was halved in the blue channel so the water reads as tinted water rather than
+paint, and the `particle_concentrations` that drive the physical water colour came down
+(cdom 0.14 → 0.05, chlorophyll 0.05 → 0.03, swamp cdom 1.85 → 0.45, suspended sediment
+2.6 → 0.32). `biome_water_color_contribution` dropped 0.48 → 0.35 so the biome tint no
+longer dominates, and caustics `scale` came down so the underwater pattern stops
+eating contrast.
+
+**The tier copies were the real trap:** each subpack shipped its own `water/`, `ocean.json`,
+`river.json`, `swamp.json`, `cold.json` and `tropical.json`. A subpack file overrides the
+root file of the same name, so the root fix would have been invisible on every tier.
+Those 15 duplicates are deleted; only `water.json` per tier remains, and it inherits.
+
+### 9.5 Per-biome lighting
+
+Before: 15 presets existed but **cold, coolish and hot were referenced by no biome at
+all** (dead files), and roughly 55 biomes shared `default_lighting`.
+
+Added five presets and wired all 89 biomes across nine:
+
+| preset | biomes | character |
+| --- | --- | --- |
+| default | ocean, river, stone_beach, sulfur_caves, frozen_peaks | neutral blue daylight |
+| forest | plains, forest, forest_hills, flower_forest, meadow, extreme_hills* | green-filtered canopy, softer sun |
+| coolish | taiga*, mega_taiga*, cold_taiga*, birch_forest*, cold_ocean* | cool desaturated, short day |
+| cold | ice_plains, ice_mountains, frozen_*, jagged_peaks, snowy_slopes, grove | pale, high sun intensity, blue shadows |
+| hot | warm_ocean, deep_warm_ocean, lukewarm_ocean, beach | bright, warm horizon |
+| savanna | savanna* | gold sun, high contrast, long shadows |
+| jungle | jungle*, bamboo_jungle* | humid green, dimmer midday |
+| cherry_grove | cherry_grove | pink-tinted sun and ambient |
+| cave | lush_caves, dripstone_caves, deep_dark | 34 lux sun, raised ambient so caves read |
+| desert / mesa / swamp / mangrove_swamp / roofed_forest / mushroom_island / pale_garden / nether / end / ice_plains_spikes | unchanged, now with the corrected orbit | |
+
+### 9.6 Optimisation
+
+* Water volumetric density cut by 2–3× on the four heaviest fogs (§9.4 table).
+* Air volumetric density: default 0.05 → 0.03, ocean/deep_ocean/river 0.035 → 0.025.
+* The 15 subpack water duplicates are gone — that is 15 files and their atlases not
+  loaded per tier.
+* Six handled this pass, still queued: the remaining ~70 fog files still carry
+  `air.max_density 0.05`. That value is the single biggest volumetric cost and it should
+  come down globally; it needs 70 targeted edits and a device A/B, so it is the next task.
+
+### 9.7 What could not be fixed
+
+* **Aurora at night only** — see §9.1. Needs a schema that does not exist.
+* **God-rays** remain a video-settings feature inside volumetric fog; setting
+  Volumetric Fog to Off or Low deletes them regardless of pack.
+* **Uniform-array MERS** in ~75 texture sets (bug 3 in §4) still unverified on device.

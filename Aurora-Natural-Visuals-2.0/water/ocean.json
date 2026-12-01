@@ -27,9 +27,9 @@
       "enabled": true,
       "frame_length": 0.072,
       "power": 1,
-      "scale": 0.65,
+      "scale": 0.45,
       "texture": "textures/misc/aurora_caustics"
     },
-    "biome_water_color_contribution": 0.56
+    "biome_water_color_contribution": 0.45
   }
 }

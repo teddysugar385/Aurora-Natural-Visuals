@@ -6,20 +6,20 @@
     },
     "lighting": {
       "ambient_light_illuminance": {
-        "0.000000": 0.0,
-        "0.220000": 0.0,
-        "0.270000": 0.45,
-        "0.330000": 2.4,
-        "0.500000": 4.2,
-        "0.670000": 2.4,
-        "0.730000": 0.45,
-        "0.780000": 0.0,
-        "1.000000": 0.0
+        "0.000000": 5.6,
+        "0.220000": 5.2,
+        "0.270000": 3.2,
+        "0.330000": 1.6,
+        "0.500000": 0.9,
+        "0.670000": 1.6,
+        "0.730000": 3.2,
+        "0.780000": 5.2,
+        "1.000000": 5.6
       },
-      "sky_light_contribution": 0.18,
-      "directional_light_contribution": 0.55,
+      "sky_light_contribution": 0.85,
+      "directional_light_contribution": 0.35,
       "affected_by_atmospheric_scattering": true,
-      "affected_by_volumetric_scattering": true
+      "affected_by_volumetric_scattering": false
     }
   }
 }

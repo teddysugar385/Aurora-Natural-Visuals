@@ -18,7 +18,7 @@
         "color_grading_identifier": "aurora:coolish_color_grading"
       },
       "minecraft:lighting_identifier": {
-        "lighting_identifier": "aurora:default_lighting"
+        "lighting_identifier": "aurora:coolish_lighting"
       },
       "minecraft:water_identifier": {
         "water_identifier": "aurora:cold_water"

@@ -5,9 +5,9 @@
       "identifier": "aurora:river_water"
     },
     "particle_concentrations": {
-      "cdom": 0.32,
-      "chlorophyll": 0.09,
-      "suspended_sediment": 0.22
+      "cdom": 0.12,
+      "chlorophyll": 0.05,
+      "suspended_sediment": 0.08
     },
     "waves": {
       "enabled": true,

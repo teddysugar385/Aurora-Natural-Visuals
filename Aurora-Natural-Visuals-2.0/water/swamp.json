@@ -5,9 +5,9 @@
       "identifier": "aurora:swamp_water"
     },
     "particle_concentrations": {
-      "cdom": 1.85,
-      "chlorophyll": 0.92,
-      "suspended_sediment": 2.6
+      "cdom": 0.45,
+      "chlorophyll": 0.22,
+      "suspended_sediment": 0.32
     },
     "waves": {
       "enabled": true,

@@ -1,5 +1,31 @@
-AURORA NATURAL VISUALS 2.1.3
+AURORA NATURAL VISUALS 2.1.4
 Official Vibrant Visuals resource pack for Bedrock 1.26.50+ / 26.x.
+
+WHAT IS NEW IN 2.1.4 (daylight, water and per-biome pass - see RESEARCH.md section 9)
+- THE NIGHT SKY IS GONE FROM THE DAY. The pack shipped six aurora-borealis cubemap faces
+  as the Overworld skybox. A cubemap is one texture set used at every time of day, so the
+  aurora was painted over the daytime sky as well - that is the "sky is night even though
+  it is daytime" symptom, and the diagonal bands in your screenshots. Removed. The sun and
+  atmosphere now drive the sky again. Trade-off: there is no custom aurora any more,
+  because a JSON pack cannot swap the cubemap at night only.
+- THE SUN WAS OFF ITS ARC. orbital_offset_degrees was 318-336 degrees in ALL 13 lighting
+  files, which tips the orbital plane far past the vanilla 0. It is now 12-16 degrees.
+- The sun and moon were also too dim: sun illuminance 112 vs the ~128 the atmosphere
+  expects for a white-hot disc, and the sky intensity was 0.28-0.48 (a dim, grey dome).
+  Now 128 and 0.46-0.85.
+- THE WHITE RECTANGLES IN THE SKY were textures/environment/clouds.png, a 256x256 cloud
+  sheet that did not tile. Removed; vanilla clouds are used.
+- THE OPAQUE BLUE WALL UNDERWATER: the water fog ended at 60 blocks with a density that
+  left ~3% visibility at ten blocks. Ocean is now 96 blocks, deep ocean 84, river 96,
+  swamp 64, with lighter absorption, and particle concentrations cut (cdom 0.14 -> 0.05,
+  swamp 1.85 -> 0.45) so the water tint stops absorbing light. Caustics scale down.
+- The four subpacks each shipped their own water/ocean/river/swamp/cold/tropical files,
+  which overrode the root fix per tier. Those copies are deleted; every tier inherits root.
+- PER-BIOME LIGHTING: three lighting presets (cold, coolish, hot) were shipped but no biome
+  referenced them, and ~55 biomes shared one default. Added forest, jungle, savanna,
+  cherry_grove and cave presets and wired all 89 biomes across nine presets.
+- Optimisation: volumetric air density trimmed on the default/ocean/deep-ocean/river/swamp
+  fogs, water density to 0.018-0.03, and the phone tier keeps 6 point lights.
 
 WHAT IS NEW IN 2.1.2
 - Fixed two false positives in the shipped validator: shadows/, pbr/ and
@@ -12,14 +38,12 @@ WHAT IS NEW IN 2.1.2
 
 WHAT IS NEW IN 2.1.3 (visible-bug pass - see RESEARCH.md section 8)
 - Sky no longer washes out. The horizon blend band was reaching 95% of the sky, which
-  painted the whole dome in horizon haze and swallowed the sun; it now stops at 45% by
-  day and reaches 78% only at sunrise/sunset.
+  painted the whole dome in horizon haze and swallowed the sun; it now stops at 22% by
+  day and reaches 55% only at sunrise/sunset.
 - sun_glare_shape peaked at MIDNIGHT (7.0) and was lowest at sunset (1.6). Inverted; it
   now peaks at sunrise/sunset, where a sun glare belongs.
 - The bundled sun_vv.png was a broken ring with a dark band where the disc belongs.
   Removed, so Vibrant Visuals falls back to the vanilla sun.
-- Underwater: water volumetric density was 0.20-0.24 per block, about 13% visibility at
-  10 blocks - a blue wall. Now 0.06 across all 49 water-bearing fog files.
 - Flicker fix: every fog's transition_fog started at fog_end 0.01 (one centimetre of
   visibility) and re-triggered on each biome or water change, which is the "shader
   turning itself off and on" symptom. The initial fog now matches the target.
@@ -31,7 +55,6 @@ WHAT IS NEW IN 2.1.3 (visible-bug pass - see RESEARCH.md section 8)
 WHAT IS NEW IN 2.0
 - Fixed subpacks/ directory structure so all 4 quality tiers load properly in Bedrock.
 - Pre-baked 164 heightmaps into tile-seamless Scharr tangent normals + Toksvig TAAU variance roughness.
-- Procedural 6-face Aurora Borealis + Milky Way night skybox cubemap (zero runtime shader cost).
 - Calibrated ACES Filmic tone mapping with subtle OLED shadow lift & 13 differentiated Overworld biomes.
 - Fixed 49 collapsed volumetric fog height gradients + 14 zero-density biome fogs + repaired dappled_forest & mangrove_swamp biome refs.
 - Fixed dielectric MERS metalness bugs (grass, water, wood, coal, amethyst, quartz, crying obsidian) + chroma-masked glowing ores.
