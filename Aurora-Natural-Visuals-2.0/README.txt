@@ -1,5 +1,40 @@
-AURORA NATURAL VISUALS 2.1.4
+AURORA NATURAL VISUALS 3.1.0
 Official Vibrant Visuals resource pack for Bedrock 1.26.50+ / 26.x.
+
+3.1.0 is the first release from the new repository. The water and caustics content is
+the 2.1.5 pass described below - nothing in it changed in the renumber.
+
+WHAT IS NEW IN 2.1.5 (steady caustics and clear water - see RESEARCH.md section 10)
+- CAUSTICS NO LONGER CUT OUT. Minecraft documents caustics as NON-BLENDABLE: every water
+  schema in a pack must use the same caustics parameters, or the effect switches itself on
+  and off as the player crosses a biome or water boundary. Aurora shipped ten different
+  caustics blocks - scale 0.42-0.55, power 1-3, frame_length 0.065-0.095 - and the iPhone
+  tier disabled caustics altogether. All ten files now carry the same block (enabled true,
+  frame_length 0.075, power 2, scale 0.5, aurora_caustics), so the pattern is permanent on
+  every tier, including the 60 FPS one.
+- Caustics stay sun-driven. Vibrant Visuals projects them only where directional light
+  reaches an underwater surface, so a block, coral or mob passing overhead removes them in
+  that spot - that occlusion is the engine's own shadowing, and it is preserved. A pack
+  cannot add per-block or per-mob caustics behaviour; the schema has enabled, frame_length,
+  power, scale and texture only.
+- THE BLUE WALL WAS STILL THERE because 2.1.4 fixed only 6 of the 79 water fogs. Cold and
+  warm oceans, beaches, forests and caves still ran fog_end 60 with water volumetric
+  density 0.06-0.08 and absorption up to 0.185/block (cold ocean: 2.5 % red light at 20
+  blocks). Every water-bearing fog was rewritten this pass:
+
+  | water body                            | fog_end before | fog_end now | density before | density now |
+  | ocean / cold / warm / frozen / deep   | 60-96          | 160         | 0.018-0.08     | 0.006       |
+  | river                                 | 96             | 160         | 0.06           | 0.007       |
+  | swamp / mangrove                      | 30-64          | 96          | 0.03-0.10      | 0.012       |
+  | default, lakes, caves, other biomes   | 60             | 128         | 0.02-0.06      | 0.008       |
+
+- Water absorption was rewritten as a coherent Beer-Lambert set per body (ocean
+  [0.045, 0.016, 0.010], default [0.055, 0.022, 0.014], swamp [0.09, 0.05, 0.045]) and
+  scattering followed it, so water tints with distance instead of turning opaque.
+- transition_fog is gone from all 73 surface fogs. It re-armed on every dive and every
+  biome change and re-ran a 30 second ramp from init to target fog; with the block removed
+  there is nothing to re-arm, so a dive can no longer start from a blackout. The six
+  Nether/End fogs keep theirs (their water entry is a 15-block lava/void case).
 
 WHAT IS NEW IN 2.1.4 (daylight, water and per-biome pass - see RESEARCH.md section 9)
 - THE NIGHT SKY IS GONE FROM THE DAY. The pack shipped six aurora-borealis cubemap faces

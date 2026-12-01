@@ -358,3 +358,36 @@ Added five presets and wired all 89 biomes across nine:
 * **God-rays** remain a video-settings feature inside volumetric fog; setting
   Volumetric Fog to Off or Low deletes them regardless of pack.
 * **Uniform-array MERS** in ~75 texture sets (bug 3 in §4) still unverified on device.
+
+---
+
+## 10. The caustics and water-visibility pass (2.1.5)
+
+Symptoms reported from device screenshots: caustics appear and vanish again in a flash, and
+the water is still unreadable underwater.
+
+| # | Sev | Finding | Fix |
+| --- | --- | --- | --- |
+| 1 | A | Caustics flicker because they differ per water schema. Microsoft Learn, *Biome Customization*: "Caustics cannot be blended. All water schemas in a given pack should use the same caustics parameters." Aurora shipped **ten** different caustics blocks: scale 0.42-0.55, power 1-3, frame_length 0.065-0.095. Water settings blend across biome boundaries, so the non-blendable caustics block is dropped mid-blend and returns when one config wins - the flash. The shipped validator already flagged this (`tier 'root' caustics parameters is not identical across the pack`). | One block in all ten files: `enabled true, frame_length 0.075, power 2, scale 0.5, textures/misc/aurora_caustics`. The validator warning is gone. |
+| 2 | A | The 60 FPS tier had `caustics.enabled: false`, so on a phone the effect could never be permanent at all. | Enabled. It costs one screen-space projection pass; the tier keeps its 3 wave octaves and 6 point lights. |
+| 3 | A | The 2.1.4 water pass only touched 6 of the 79 water fogs. Cold ocean, deep cold, frozen, warm, lukewarm, beach, stone beach, river, every land biome and every cave still ran `fog_end 60` with volumetric water `max_density` 0.06-0.08 and absorption up to **0.185/block**. Beer-Lambert in the cold ocean: `e^(-0.185x20) = 2.5 %` red at twenty blocks, on top of a 60-block dark-navy fog wall. That is the unreadable water. | Every water-bearing fog rewritten (table in README 2.1.5): fog_end 160 ocean/river, 128 everything else, 96 swamp; density 0.006 / 0.007 / 0.012 / 0.008; absorption per body, max 0.09. |
+| 4 | A | `transition_fog` is documented as the ramp applied *when the camera has just entered water*, and it re-arms on every fog-state change. 2.1.4 pointed `init_fog` at the target, which makes the ramp a no-op, but the block still re-arms on every dive and biome change. | Removed from all 73 surface fogs. Six Nether/End fogs keep it (15-block lava/void water entries, never dived). |
+| 5 | C | The caustics sheet itself is fine: 64x1024 = 16 square frames, every frame min 0 / max ~250 / mean 34-39, so the animation cannot blink from a bad sheet. | No change. |
+
+**What the pack cannot do:** caustics occlusion is not a pack parameter. The schema is
+`enabled`, `frame_length`, `power`, `scale`, `texture` only. The engine already does the
+occlusion the user asked for - Minecraft Wiki, *Vibrant Visuals*: caustics are "projected on
+any object surfaces behind a water surface when directional lighting hits the surface", and
+its gallery notes that coral and fish obstruct sunlight so "the lack of water caustics
+simulates a shadow effect". Making them identical and enabled everywhere therefore *keeps*
+the sun-driven falloff while removing the config-driven flash.
+
+**Not verified on device:** the new distances are derived from the reference pack (Prizma
+uses 0-160 fixed water fog and volumetric water density 0.0) plus Beer-Lambert, not from a
+test swim. If 160 reads too clear at depth, drop it to 128 first; the density is the larger
+lever and should stay at 0.006.
+
+* Microsoft Learn, *Water Customization* and *Biome Customization* (caustics schema,
+  non-blendable list); Mojang `bedrock-samples` `water/water.json` and
+  `fogs/default_fog_setting.json`; bedrock.dev *Fogs* (`transition_fog` fields);
+  Minecraft Wiki *Vibrant Visuals* (caustics projection and shadow behaviour).
