@@ -1,8 +1,22 @@
-AURORA NATURAL VISUALS 3.1.0
+AURORA NATURAL VISUALS 3.1.1
 Official Vibrant Visuals resource pack for Bedrock 1.26.50+ / 26.x.
 
-3.1.0 is the first release from the new repository. The water and caustics content is
-the 2.1.5 pass described below - nothing in it changed in the renumber.
+WHAT IS NEW IN 3.1.1 (first test build of the underwater-visibility pass)
+- The 2.1.5 water pass did not clear the blue wall on device: underwater you could still
+  only see 2-3 blocks. This build attacks the two remaining blue sources instead of the
+  absorption numbers they were tuned with:
+  * distance fog: the water entry of all 73 Overworld fogs now starts at 16 blocks instead
+    of at the camera (fog_start 0). Close geometry is no longer hazed over.
+  * volumetric water medium: max_density is 0.0 in those 73 fogs. A zero-density medium
+    cannot scatter light in front of the camera, so it cannot paint blocks blue.
+  * biome tint: biome_water_color_contribution is 0.0 in every water schema on every tier,
+    so the biome surface_color no longer mixes into the water.
+- Caustics now use Minecraft's built-in animation (texture key removed, frame_length 0.05)
+  on all ten water schemas. The custom sheet is still shipped but no longer referenced, in
+  case the built-in pattern was the reason the effect read as missing.
+- Not verified in game. If visibility is still short with this build, repeat the same swim
+  with Aurora disabled but Vibrant Visuals on: that separates a pack problem from an
+  engine or video-setting limit.
 
 WHAT IS NEW IN 2.1.5 (steady caustics and clear water - see RESEARCH.md section 10)
 - CAUSTICS NO LONGER CUT OUT. Minecraft documents caustics as NON-BLENDABLE: every water

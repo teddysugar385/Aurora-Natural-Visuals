@@ -6,7 +6,7 @@
     },
     "distance": {
       "water": {
-        "fog_start": 0.0,
+        "fog_start": 16.0,
         "fog_end": 160.0,
         "fog_color": "#1a4879",
         "render_distance_type": "fixed"
@@ -33,7 +33,7 @@
           "uniform": false
         },
         "water": {
-          "max_density": 0.006,
+          "max_density": 0.0,
           "uniform": true
         }
       },

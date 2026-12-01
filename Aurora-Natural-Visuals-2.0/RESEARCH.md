@@ -391,3 +391,31 @@ lever and should stay at 0.006.
   non-blendable list); Mojang `bedrock-samples` `water/water.json` and
   `fogs/default_fog_setting.json`; bedrock.dev *Fogs* (`transition_fog` fields);
   Minecraft Wiki *Vibrant Visuals* (caustics projection and shadow behaviour).
+
+---
+
+## 11. The 3.1.1 test build (device report: still 2-3 blocks of visibility)
+
+2.1.5 was derived from Beer-Lambert maths and a reference pack, not from a swim. The device
+report after 3.1.0 was explicit: caustics still invisible, caustics sometimes present at
+night under cover, and underwater vision still limited to 2-3 blocks of blue fog.
+
+What that rules out: absorption coefficients were never the binding constraint. Three other
+terms sit in front of the camera and each can paint the screen blue on its own.
+
+| # | Term | 3.1.0 | 3.1.1 | Why |
+| --- | --- | --- | --- | --- |
+| 1 | `distance.water.fog_start` | 0.0 (fog begins at the eye) | 16.0 | A fog that starts at the camera fogs every block at every distance, no matter how far `fog_end` is set. |
+| 2 | `volumetric.density.water.max_density` | 0.006-0.012 | 0.0 | Zero density means the underwater medium contributes no in-scattering, which is the only way a JSON pack can be sure it is not the blue source. |
+| 3 | `biome_water_color_contribution` | 0.35-0.48 | 0.0 | Per Microsoft Learn, this mixes the biome `surface_color` into the water before particle concentrations are applied. It is an independent blue tint. |
+
+Caustics: the schema exposes only `enabled`, `frame_length`, `power`, `scale` and `texture`,
+so there is no pack-side switch for night, moonlight or occlusion. This build removes the
+`texture` key so the engine supplies its built-in 64-frame animation, and sets
+`frame_length` to 0.05 (the documented example value). If the effect is still absent, the
+cause is outside the water schema (video settings, tier, or engine shadowing), not the
+sheet: the shipped sheet is 16 square frames, all frames mean 34-39.
+
+Not verified on device. The next measurement that matters is the same swim with Aurora
+disabled and Vibrant Visuals still on: if visibility is unchanged, the limit is the engine
+or the video settings and no further fog edit will help.

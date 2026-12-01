@@ -12,7 +12,7 @@
         "render_distance_type": "render"
       },
       "water": {
-        "fog_start": 0,
+        "fog_start": 16.0,
         "fog_end": 128.0,
         "fog_color": "#44AFF5",
         "render_distance_type": "fixed"
@@ -45,7 +45,7 @@
           "uniform": false
         },
         "water": {
-          "max_density": 0.008,
+          "max_density": 0.0,
           "uniform": true
         }
       },
